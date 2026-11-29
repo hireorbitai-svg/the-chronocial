@@ -1,58 +1,64 @@
 {
-  "timestamp": "2026-11-28T23:30:06.798538+00:00",
-  "headline_count": 89,
+  "timestamp": "2026-11-29T05:48:16.896501+00:00",
+  "headline_count": 85,
   "headlines": [
+    {
+      "title": "'Jumbo' Studio Visinema Unveils New Look at Sci-Fi Folklore Animation 'Kancil' (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/markets-festivals/jumbo-studio-visinema-new-look-sci-fi-animation-kancil-1236960203/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Mike Love, Beach Boys Co-Founder and Mainstay for More Than Six Decades, Dies at 85",
+      "url": "https://variety.com/2026/music/news/mike-love-dead-beach-boys-1236960194/",
+      "source_count": 3,
+      "sources": [
+        "Variety",
+        "Deadline Hollywood",
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "Indonesian Film Crews, Amar Bank Tackle Cash Flow Gaps at JAFF Market",
+      "url": "https://variety.com/2026/film/markets-festivals/indonesian-film-crews-amar-bank-cash-flow-gaps-jaff-market-1236960162/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "David Fincher Says 'The Further Mis-Adventures of Cliff Booth' Could Be His 'Last Movie': 'I Don't Have as Much Patience as I Once Had'",
+      "url": "https://variety.com/2026/film/news/david-fincher-further-mis-adventures-cliff-booth-last-movie-1236960146/",
+      "source_count": 3,
+      "sources": [
+        "Variety",
+        "Deadline Hollywood",
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "Indonesia's International Co-Production Fund Moves Toward Implementation as French Ambassador Charts Next Phase of Film Ties: 'It's Based on Trust and Reciprocal Knowledge' (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/markets-festivals/indonesia-coproduction-fund-france-film-ties-1236960152/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
     {
       "title": "Danny Trejo Says He Tried to Exit Daily Wire's Pro-ICE Film 'Pawn Shop' But Was Told They'd 'Sue the Hell Out of Me'",
       "url": "https://variety.com/2026/film/news/danny-trejo-ben-shapiro-daily-wire-pawn-shop-1236960102/",
-      "source_count": 1,
+      "source_count": 3,
       "sources": [
-        "Variety"
+        "Variety",
+        "Deadline Hollywood",
+        "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Marrakech Awards: Cameroonian Drama 'House of the Wind' Takes the Festival's Top Prize, Winning the Etoile d'Or",
-      "url": "https://variety.com/2026/film/global/marrakech-awards-house-of-the-wind-top-prize-1236959988/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Kelly Osbourne Reflects on Body-Shaming After Father Ozzy's Death: 'I've Never Been Treated So Cruelly in My Life'",
-      "url": "https://variety.com/2026/music/news/kelly-osbourne-weight-loss-ozzy-osbourne-death-1236960075/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Marrakech Film Festival's Melita Toscan du Plantier on Defying Geopolitical Turmoil and Embracing a New Generation of Filmmakers and Audiences",
-      "url": "https://variety.com/2026/film/global/marrakech-film-festivals-melita-toscan-du-plantier-1236960048/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Rob Lowe Claims 'The Hotel New Hampshire' Director Tony Richardson Encouraged the Cast to 'Have Sex With Each Other': 'It Was a Different World'",
-      "url": "https://variety.com/2026/film/news/rob-lowe-hotel-new-hampshire-cast-sex-1236960054/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "'Cliff Booth' Costume Designer Trish Summerville on Lauren Hutton Inspiring Elizabeth Debicki's '70s Look, and Why She Needed 68 Duplicates for One Brad Pitt Shirt",
-      "url": "https://variety.com/2026/artisans/features/cliff-booth-costumes-elizabeth-debicki-brad-pitt-1236958542/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "David Fincher Reveals 'The Further Mis-Adventures of Cliff Booth' Could Be His \"Last Movie\"",
-      "url": "https://deadline.com/2026/11/david-fincher-cliff-booth-could-be-last-movie-1237234748/",
+      "title": "'Heated Rivalry' Gets Season 1 Blooper Reel On Show's First Anniversary",
+      "url": "https://deadline.com/2026/11/heated-rivalry-season-1-blooper-reel-1237234781/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
@@ -75,27 +81,10 @@
       ]
     },
     {
-      "title": "Nathan Fillion Shares 'Firefly' Animated Reboot Update: \"Still Moving Forward\"",
-      "url": "https://deadline.com/2026/11/nathan-fillion-firefly-animated-reboot-update-1237234731/",
+      "title": "John Stamos Pays Tribute to Mike Love: \"A Privilege to Have Loved Someone Enough to Hurt This Much\"",
+      "url": "https://www.hollywoodreporter.com/music/music-news/john-stamos-mike-love-dead-tribute-1236764503/",
       "source_count": 1,
       "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Los Angeles Shaken With Second Earthquake Of The Day",
-      "url": "https://deadline.com/2026/11/earthquake-los-angeles-1237234661/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "'Sunrise On The Reaping' Warming Up $83M+ 5-Day As Thanksgiving Stretch Box Office Sees $220M+",
-      "url": "https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/",
-      "source_count": 2,
-      "sources": [
-        "Update",
         "The Hollywood Reporter"
       ]
     },
@@ -116,27 +105,11 @@
       ]
     },
     {
-      "title": "Gordon Ramsay-Backed HexClad Cookware Hosts Biggest Sale of the Year for Black Friday",
-      "url": "https://www.hollywoodreporter.com/lifestyle/shopping/hexclad-black-friday-sale-2026-discount-gordon-ramsay-pans-1236764385/",
+      "title": "Yeh Prem Mol Liya Box Office Day 3 Advance Booking: Ayushmann Khurrana-Sooraj Barjatya film sells over 1.12 lakh tickets; Sunday advance hits Rs. 2.85 crores",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/yeh-prem-mol-liya-box-office-day-3-advance-booking-ayushmann-khurrana-sooraj-barjatya-film-sells-over-1-12-lakh-tickets-sunday-advance-hits-rs-2-85-crores/",
       "source_count": 1,
       "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "Anime Legend Masaaki Yuasa Talks Time-Bending Take on Banana Yoshimoto Novel in 'Daisy's Life' (Exclusive)",
-      "url": "https://www.hollywoodreporter.com/movies/movie-features/anime-legend-masaaki-yuasa-1236764367/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "The Ultimate Hollywood Holiday Gift Guide",
-      "url": "https://www.hollywoodreporter.com/lifestyle/shopping/ultimate-hollywood-holiday-gift-guide-1236763187/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
+        "Bollywood Hungama"
       ]
     },
     {
@@ -173,56 +146,48 @@
       ]
     },
     {
-      "title": "Shah Rukh Khan and Kareena Kapoor Khan reunite after 15 years in 'Daddy Cool' from King; song out!",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-and-kareena-kapoor-khan-reunite-after-15-years-in-daddy-cool-from-king-song-out/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Why Dexter: New Blood Led To One Star Receiving Death Threats",
-      "url": "https://www.tvline.com/2328874/dexter-new-blood-star-jack-alcott-death-threats/",
+      "title": "Mike Love, Beach Boys Co-Founder And Longtime Member, Dead At 85",
+      "url": "https://www.tvline.com/2330188/mike-love-dead-beach-boys-obituary/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Adam West's Batman Series Inspired A Dangerous Trend Among British Children",
-      "url": "https://www.tvline.com/2329157/adam-west-batman-series-dangerous-trend-british-children/",
+      "title": "After Star Trek, Nichelle Nichols Voiced A Powerful Batman Villain",
+      "url": "https://www.tvline.com/2310956/star-trek-nichelle-nichols-batman-the-animated-series-villain/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Is SNL New Tonight (November 28, 2026)? Host, Musical Guest, Episode Details",
-      "url": "https://www.tvline.com/2327872/is-snl-new-tonight-november-28-2026-host-musical-guest-watch-details/",
+      "title": "15 Best TV Miniseries Ever Made, Ranked",
+      "url": "https://www.tvline.com/2327438/best-tv-miniseries-ranked/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Why Keri Russell Was The Diplomat Creator's Dream Choice For Kate Wyler",
-      "url": "https://www.tvline.com/2328449/why-keri-russell-the-diplomat-creator-dream-choice-kate-wyler/",
+      "title": "Battlestar Galactica's Underrated Prequel Series Was Canceled After Just One Season",
+      "url": "https://www.tvline.com/2317839/battlestar-galactica-prequel-series-caprica-canceled-one-season/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "10 Best Fantasy TV Shows Of The '90s, Ranked",
-      "url": "https://www.tvline.com/2327347/best-fantasy-tv-shows-90s-ranked/",
+      "title": "Morgan Freeman Once Clashed With Spider-Man In A Classic '70s TV Series",
+      "url": "https://www.tvline.com/2326821/morgan-freeman-spider-man-70s-tv-series-the-electric-company/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "High Potential Star Kaitlin Olson Was In An Animated Series With Matthew McConaughey As Elvis",
-      "url": "https://www.tvline.com/2328420/high-potential-kaitlin-olsen-animated-series-matthew-mcconaughey-agent-elvis/",
+      "title": "How Bill Nye The Science Guy Ended Up Playing Himself On The Big Bang Theory",
+      "url": "https://www.tvline.com/2326823/bill-nye-the-science-guy-the-big-bang-theory-role-explained/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -318,6 +283,14 @@
       ]
     },
     {
+      "title": "This New Zelda T-Shirt at Walmart Actually Slaps and It's Just $10",
+      "url": "https://www.ign.com/articles/this-new-zelda-t-shirt-at-walmart-actually-slaps",
+      "source_count": 1,
+      "sources": [
+        "IGN Games"
+      ]
+    },
+    {
       "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
       "url": "https://www.ign.com/articles/sony-playstation-dualsense-edge-controller-deal-black-friday-sale-2026",
       "source_count": 1,
@@ -352,14 +325,6 @@
     {
       "title": "Amazon Has a Bunch of Monopoly Board Games on Sale, Including KPop Demon Hunters and Animal Crossing",
       "url": "https://www.ign.com/articles/monopoly-board-games-on-sale-for-black-friday-2026",
-      "source_count": 1,
-      "sources": [
-        "IGN Games"
-      ]
-    },
-    {
-      "title": "Concern for Rumored The Simpsons: Hit & Run Remake Amid Radical Game Cancelation",
-      "url": "https://www.ign.com/articles/radical-entertainment-layoffs-simpsons-hit-run-remake-cancellation",
       "source_count": 1,
       "sources": [
         "IGN Games"
@@ -414,6 +379,22 @@
       ]
     },
     {
+      "title": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
+      "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'",
+      "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
       "title": "Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
       "source_count": 1,
@@ -446,64 +427,48 @@
       ]
     },
     {
-      "title": "Do you think 3-4 hour long MMO dungeons should make a comeback?",
-      "url": "https://www.pcgamer.com/games/mmo/do-you-think-3-4-hour-long-mmo-dungeons-should-make-a-comeback/",
+      "title": "EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnhWb2oyc2Qta3k0bUhwbGZTcWZMREZ0VU41eVNZWDJZTDlBcmMxZzFrLXlmVGJpUHBRbVdBRlNoQU9lWUlIcVpMcXQwWWpyYVJ2eDJQa1ZvNFU5MUFHLWdpQW1BVloyUW5lTUlVSlFpLXJwVHNLMl9fQnBFTTNnemY4Q0JiUkN3SXFndG1pX1l1TmdySFJDOHJlWC1fMnE3cjlaVFB5M1hWbU0",
       "source_count": 1,
       "sources": [
-        "PC Gamer"
+        "Reuters"
       ]
     },
     {
-      "title": "GTA 6 has successfully done what only one other game has ever managed: a good nightclub",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-has-successfully-done-what-only-one-other-game-has-ever-managed-a-good-nightclub/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "Some Armani heirs weigh buying 2 - 3% of the fashion house, Reuters reports",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kcjFqYWhWakRSZXc1RnpXeHhLeVdqSjg3emlDeDhlZ2F3Tnp0aEZIblV2ejluRU5QaHlTYW04WmNOQ09iUkt4bFhjNEgxR3RiMnc",
+      "title": "SEBI weighs a pre-IPO trading platform, with a selective guest list",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16dHhxNXZpSUxiUGZMaHMyQWpEVEJVUlFXNjUxZnprcnBidEtpVmxJWlliVFZiS2dDNkNnakk1LUx4Rjd0WDVEay11M1NQbk1PZVE",
       "source_count": 1,
       "sources": [
         "Digg"
       ]
     },
     {
-      "title": "U.S. pushed Venezuela, Iraq to consider leaving OPEC, sources say: Reuters exclusive",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM194d3ozNHZldkc4OTNLanNtanBMSmVQaWtGV2hpMUc5MHllQTBUYUdCaHpRLW81c0szNThIR2xoaTZ0cnJkS0Q0emRuUmFZb3NWQXFXLUJwUUsxYjk1MFMzekU5NThnYjVieVlBNVJYY1dyelQwSEd1QUo3d2U1RUVUeWpSMGpsN21vRGpMalZWTl9jNFhhY19PZFB2SlkydUMxTVFrNW5vR09GUTZFcDVqYjFVMmtFZUVwSQ",
+      "title": "Myanmar military airstrike on village school kills at least 30 people, opposition says, Asia News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaE1DY29wcjVvbGRYT00yaUdWYlB3S0Y4RmhtMXZjck05aHc2WlN3LWVtOW1nUk9DeWtESUhYbXZVUkhaV0V2eEdSeFpZaU9XMlBrWGtUOFFIQ3cxVmR2bVg0NXVZcW80b3NRbkhyamh0bGZVRm5sUVkzOGZrNW1lSnMzRzZKZ3pYWkpGUnBUR3FJSDBxX3JadUR2b2VCZnlPUW9FZVRZNVpiYzBV",
+      "source_count": 1,
+      "sources": [
+        "AsiaOne.com"
+      ]
+    },
+    {
+      "title": "Trump encouraged Venezuela and Iraq to exit OPEC: Reuters exclusive",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUzhMMlloUmh3YVdEd2UyVFhxMGpBNXZNTDl5UWVYa1F4cDJNQ25QY3VaTEt6LWhJSEhzT0xRX0MwYjBoQUQwYzdXX2pYVWt3amFSWWxsWTZvMnVzb3dDbUdyZTlFT0xFdEk2bDA5MDc1bkx3aVpqSEdJc3BkOW4wWFZkY1h0N0NXV1pucC0tZG1VcHJqaXNjUFZUcTdjcGs4em9nT1VxVjNEMUJSWnF5eGlKMmkxa0ND",
       "source_count": 1,
       "sources": [
         "CTV News"
       ]
     },
     {
-      "title": "Britain's Princess Catherine climbs mountains, fights cancer in intimate documentary Heal",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRTV2dnV2d2FnaUZ1MjdaRFpnelhjSVV3X2ZtODJxSW90b2xUZUdvbl9KYTlUUm9WOVZYd2dlYTdHdG5UaHI0cHgwQjVJaXU1Y3ZJdlJZa1dwREtYbXhNeFQwT3N2M1EyM3h4cFBWRnd0TnpoMkNFS0lkX1BQaTQwV3lKc0NPX3ZRMXFvOGp3dmM1YkJNTG9laVNhTGxPdTdaT3ctUVdxbw",
-      "source_count": 1,
-      "sources": [
-        "CNA Lifestyle"
-      ]
-    },
-    {
-      "title": "Hackers Breach US Air Force Cloud One Platform",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93eVpVSlllUVFMM08tRHMtS3VTbEFNUXZ0WlB6TkZwTFBETzRGcHRVVW9IYndHYzhtN0c4MHNJcTB1Vlg5NmlSWkFPYWZ5aDVyYnBXU3N3bWpSNmFOVWE5QUczbEhBTy1QLW9MOWthWQ",
-      "source_count": 1,
-      "sources": [
-        "Demokratis.co.id"
-      ]
-    },
-    {
-      "title": "Taiwan local election campaigns enter final day; China sends warplanes",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGNxX0dxbFRpaFNRclR5cGVmZE5Fb1gyQmxFNGFNdVZkemY5bEphalFILUUzd2ZFNWxPdmhJTTRFTnRyd0hsTnpJelRsNTNFblpKWWt1MkRFTHVzdjc5d0lZanh4WEhnRUlLU3FvZXRHTDZmSF9PYU9fTHg2Ulc4UHZvS0RDNG5tenNyal91R2JzLVhLSk84NXFRbUM0cUFPUWs0VngwVdIBrAFBVV95cUxOTzlVUlRzc1JzT0k5Z2dob3pGQ2ljOEVzeUpwLXRXbV8yeEtpU1BXUnFNODBVdi1hclRjYTdqZElFR19yUWliNEc2WFhKWjlBLTNsem5KUGdyX3YtZ3N6NWVtLTI3RDRwNDFQOGRCQTg2bFA1STJHSG9hUzQxa1V5MXdsOGhGRW95WTBuS1JFekk5a3lQSkxzQVNFelFva2ZrWG91YWptT0dRQ1M2",
+      "title": "Exclusive-Russian military flotilla bound for Libya turns around after warship sunk on November 22, sources say",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeVlDT3Yxa0dmX0Z1SFo4QTRNQnZKbGpsMzR5dkcwLVNDZFZSU3BOUUtiREJRWkxGRWxnRmczNkdLMXg5YmkxTDFXREp4b25VeTN5ZVlaSV9TeG5oUmUxejhTMGRVS2pRS1g3a1BsRTVtOWhHTmo4TC05eWZqdVFoRmRWUS1NMFV5TFIyZ1NhSU4zZ1o4UnNreTl4ZHFPckZWeThYWWVZUUM0TjBPV1JwNC1GeXNUR05KczZ5X2dnMzBJUkRyaE11aS10ZUlBR1VmVUFhanU2T011S1ZqSXfSAeMBQVVfeXFMUFMxazdMUHZreFhnV0NHUTBVLXZwQWJjU1Vab0pjcFF2ZklfUmRNZFdHTTFWUXpYS0hlS2pVMVlZRExxam83LW10Wnk4R293RjY5Uk5DWTYxcWpmbFhWaDlLMXBQbU13TkdPY0tYaVRVdTZxTy0zd1ZzM01fUWhUeWxzSjhkWklsWnRHaEk2TnNiLU1GODk0NVdQenFfaWNidDdPWnN5YjBhZnVYeTRyM05LS0ZoYnZuckxhdkJoeGRJWHhDM3hIRk92ZHY2SW1TMmRybm5TWUxLdFNPVWlwTU9BYTg",
       "source_count": 1,
       "sources": [
         "ThePrint"
       ]
     },
     {
-      "title": "Fashion brands divert about $254 million in orders from Bangladesh, mostly to India, owners tell Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5namZJWjhWZG9vMUJGSmhoZ0hyYW1RM2JnZWJGb3pfam90TElfWVF4eFlscUE3dzMwSGZIQVJqN29DV250NVJnUWpkWUI2eURvUlE",
+      "title": "Some Armani heirs weigh buying 2 - 3% of the fashion house, Reuters reports",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kcjFqYWhWakRSZXc1RnpXeHhLeVdqSjg3emlDeDhlZ2F3Tnp0aEZIblV2ejluRU5QaHlTYW04WmNOQ09iUkt4bFhjNEgxR3RiMnc",
       "source_count": 1,
       "sources": [
         "Digg"
@@ -560,11 +525,10 @@
     {
       "title": "Macy's Thanksgiving Day Parade Gives Touching Dolly Parton Tribute",
       "url": "https://www.rollingstone.com/culture/culture-news/dolly-parton-tribute-thanksgiving-parade-tribute-1235664337/",
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
         "Rolling Stone Culture",
-        "Rolling Stone Culture",
-        "Billboard"
+        "Rolling Stone Culture"
       ]
     },
     {
@@ -600,6 +564,23 @@
       ]
     },
     {
+      "title": "John Stamos Mourns Beach Boys' Mike Love: 'The Deeper the Joy, the Deeper the Sorrow'",
+      "url": "https://www.billboard.com/music/music-news/mike-love-tributes-john-stamos-beach-boys-1236390600/",
+      "source_count": 2,
+      "sources": [
+        "Billboard",
+        "Billboard"
+      ]
+    },
+    {
+      "title": "KATSEYE Postpones Mexico City Concert Due to Illness",
+      "url": "https://www.billboard.com/music/music-news/katseye-mexico-city-concert-canceled-1236390584/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
       "title": "Dolly Parton's Sister Reacts to 'Jolene' Duet From 2026 Soul Train Awards",
       "url": "https://www.billboard.com/music/awards/dolly-parton-jolene-soul-train-awards-sister-stella-1236390540/",
       "source_count": 1,
@@ -618,22 +599,6 @@
     {
       "title": "Kelly Osbourne Reveals Why She Called Off Engagement to Sid Wilson",
       "url": "https://www.billboard.com/music/music-news/kelly-osbourne-sid-wilson-engagement-split-interview-1236390531/",
-      "source_count": 1,
-      "sources": [
-        "Billboard"
-      ]
-    },
-    {
-      "title": "Here's Where to Watch WWE Survivor Series: WarGames 2026 Live Online Free",
-      "url": "https://www.billboard.com/culture/product-recommendations/wwe-survivor-series-wargames-2026-watch-live-online-free-1236388475/",
-      "source_count": 1,
-      "sources": [
-        "Billboard"
-      ]
-    },
-    {
-      "title": "Ye Releases New Song 'Out of My Mind': Stream It Here",
-      "url": "https://www.billboard.com/music/rb-hip-hop/kanye-west-out-of-my-mind-stream-here-1236390515/",
       "source_count": 1,
       "sources": [
         "Billboard"
@@ -681,46 +646,53 @@
       ]
     },
     {
-      "title": "Steam's 20th Best-Rated Game Ever Is a Free Stealth Sim You've Never Played",
-      "url": "https://www.polygon.com/werecleaner-steam-free-stealth-game/",
+      "title": "8 Perfect Thriller Books That Hook You in the First 10 Pages",
+      "url": "https://www.polygon.com/perfect-thriller-books-that-hook-you-in-the-first-10-pages/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Fortnite Officially Teases Its Biggest Live Event Yet with Surprise Guest",
-      "url": "https://www.polygon.com/fortnite-out-of-time-event-teaser-captain-x-reveal/",
-      "source_count": 2,
-      "sources": [
-        "Polygon",
-        "Polygon"
-      ]
-    },
-    {
-      "title": "2026's Best Silksong Replacement Is Officially A Hit On Steam",
-      "url": "https://www.polygon.com/well-dweller-silksong-replacement/",
+      "title": "Alan Ritchson Officially Replaces Jason Momoa in New Sci-Fi Action Movie",
+      "url": "https://www.polygon.com/alan-ritchson-helldivers-movie-sony/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Opinion: 'Godzilla Minus Zero' Features the Wrong Godzilla Monster",
-      "url": "https://www.polygon.com/godzilla-minus-zero-ghidorah-wrong-monster-biollante-opinion/",
+      "title": "David Fincher's Misunderstood Cult Classic Thriller Is Officially Free on Streaming",
+      "url": "https://www.polygon.com/fight-club-free-to-stream/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Every Eevee Evolution, Ranked From Worst To Best",
-      "url": "https://www.polygon.com/best-eevee-evolutions-ranked/",
+      "title": "Netflix's Next Big Video Game Adaptation Officially Brings a 30-Year-Old Supernatural Series to Life",
+      "url": "https://www.polygon.com/netflix-persona-tv-show-live-action/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
+      "title": "Balatro Meets Burnout in Steam's Latest 'Overwhelmingly Positive' Sleeper Hit",
+      "url": "https://www.polygon.com/driving-rogue-steam-racing-game/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
+      "title": "Game of Thrones Sets Official Return to HBO for 2027",
+      "url": "https://www.polygon.com/game-of-thrones-knight-of-seven-kingdoms-season-2-date-hbo/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     }
   ],
-  "summary": "Verified intelligence gathered across 89 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 85 deduplicated editorial clusters."
 }
