@@ -1,58 +1,59 @@
 {
-  "timestamp": "2026-11-29T15:08:15.970338+00:00",
-  "headline_count": 87,
+  "timestamp": "2026-11-29T22:29:28.632517+00:00",
+  "headline_count": 88,
   "headlines": [
     {
-      "title": "India's IFFI and WAVES Film Bazaar Takeaways: Ashutosh Gowariker's First Edition, Myth-Powered Winners and a 20-Year-Old Market in a New Home",
-      "url": "https://variety.com/2026/film/markets-festivals/iffi-waves-film-bazaar-takeaways-gowariker-ramayana-kantara-1236960340/",
+      "title": "Judi Dench Says She Felt a 'Huge Responsibility' as the First Female M in the James Bond Franchise: 'I Put Myself Under a Lot of Pressure'",
+      "url": "https://variety.com/2026/film/news/judi-dench-female-m-james-bond-franchise-1236960506/",
       "source_count": 1,
       "sources": [
         "Variety"
       ]
     },
     {
-      "title": "'Jumbo' Studio Founder Angga Dwimas Sasongko Warns of 'Very Bad Signal' as Indonesian Film Stocks Trail 38% Market Slide: 'There Is No Silver Bullet'",
-      "url": "https://variety.com/2026/film/markets-festivals/jumbo-studio-angga-dwimas-sasongko-warns-indonesian-film-slump-1236960337/",
+      "title": "Roger Waters Goes Even More Scorched-Earth on David Gilmour: 'He Finds It Hard to Write His Own F - ing Name' and 'Every 6-Year-Old' Learns the 'Not That Hard' Solo From 'Comfortably Numb'",
+      "url": "https://variety.com/2026/music/news/roger-waters-david-gilmouir-scorched-earth-interview-sphere-1236960448/",
       "source_count": 1,
       "sources": [
         "Variety"
       ]
     },
     {
-      "title": "Fund Indonesian Films as Portfolios, Not One by One, Former Trade Minister Tom Lembong Tells JAFF Market",
-      "url": "https://variety.com/2026/film/markets-festivals/fund-indonesian-films-portfolios-tom-lembong-jaff-market-1236960329/",
+      "title": "Princess Kate's Documentary 'Heal' Gives Unprecedented Insight Into Her Cancer Journey: 'I Was In and Out of Consciousness, It Was a Really Dark Time'",
+      "url": "https://variety.com/2026/tv/global/princess-kate-cancer-documentary-in-out-consciousness-1236960350/",
       "source_count": 1,
       "sources": [
         "Variety"
       ]
     },
     {
-      "title": "Yosep Anggi Noen's 'Tiket Satu Arah,' Anggita Puri's 'Satu per Satu' Are First Films for Indonesia's Sinerona",
-      "url": "https://variety.com/2026/film/markets-festivals/yosep-anggi-noen-tiket-satu-arah-sinerona-slate-1236960325/",
+      "title": "Luke Wilson Says Sarah Jessica Parker 'Helped Put' 'The Family Stone' Sequel Together, Teases November 2027 Release Date: 'It's Been Really Fun'",
+      "url": "https://variety.com/2026/film/news/luke-wilson-family-stone-sequel-november-2027-release-1236960462/",
       "source_count": 1,
       "sources": [
         "Variety"
       ]
     },
     {
-      "title": "Indonesian Film 'Pernikahan Berdarah,' Faded to Red, Gets Second Life as 'Qodrat' Director Charles Gozali Calls Out Archive Neglect at JAFF Market",
-      "url": "https://variety.com/2026/film/markets-festivals/indonesian-film-faded-red-second-life-bali-restoration-lab-1236960327/",
+      "title": "Leonardo DiCaprio Declined to Appear in 'The Further Mis-Adventures of Cliff Booth' Because of the 'Padding' He'd Need to Look 'Chubby,' Says David Fincher",
+      "url": "https://variety.com/2026/film/news/leonardo-dicaprio-cliff-booth-prosethetics-david-fincher-1236960440/",
+      "source_count": 2,
+      "sources": [
+        "Variety",
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "'Rocky Horror Show' Star Kevin McHale Slams 'Outrage Spiral' From MAGA 'Losers' After Thanksgiving Parade Performance",
+      "url": "https://variety.com/2026/legit/news/rocky-horror-kevin-mchale-slams-maga-thanksgiving-parade-1236960425/",
       "source_count": 1,
       "sources": [
         "Variety"
       ]
     },
     {
-      "title": "Reza Rahadian's Gambar Gerak Unveils His Sophomore Directorial Feature 'Casparina,' 'Jangan Lupa Maghrib' and Prison Island Doc (EXCLUSIVE)",
-      "url": "https://variety.com/2026/film/markets-festivals/reza-rahadian-casparina-prison-island-doc-jaff-market-1236960311/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Mike Love Dies: Beach Boys Co-Founder Who Sang & Wrote Era-Defining Hits Was 85",
-      "url": "https://deadline.com/2026/11/mike-love-dead-beach-boys-1237234796/",
+      "title": "'The Rookie's Eric Winter Asks Fans Not To \"Blur The Lines\" With His & Melissa O'Neil's Onscreen Relationship: \"It's So Disrespectful\"",
+      "url": "https://deadline.com/2026/11/the-rookie-eric-winter-asks-fans-not-blur-lines-onscreen-relationship-1237234957/",
       "source_count": 2,
       "sources": [
         "Deadline Hollywood",
@@ -60,45 +61,59 @@
       ]
     },
     {
-      "title": "'Heated Rivalry' Gets Season 1 Blooper Reel On Show's First Anniversary",
-      "url": "https://deadline.com/2026/11/heated-rivalry-season-1-blooper-reel-1237234781/",
+      "title": "'All Of A Sudden' Arrives, 'Elsinore' Expands In Dense Indie Weekend Ahead Of Gotham Awards",
+      "url": "https://deadline.com/2026/11/indie-film-box-office-all-of-a-sudden-elsinore-1237234934/",
+      "source_count": 1,
+      "sources": [
+        "Specialty Box Office"
+      ]
+    },
+    {
+      "title": "'It Gets Worse' Star Leo Reich Was Worried Andrew Scott Would File \"Restraining Order\" After He Pitched Raunchy Scene: \"He Was So Game\"",
+      "url": "https://deadline.com/2026/11/it-gets-worse-leo-reich-worried-andrew-scott-restraining-order-1237234912/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "Danny Trejo Claims He \"Tried\" To Get Out Of Daily Wire's Pro-ICE Movie: \"They'd Sue The Hell Out Of Me\"",
-      "url": "https://deadline.com/2026/11/danny-trejo-tried-get-out-daily-wire-pro-ice-movie-1237234761/",
-      "source_count": 2,
+      "title": "Huw Edwards Doc: Disgraced News Anchor Says He Didn't Report Underage Images To Police Because They \"Can't Be Trusted\" & He Will Repay Salary To BBC Once Broadcaster Stops \"Airbrushing\" Him From History",
+      "url": "https://deadline.com/2026/11/huw-edwards-doc-report-underage-images-police-bbc-airbrush-1237234281/",
+      "source_count": 1,
       "sources": [
-        "Deadline Hollywood",
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "'Sunrise On The Reaping' Glows $420M WW Cume; 'Focker In-Law' $61M WW Start, 'Hexed' Loses Powers With $57M WW",
+      "url": "https://deadline.com/2026/11/box-office-global-hunger-games-focker-in-law-hexed-1237234899/",
+      "source_count": 1,
+      "sources": [
+        "Global Box Office"
+      ]
+    },
+    {
+      "title": "Rob Lowe Claims 'Hotel New Hampshire' Director Encouraged Cast to \"Have Sex With Each Other\"",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/rob-lowe-hotel-new-hampshire-director-encouraged-cast-sex-1236764577/",
+      "source_count": 1,
+      "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "David Fincher Reveals 'The Further Mis-Adventures of Cliff Booth' Could Be His \"Last Movie\"",
-      "url": "https://deadline.com/2026/11/david-fincher-cliff-booth-could-be-last-movie-1237234748/",
-      "source_count": 2,
+      "title": "Celebs React to 5.0-Magnitude Earthquake in L.A.: \"Frightening and Horrible\"",
+      "url": "https://www.hollywoodreporter.com/news/local-news/celebs-react-los-angeles-5-magnitude-earthquake-1236764541/",
+      "source_count": 1,
       "sources": [
-        "Deadline Hollywood",
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Romeo Beckham Compares Film Debut In Gay Tennis Romance To 'Call Me by Your Name': \"The Classic\"",
-      "url": "https://deadline.com/2026/11/romeo-beckham-compares-film-debut-call-me-by-your-name-1237234744/",
+      "title": "'Hunger Games: Sunrise on the Reaping' Flies to $83M Thanksgiving Weekend as 'Hexed' Quieted",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-reaping-thanksgiving-box-office-hexed-1236764376/",
       "source_count": 1,
       "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Ms. Rachel Is Not Sorry For Saying \"F*ck\": \"Stop Killing Kids\"",
-      "url": "https://deadline.com/2026/11/ms-rachel-not-sorry-saying-fck-stop-killing-kids-1237234735/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
+        "The Hollywood Reporter"
       ]
     },
     {
@@ -110,19 +125,12 @@
       ]
     },
     {
-      "title": "40 True-Crime Series to Binge Right Now",
-      "url": "https://www.hollywoodreporter.com/lists/best-true-crime-shows-stream/",
-      "source_count": 1,
+      "title": "Mike Love, Beach Boys Co-Founder, Dies at 85",
+      "url": "https://www.hollywoodreporter.com/music/music-news/mike-love-dead-beach-boys-co-founder-85-1236764493/",
+      "source_count": 2,
       "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "Macy's Thanksgiving Day Parade 2026 Returns After Historic Weather Delay: Dolly Parton Tribute, Paddington Bear and More Highlights",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/macys-thanksgiving-day-parade-2026-returns-highlights-1236764378/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
+        "The Hollywood Reporter",
+        "Reuters"
       ]
     },
     {
@@ -167,48 +175,48 @@
       ]
     },
     {
-      "title": "5 Once-Beloved Cartoon Network Shows We Don't Talk About Enough",
-      "url": "https://www.tvline.com/2328881/once-beloved-cartoon-network-shows-dont-talk-about-enough/",
+      "title": "10 Funniest Episodes Of The Office, Ranked",
+      "url": "https://www.tvline.com/2330213/the-office-funniest-episodes-ranked/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Will Trent Star Ramón Rodríguez Made His Acting Debut On A Classic Fireman Drama",
-      "url": "https://www.tvline.com/2329431/will-trent-ramon-rodriguez-acting-debut-classic-fireman-drama-rescue-me/",
+      "title": "The Blue Bloods Pilot Scene That Helped Convince Tom Selleck To Lead The Show",
+      "url": "https://www.tvline.com/2327374/blue-bloods-pilot-scene-convince-tom-selleck-lead-show/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "10 Western TV Shows From The '70s That Still Hold Up Today",
-      "url": "https://www.tvline.com/2328305/westerns-tv-shows-70s-hold-up-today/",
+      "title": "Before Gilligan's Island, Jim Backus Headlined A Forgotten Sitcom With A Hogan's Heroes Star",
+      "url": "https://www.tvline.com/2327412/gilligans-island-jim-backus-sitcom-hogans-heroes-nina-talbot/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Why Elias From Blade Runner 2099 Looks So Familiar",
-      "url": "https://www.tvline.com/2325201/elias-blade-runner-2099-actor-lewis-gribben/",
+      "title": "Why Callie Baskin From The Hunting Wives Looks So Familiar",
+      "url": "https://www.tvline.com/2328252/callie-baskin-the-hunting-wives-actress-jaime-ray-newman/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Homeland's Creators Had A Weekly Tradition That Inspired Netflix's The Diplomat",
-      "url": "https://www.tvline.com/2328694/homeland-creators-yearly-tradition-netflix-the-diplomat-inspiration/",
+      "title": "5 American Horror Story Villains With The Highest Kill Counts, Ranked",
+      "url": "https://www.tvline.com/2329240/american-horror-story-villains-highest-kill-count-ranked/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Why Jed Banks From The Hunting Wives Looks So Familiar",
-      "url": "https://www.tvline.com/2328285/jed-banks-the-hunting-wives-actor-dermot-mulroney/",
+      "title": "10 The X-Files Episodes To Skip On A Rewatch",
+      "url": "https://www.tvline.com/2330212/the-x-files-episodes-skip-rewatch/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -304,6 +312,39 @@
       ]
     },
     {
+      "title": "Red Dead Redemption 2 Reaches New Steam Player Peak as Rockstar Fans Await GTA 6 PC Port",
+      "url": "https://www.ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port",
+      "source_count": 2,
+      "sources": [
+        "IGN Games",
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "Get 9 Destiny 2 Expansions and DLC Packs for Just $17 in Humble's Latest Black Friday Bundle",
+      "url": "https://www.ign.com/articles/destiny-2-humble-bundle-black-friday-deal",
+      "source_count": 1,
+      "sources": [
+        "IGN Games"
+      ]
+    },
+    {
+      "title": "Todd Howard Promises The Elder Scrolls 6: Sentinel Progress Is Moving 'at a Really Good Clip,' Says Bethesda Is Where It 'Planned to Be'",
+      "url": "https://www.ign.com/articles/todd-howard-promises-the-elder-scrolls-6-sentinel-progress-is-moving-at-a-really-good-clip-says-bethesda-is-where-it-planned-to-be",
+      "source_count": 1,
+      "sources": [
+        "IGN Games"
+      ]
+    },
+    {
+      "title": "GTA 6: The Album Is on Sale for as Low as $4.99 for Black Friday",
+      "url": "https://www.ign.com/articles/gta-6-the-album-on-sale-black-friday-2026",
+      "source_count": 1,
+      "sources": [
+        "IGN Games"
+      ]
+    },
+    {
       "title": "This New Zelda T-Shirt at Walmart Actually Slaps and It's Just $10",
       "url": "https://www.ign.com/articles/this-new-zelda-t-shirt-at-walmart-actually-slaps",
       "source_count": 1,
@@ -314,38 +355,6 @@
     {
       "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
       "url": "https://www.ign.com/articles/sony-playstation-dualsense-edge-controller-deal-black-friday-sale-2026",
-      "source_count": 1,
-      "sources": [
-        "IGN Games"
-      ]
-    },
-    {
-      "title": "The Nintendo Switch 2 \"Choose Your Game\" Bundle Is Back in Stock for Black Friday",
-      "url": "https://www.ign.com/articles/nintendo-switch-2-choose-your-game-console-deal-black-friday-sale-2026",
-      "source_count": 1,
-      "sources": [
-        "IGN Games"
-      ]
-    },
-    {
-      "title": "The Past, Present, and Future of Persona with P-Studio Head Kazuhisa Wada",
-      "url": "https://www.ign.com/articles/the-past-present-and-future-of-persona-with-kazuhisa-wada-ign30-interview",
-      "source_count": 1,
-      "sources": [
-        "IGN30 Interview"
-      ]
-    },
-    {
-      "title": "GTA 6's Criminal Profile Isn't a Morality Spectrum - It's an RPG Class System",
-      "url": "https://www.ign.com/articles/gta-6s-criminal-profile-isnt-a-morality-spectrum-its-an-rpg-class-system",
-      "source_count": 1,
-      "sources": [
-        "IGN Games"
-      ]
-    },
-    {
-      "title": "Amazon Has a Bunch of Monopoly Board Games on Sale, Including KPop Demon Hunters and Animal Crossing",
-      "url": "https://www.ign.com/articles/monopoly-board-games-on-sale-for-black-friday-2026",
       "source_count": 1,
       "sources": [
         "IGN Games"
@@ -400,6 +409,30 @@
       ]
     },
     {
+      "title": "Queen's Domain's one-of-a-kind soundtrack came from a first-time composer",
+      "url": "https://www.pcgamer.com/games/rpg/queens-domains-one-of-a-kind-soundtrack-came-from-a-first-time-composer/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "Prokop Jirsa, lead designer on Kingdom Come: Deliverance 2, talks us through the games on his PC and reveals the MMO that had a surprising influence on Warhorse's RPG: 'I really hate filler content with a passion'.",
+      "url": "https://www.pcgamer.com/gaming-industry/prokop-jirsa-lead-designer-on-kingdom-come-deliverance-2-talks-us-through-the-games-on-his-pc-and-reveals-the-mmo-that-had-a-surprising-influence-on-warhorses-rpg-i-really-hate-filler-content-with-a-passion/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "WoW: Forever's 1-60 journey is wonderful, but it'll need to get its endgame itemisation right to be completely whole",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-1-60-journey-is-wonderful-but-itll-need-to-get-its-endgame-itemisation-right-to-be-completely-whole/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
       "title": "John Romero is thrilled by what id Software is currently doing with Doom, but he'd like to see Quake get some love too: 'That's a really good IP. You don't want to throw it away.'",
       "url": "https://www.pcgamer.com/games/fps/john-romero-is-thrilled-by-what-id-software-is-currently-doing-with-doom-but-hed-like-to-see-quake-get-some-love-too-thats-a-really-good-ip-you-dont-want-to-throw-it-away/",
       "source_count": 1,
@@ -416,38 +449,6 @@
       ]
     },
     {
-      "title": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
-      "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'",
-      "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
       "title": "OPEC+ likely to hold oil output targets for at least Q1 2027, Reuters sources say",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OSFpHQW9aYWNIMWg4UWN0TFp0SUdYTUlFN1lYbFV6OXg4dVhCeXpvem5FcDhOY3NGZWowQTc1WVVTUU9FVWNHb0RsN3l1RHVXYkE",
       "source_count": 1,
@@ -456,28 +457,19 @@
       ]
     },
     {
-      "title": "Hackers breach US Air Force flagship cloud computing platform - jeopardizing sensitive info",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcUJmbzI0M1FxLTRPc2RQTXVRZkVYanRaWDhVMmZSX3I0a2pvaFJtb1NnVFMteVUtTjZXTUMtN0d3d2IzanlZeG1YY1BEMTFFNnhxOXdZV2VjSTc0T28zMTQ5OXBhcmFyT2thbVdER0NiQk9LSTdmdTZsX296RGRXNkxxVUlzUDFVS2d0MDVtR0pOdmpodWdwalZsQ3pfaEg4bnczWkZFMA",
-      "source_count": 2,
-      "sources": [
-        "New York Post",
-        "Demokratis.co.id"
-      ]
-    },
-    {
-      "title": "Trump encouraged Venezuela and Iraq to exit OPEC: Reuters exclusive",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUzhMMlloUmh3YVdEd2UyVFhxMGpBNXZNTDl5UWVYa1F4cDJNQ25QY3VaTEt6LWhJSEhzT0xRX0MwYjBoQUQwYzdXX2pYVWt3amFSWWxsWTZvMnVzb3dDbUdyZTlFT0xFdEk2bDA5MDc1bkx3aVpqSEdJc3BkOW4wWFZkY1h0N0NXV1pucC0tZG1VcHJqaXNjUFZUcTdjcGs4em9nT1VxVjNEMUJSWnF5eGlKMmkxa0ND",
-      "source_count": 1,
-      "sources": [
-        "CTV News"
-      ]
-    },
-    {
-      "title": "Philippines challenges Chinese vessel over 'illegal' survey off northern province",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNnFiQjgzNFJiSjVBN09Hd0ZrUzE5bVRENTFoU0NKYTRQWllYcmMwLWE4bzQ2OGdTMWloQ1hsYjdCVXhFREVjNGtmOTRlbkdUd1liR1haZ3FxUjFlQ0xEQi11eUtRVUo0Y09oMTI2ek1TTWZjZnF3YVRGZzB6VlZCaVdxa0ROZHRUWXFDeDZUTE16X1o2Tk5PSl9Na21LSWpZeWdMWnNZQTVnUDRlZ3gteld2dzDSAboBQVVfeXFMTUxVOXhCbXNqVzF0NGZJMW5SbGpUSV9ObmVvY0RGb2xKTV9EaWF3c3cxdTlYUFBSQmg2REt4V3RhS0I1Smg5RFEtR3hreGhRZGcyekYxWGcxS21hdGFBX0VhakQ1cDRmaXRPTFROaEVBN3ZIcmtwSk5hcG8wNTVFLTBuRFBQVHIxY3hSc0UwZ01qbndSMjhQTzFnZlhSVHlibW9lbmxpUWxHWFVIY2lCSXNOWGNxLXNIaFh3",
+      "title": "Swiss vote to ban noisy fireworks",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBNktOSlFZMnA0VUtvZEx4OUE4ZzNZWGlMNXhYNG03NFQzbmhTekpzMFpkUzctczYwdEU4RkJTSjFWMzZOc2M0SXVIQ21EMEQ0WGgzbHlQU0ZJNHl1NUVEbUQ5ZnNocEF3WlVZMXQ4YVdrU3dUOXRJ0gF8QVVfeXFMTVl6R3lKOGRYZGZmU3VzNUhpVWJlYW43R2FPX2FmMWFDX1lWbEpQdDljU3k5bVdsdFkyLUdfcHpDYW9UeTc1a1MxRzdqSEQ4VE5yRVZzaFJuT0RIZEFwT0FMNVlEUzJuSDNMbmZ1Z1VtYW9HbGd6cXBNZjlPeA",
       "source_count": 1,
       "sources": [
         "ThePrint"
+      ]
+    },
+    {
+      "title": "Indonesian nickel boss possibly involved in treason against Prabowo's government, official says",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWUhGYVJLUkdHcUNNNjVialJBQl9Lcks5RWxsV013VTNTUEItQzhxbmFiQ3ZtMXZUTjkyWnJLMk9oeGYxajZjbGY4d0JmNjRacjFEcTlyTXVOX0tfeklzaVg0SkV2a2YwZDdJSHZDNlBOU3pTczVxS2xVQlhzdHZkTTRhbGpBNlh2WjNUT3RNekV4SzZOM3pHbE52THJtV2lpV2ZQYnhTR2NPbC1xRWJ3ejI1OGx1eHMzSHdR",
+      "source_count": 1,
+      "sources": [
+        "AsiaOne.com"
       ]
     },
     {
@@ -486,6 +478,38 @@
       "source_count": 1,
       "sources": [
         "Digg"
+      ]
+    },
+    {
+      "title": "Hackers breach US Air Force flagship Cloud One computing platform, World News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMGZDTHRJejVVQVRfSk1ZN2lKNkM0WXoyd3YtS2JveWlMLWtFUVZZeVZlQWhVdDF1ZlVab3AweUpSZVRjc0t2VmVyd29DQmVzVGRVNnkyMWZGTFJ5OW4tRlRfb0dWZ1FGdzJPY0JxeWZDbGVuNFBialhUeDVRc2FZTFdCeVNsQjh1d2tPaWhPeGFjOXlCWlhaM1c1OA",
+      "source_count": 1,
+      "sources": [
+        "AsiaOne.com"
+      ]
+    },
+    {
+      "title": "For Comedian Demi Adejuyigbe, Making Silly Videos Has Made Way for Getting Serious About Movies",
+      "url": "https://www.indiewire.com/features/interviews/indiewire-honors-host-demi-adejuyigbe-interview-1235229729/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
+      ]
+    },
+    {
+      "title": "Box Office: 'Hexed' Bombs with $32 Million, Continuing Disney's Original Animation Struggles",
+      "url": "https://www.indiewire.com/news/box-office/hexed-flops-disney-original-animation-struggles-1235231372/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
+      ]
+    },
+    {
+      "title": "'Cliff Booth' Opens with $4.16 Million in IMAX Limited Release. Why Did Netflix Leave Money on the Table?",
+      "url": "https://www.indiewire.com/news/box-office/cliff-booth-box-office-imax-release-did-netflix-mess-up-1235231368/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
       ]
     },
     {
@@ -507,30 +531,6 @@
     {
       "title": "'Cliff Booth' Brings Back a Fan-Favorite 'Once Upon a Time in Hollywood' Face",
       "url": "https://www.indiewire.com/features/interviews/cliff-booth-star-nicholas-hammond-returning-tarantino-1235230960/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "How Disney's 'Hexed' Reinvents the Witch Through Animation",
-      "url": "https://www.indiewire.com/features/animation/hexed-writers-directors-disney-animated-movie-1235230741/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "'The Hunting Wives' Review: Season 2 Reloads Without Slowing Down in Netflix's Delirious Soap",
-      "url": "https://www.indiewire.com/criticism/shows/hunting-wives-season-2-review-netflix-reloads-1235230961/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "How Much of Quentin Tarantino's Scrapped Film 'The Movie Critic' Made It Into 'The Further Mis-Adventures of Cliff Booth'?",
-      "url": "https://www.indiewire.com/features/commentary/quentin-tarantino-the-movie-critic-cliff-booth-1235230943/",
       "source_count": 1,
       "sources": [
         "IndieWire"
@@ -578,6 +578,30 @@
       ]
     },
     {
+      "title": "'Grand Theft Auto VI: The Album' Becomes First Game Soundtrack to Hit No. 1 on Billboard 200",
+      "url": "https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
+      "title": "Mastodon's Brann Dailor Shares Health Update After Heart Surgery: 'Get Your Ticker Checked'",
+      "url": "https://www.billboard.com/music/rock/mastodon-brann-dailor-heart-surgery-recovery-1236390645/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
+      "title": "Harry Styles Fan Hospitalized After Falling From Balcony While Taking Photos at Concert",
+      "url": "https://www.billboard.com/music/music-news/harry-styles-fan-hospitalized-balcony-fall-concert-1236390628/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
       "title": "Jamie Miller's 'Babydoll' is Longest-Running U.K. No. 1 by a Welsh Act in 56 Years",
       "url": "https://www.billboard.com/music/chart-beat/jamie-miller-babydoll-sixth-week-1236390625/",
       "source_count": 1,
@@ -596,23 +620,6 @@
     {
       "title": "John Stamos, Carnie Wilson and More Remember Beach Boys' Mike Love",
       "url": "https://www.billboard.com/music/music-news/mike-love-tributes-john-stamos-beach-boys-1236390600/",
-      "source_count": 2,
-      "sources": [
-        "Billboard",
-        "Billboard"
-      ]
-    },
-    {
-      "title": "KATSEYE Postpones Mexico City Concert Due to Illness",
-      "url": "https://www.billboard.com/music/music-news/katseye-mexico-city-concert-canceled-1236390584/",
-      "source_count": 1,
-      "sources": [
-        "Billboard"
-      ]
-    },
-    {
-      "title": "Dolly Parton's Sister Reacts to 'Jolene' Duet From 2026 Soul Train Awards",
-      "url": "https://www.billboard.com/music/awards/dolly-parton-jolene-soul-train-awards-sister-stella-1236390540/",
       "source_count": 1,
       "sources": [
         "Billboard"
@@ -660,53 +667,53 @@
       ]
     },
     {
-      "title": "I've Never Liked GTA Games. GTA 6 Changed My Mind",
-      "url": "https://www.polygon.com/patch-notes-gta-6-convert/",
+      "title": "7 Must-Play BioWare Games for People With Real-Life Schedules",
+      "url": "https://www.polygon.com/bioware-games-real-life-schedules/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "GTA 6 Caused An Underrated Carly Rae Jepsen Song To Blow Up On The Charts",
-      "url": "https://www.polygon.com/gta-6-carly-rae-jepsen-song-popularity/",
+      "title": "One of the Greatest Historical Epics Ever Made Is Leaving Netflix",
+      "url": "https://www.polygon.com/gladiator-ridley-scott-leaving-netflix/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "27 Years Later, 'Buffy the Vampire Slayer's Most Heated Moment Is Still Debated By Fans",
-      "url": "https://www.polygon.com/buffy-the-vampire-slayer-buffy-and-faith/",
+      "title": "Immortal Universe Is Made for Vampire: The Masquerade Players who Live for Drama",
+      "url": "https://www.polygon.com/interview-with-the-vampire-ttrpg-interview/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "5 Switch 2 Games Releasing in December 2026 You Cannot Miss",
-      "url": "https://www.polygon.com/new-nintendo-switch-2-games-december-2026/",
+      "title": "All map fragment locations in the Fortnite Chapter 7 mini season",
+      "url": "https://www.polygon.com/fortnite-chapter-7-mini-season-c7ms-map-fragment-locations/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "One of Critical Role's Best Characters Was Inspired by the Show's Wildest Christmas Episode",
-      "url": "https://www.polygon.com/critical-role-chetney-origins-christmas-special-travis-willingham/",
+      "title": "Disney's Hexed Couldn't Eliminate Hunger Games At The Thanksgiving Box Office",
+      "url": "https://www.polygon.com/hexed-opening-weekend-box-office/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Brennan Lee Mulligan's Mom Wrote Some Truly Depraved Vampire Comics in the 1990s",
-      "url": "https://www.polygon.com/elaine-lee-dc-vertigo-vamps/",
+      "title": "10 Years Ago, Final Fantasy Proved All the Haters Wrong in One Unexpected Way",
+      "url": "https://www.polygon.com/final-fantasy-15-10th-anniversary/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     }
   ],
-  "summary": "Verified intelligence gathered across 87 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 88 deduplicated editorial clusters."
 }
