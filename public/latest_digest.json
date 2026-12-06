@@ -1,121 +1,158 @@
 {
-  "timestamp": "2026-12-06T12:54:16.310070+00:00",
-  "headline_count": 90,
+  "timestamp": "2026-12-06T21:38:20.901866+00:00",
+  "headline_count": 94,
   "headlines": [
     {
-      "title": "'A Girl Unknown' Wins Golden Hanoman at Jogja-Netpac Asian Film Festival, 'Jani Be Good' Takes Indonesian Screen Awards Best Film",
-      "url": "https://variety.com/2026/film/festivals/girl-unknown-top-prize-jogja-netpac-asian-film-festival-1236967012/",
+      "title": "Gwyneth Paltrow Says Madonna Wrote a Letter Urging Her to Quit Smoking as a Teen and Signed It 'Good Girls Live Longer'",
+      "url": "https://variety.com/2026/film/news/madonna-letter-gwyneth-paltrow-smoking-1236967177/",
       "source_count": 1,
       "sources": [
         "Variety"
       ]
     },
     {
-      "title": "'SNL': Jensen Huang Got His Job Back After 'The First Company-Mandated No Nut November,' Colin Jost Says in Weekend Update",
-      "url": "https://variety.com/2026/tv/news/snl-weekend-update-jensen-huang-porn-search-wife-1236967001/",
+      "title": "Zendaya Stuns at 'Dune: Part Three' Premiere in Berlin, Amanda Seyfried Celebrates Hosting 'SNL' and More Celeb Red Carpet Photos: December 2026",
+      "url": "https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/",
       "source_count": 1,
       "sources": [
         "Variety"
       ]
     },
     {
-      "title": "Amanda Seyfried Gets Pregnant by a Horse in 'Mean Girls'-Esque 'SNL' Sketch: 'It's Legal for Girls to Marry Horses and No One Thinks It's Weird!'",
-      "url": "https://variety.com/2026/tv/news/amanda-seyfried-snl-mean-girls-sketch-pregnant-by-horse-1236967000/",
-      "source_count": 4,
+      "title": "David Corenswet Addresses His Future as Superman After James Gunn's DC Exit: I'll 'Accept the Call' If They Decide I'm 'Who Should Be Doing It'",
+      "url": "https://variety.com/2026/film/news/david-corenswet-superman-james-gunns-dc-exit-1236967126/",
+      "source_count": 1,
       "sources": [
-        "Variety",
-        "Variety",
-        "Deadline Hollywood",
+        "Variety"
+      ]
+    },
+    {
+      "title": "Antarctica Romance 'Shiver,' Starring Olivia De Jonge and Xavier Samuel, Gets First Looks From Netflix",
+      "url": "https://variety.com/2026/tv/news/antarctica-romance-shiver-first-look-netflix-1236966479/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "'90210' Star Jennie Garth Says She Still Has a 'Very Hard Time Accepting' Luke Perry's Death",
+      "url": "https://variety.com/2026/tv/news/90210-jennie-garth-luke-perry-death-1236967109/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "'Sense and Sensibility' Costume Designer Grace Snell 'Had to Get Really Personal' for Her First Foray Into Period Work",
+      "url": "https://variety.com/2026/awards/news/sense-and-sensibility-costume-designer-first-period-drama-1236965282/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Phoebe Bridgers On Doing Double Duty In 'Primetime' With Songwriting & Acting, And Advice To Younger Self",
+      "url": "https://deadline.com/2026/12/phoebe-bridgers-primetime-song-in-video-1237242040/",
+      "source_count": 1,
+      "sources": [
+        "Crew Call Podcast"
+      ]
+    },
+    {
+      "title": "Indies Flex With 'Josephine', 'Minotaur', 'Cameron Winter' Concert Film",
+      "url": "https://deadline.com/2026/12/indie-film-box-office-josephine-minotaur-cameron-winter-1237241962/",
+      "source_count": 1,
+      "sources": [
+        "Specialty Box Office"
+      ]
+    },
+    {
+      "title": "Robert Richardson Appreciates Tarantino, Scorsese & Stone Comments In 'White Devil' Pic",
+      "url": "https://deadline.com/2026/12/robert-richardson-documentary-interview-1237238557/",
+      "source_count": 1,
+      "sources": [
+        "Contenders Documentary"
+      ]
+    },
+    {
+      "title": "In 'Ash And Crayons', Director Evgeny Afineevsky Shows Resilience Of Ukrainian Children Wounded In Russia's War",
+      "url": "https://deadline.com/2026/12/ash-and-crayons-director-evgeny-afineevsky-interview-1237238544/",
+      "source_count": 1,
+      "sources": [
+        "Contenders Documentary"
+      ]
+    },
+    {
+      "title": "André Ricciardi Still Making Impact After Death Via 'Andre Is An Idiot'",
+      "url": "https://deadline.com/2026/12/andre-is-an-idiot-film-documentary-director-interview-1237238549/",
+      "source_count": 1,
+      "sources": [
+        "Contenders Documentary"
+      ]
+    },
+    {
+      "title": "'Bloodlines, Mississippi' And 'Some Kind Of Refuge' Showcase Unique Communities In Flux",
+      "url": "https://deadline.com/2026/12/bloodlines-mississippi-some-kind-of-refuge-directors-1237239051/",
+      "source_count": 1,
+      "sources": [
+        "Contenders Documentary"
+      ]
+    },
+    {
+      "title": "Jesse Eisenberg Is \"Disgusted\" By Former Co-Star Who He Calls an \"Utter Blowhard\"",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/jesse-eisenberg-disgusted-former-co-star-utter-blowhard-1236770344/",
+      "source_count": 1,
+      "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Kate McKinnon Crashes 'SNL' Cold Open to Grill Bowen Yang as Jensen Huang: We're Both 'Straight People Who Look Like Lesbians'",
-      "url": "https://variety.com/2026/tv/news/snl-kate-mckinnon-elizabeth-warren-bowen-yang-jensen-huang-1236966991/",
+      "title": "When East of Eden Turned Its Leads Into Movie Stars",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/east-of-eden-movie-stars-james-dean-1236766713/",
+      "source_count": 1,
+      "sources": [
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "'Chicago Med' Stars Pay Tribute to Marlyne Barrett: \"A Truly Gifted Actor\"",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/marlyne-barrett-dead-chicago-med-cast-tributes-1236770310/",
+      "source_count": 1,
+      "sources": [
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "LAFCA Award Winners Voting Underway (Updating Live)",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/2026-la-film-critics-association-awards-winners-1236769190/",
+      "source_count": 1,
+      "sources": [
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "Emmy Rossum Struggled to Shake Her 'Furious' Character: \"I Almost Could Not Be Physically Touched For Months\"",
+      "url": "https://www.hollywoodreporter.com/tv/tv-features/emmy-rossum-furious-liz-meriwether-conversation-1236766714/",
+      "source_count": 1,
+      "sources": [
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "'Hunger Games' Hits $500M Globally as 'Violent Night 2' Unwraps Third Place in Subdued Weekend",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/hunger-games-box-office-violent-night-2-spider-man-behemoth-1236770085/",
+      "source_count": 1,
+      "sources": [
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "SCOOP: Rohit Shetty and Ajay Devgn to attach Golmaal 5 trailer with Shah Rukh Khan's King",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-rohit-shetty-and-ajay-devgn-to-attach-golmaal-5-trailer-with-shah-rukh-khans-king/",
       "source_count": 2,
       "sources": [
-        "Variety",
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Hitmakers Photo Gallery: Raye, Olivia Rodrigo, Rosalía, Cardi B, Sienna Spiro, Katseye, Justin Bieber, Hilary Duff and Other Stars Celebrate 2026's Best",
-      "url": "https://variety.com/gallery/hitmakers-variety-photo-gallery-raye-olivia-rodrigo/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "'Heated Rivalry' Author Reveals Seasons 2 & 3 Have \"Finished Filming\"",
-      "url": "https://deadline.com/2026/12/heated-rivalry-author-reveals-seasons-2-3-finished-filming-1237241807/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Suge Knight Thinks 'Tupac Tapes' Interview Would Have Made Hip-Hop \"Way Better Today\" If Released In 1996",
-      "url": "https://deadline.com/2026/12/suge-knight-tupac-tapes-interview-would-made-hip-hop-way-better-1237241792/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Meghan McCain Apologizes For Comments About Savannah Guthrie's Thanksgiving Parade Coverage, Promises To \"Do Better\"",
-      "url": "https://deadline.com/2026/12/meghan-mccain-apologizes-savannah-guthrie-thanksgiving-parade-1237241788/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Kate Hudson Teases 'How To Lose A Guy In 10 Days' Sequel Is \"Cooking\"",
-      "url": "https://deadline.com/2026/12/kate-hudson-how-to-lose-a-guy-in-10-days-sequel-cooking-1237241763/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "ICG Publicists Awards Nominations: 'East of Eden,' 'Cupertino' Among Contenders for Best TV Publicity Campaign",
-      "url": "https://www.hollywoodreporter.com/news/general-news/icg-publicists-awards-nominations-2027-1236769018/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "Drake Fortnite Concert Sets Global Digital Concert Record With 19 Million Players",
-      "url": "https://www.hollywoodreporter.com/music/music-news/drake-fortnite-concert-global-record-digital-concert-1236770171/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "McKenna Grace Was Told She Was \"Too Old\" to Play Daphne in Netflix's 'Scooby-Doo'",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/mckenna-grace-too-old-daphne-netflix-scooby-doo-1236770150/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "'Vought Rising' Reveals Premiere Date and Trailer for 'The Boys' Spinoff",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/vought-rising-premiere-date-trailer-the-boys-spinoff-1236770109/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "Jake Gyllenhaal's 'Road House 2' Sets 2027 Release and Debuts First 8 Minutes",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/road-house-2-jake-gyllenhaal-sequel-release-date-trailer-1236770128/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
+        "Bollywood Hungama",
+        "Box Office carnage loading"
       ]
     },
     {
@@ -151,64 +188,48 @@
       ]
     },
     {
-      "title": "One Year of Dhurandhar: Jio Studios and B62 Studios announce theatrical marathon re-release of Dhurandhar and Dhurandhar The Revenge on March 19, 2027",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/one-year-of-dhurandhar-jio-studios-and-b62-studios-announce-theatrical-marathon-re-release-of-dhurandhar-and-dhurandhar-the-revenge-on-march-19-2027/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Maharashtra FDA suspends licences of Karan Johar-linked Neuma and Malaika Arora's Scarlett House Cafe after rats, cockroaches and reused oil found: Report",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/maharashtra-fda-suspends-licences-of-karan-johar-linked-neuma-and-malaika-aroras-scarlett-house-cafe-after-rats-cockroaches-and-reused-oil-found-report/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Why Mr. Bennet From Netflix's Pride & Prejudice Looks So Familiar",
-      "url": "https://www.tvline.com/2334963/mr-bennet-pride-and-prejudice-actor-rufus-sewell/",
+      "title": "Every Spin-Off Of ABC's Happy Days, Ranked",
+      "url": "https://www.tvline.com/2332259/happy-days-abc-spin-offs-ranked/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "5 Best Dolly Parton Christmas Specials, Ranked",
-      "url": "https://www.tvline.com/2336994/best-dolly-parton-christmas-specials-ranked/",
+      "title": "Why Cammie Raleigh From 9-1-1: Nashville Looks So Familiar",
+      "url": "https://www.tvline.com/2332255/cammie-raleigh-911-nashville-actress-kimberly-williams-paisley/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Why Linda Purl Left The Original Matlock After The First Season",
-      "url": "https://www.tvline.com/2336993/why-linda-purl-left-matlock/",
+      "title": "15 TV Shows To Watch If You Like Law & Order: SVU",
+      "url": "https://www.tvline.com/2337088/tv-shows-like-law-and-order-special-victims-unit/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Quote Of The Day By Sally Field: 'We Never Played Games. He Never Talked To Me. We Never Read A Book. He Would...'",
-      "url": "https://www.tvline.com/2336046/quote-of-the-day-sally-field-relationship-with-father/",
+      "title": "A Gilligan's Island Actor Was On Murder, She Wrote's Homage To A Classic Legal Drama Movie",
+      "url": "https://www.tvline.com/2327977/gilligans-island-actor-murder-she-wrote-homage-legal-drama-movie-12-angry-men/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "What To Watch Sunday: Tracker And Marshals Fall Finales, The Chosen Season 6 Finale, And More",
-      "url": "https://www.tvline.com/2335536/what-to-watch-december-6-2026-tv-shows-movies-streaming/",
+      "title": "Why Marshals Star Mo Brings Plenty Uses His Real Name In The Yellowstone Universe",
+      "url": "https://www.tvline.com/2333646/why-marshals-star-mo-brings-plenty-real-name-yellowstone/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Hallmark's Time Travel Christmas Movie Is A Perfect The Way Home Replacement",
-      "url": "https://www.tvline.com/2336700/a-grand-biltmore-christmas-hallmark-movie-a-way-home-replacement/",
+      "title": "Why Sophie O'Neil From The Hunting Wives Looks So Familiar",
+      "url": "https://www.tvline.com/2332862/sophie-oneil-the-hunting-wives-actress-brittany-snow/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -311,6 +332,14 @@
       ]
     },
     {
+      "title": "Power Rangers: Battle for the Grid Suddenly Delisting Across All Platforms",
+      "url": "https://www.ign.com/articles/power-rangers-battle-for-the-grid-suddenly-delisting-across-all-platforms",
+      "source_count": 1,
+      "sources": [
+        "IGN Games"
+      ]
+    },
+    {
       "title": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
       "url": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
       "source_count": 1,
@@ -338,14 +367,6 @@
     {
       "title": "Fortnite Infinite Kicks Off New Era With Major Gameplay Changes in Launch Trailer",
       "url": "https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer",
-      "source_count": 1,
-      "sources": [
-        "IGN Games"
-      ]
-    },
-    {
-      "title": "Another 99 Incredible Details in GTA 6",
-      "url": "https://www.ign.com/articles/another-99-incredible-details-in-gta-6",
       "source_count": 1,
       "sources": [
         "IGN Games"
@@ -400,48 +421,48 @@
       ]
     },
     {
-      "title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
+      "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
-      "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/",
+      "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony",
-      "url": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/",
+      "title": "What's your go-to cosy gaming soundtrack for the winter months?",
+      "url": "https://www.pcgamer.com/games/whats-your-go-to-cosy-gaming-soundtrack-for-the-winter-months/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "Thief: The Tarnished Mirror co-director says continuing the series is 'a privilege words can't describe'",
-      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-co-director-says-continuing-the-series-is-a-privilege-words-cant-describe/",
+      "title": "Andrew Hulshult, composer for Amid Evil, Dusk, and Doom, has almost 5,000 hours in Hunt: Showdown: 'I feel like I've corrupted most of the New Blood developers'",
+      "url": "https://www.pcgamer.com/gaming-industry/andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-almost-5-000-hours-in-hunt-showdown-i-feel-like-ive-corrupted-most-of-the-new-blood-developers/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "Thief Remastered made surgical QoL changes to its most controversial levels, but the devs thought 'layout changes would have crossed the line'",
-      "url": "https://www.pcgamer.com/games/sim/thief-remastered-made-surgical-qol-changes-to-its-most-controversial-levels-but-the-devs-thought-layout-changes-would-have-crossed-the-line/",
+      "title": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest",
+      "url": "https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/",
+      "title": "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'",
+      "url": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
@@ -456,19 +477,35 @@
       ]
     },
     {
-      "title": "Is Taylor Swift pregnant? Mind your own business",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yNU9EZ25pRnVOYU0zVnBzNWpxVS1iMXFPRnhUUXlzc3UydWZTbnB4NXNsTWhNVEtQbWxReV8yWE4wZzZvVC1UNjg1NlBHWWpIS2lkY2EyWEY3aHZUSU5QQnNSV3NweDk3TlpyN29zeUJhUkx3",
-      "source_count": 1,
-      "sources": [
-        "CNN"
-      ]
-    },
-    {
       "title": "World Bank aims to match record $100 billion funding round for poorest nations",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVl8yUG1vdEVmQ2hXLXJkQXV2bTRiMlFuRVhueU00Vm11Q1VNUVRwRlF4bXBxZlg5czhkMElITWl3UDliN19uWlNydVdya3BnU3RteG1UaTR3elVsM1hvQ1NyR0F5a2VaNUthUTFldkZ0MHhYVEFVSkRFMUd3cUZ6LUtabHhyNmdmZXpFRmxHYnREQ3h2M0FNVg",
       "source_count": 1,
       "sources": [
         "Yahoo Finance"
+      ]
+    },
+    {
+      "title": "Commission says Man City officials misled inquiry into club finances",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMFhXSmN0MWpfdTRtUnc5eVhfUUd2NkF4WG5hTVhKQkNsV2lROXJaTWJRNkJKNzVjS0dpYjNIZHZTUFIzLWxpTXIyeFBBbEFPbnBrX1BGRVdIWmNjcEJBOXFLVW92ZnZja0NzSGNkbkhhLUlDaWk2X0M0a3FscnBTSGpZX1BFX0YzU3Zwa1FGWGdJOThnTURwbkVMd1hEeFNXNkg0OUlta2dOVjdnQ2c",
+      "source_count": 1,
+      "sources": [
+        "CNA"
+      ]
+    },
+    {
+      "title": "Drone strikes Riyadh's Faisaliah Tower, no injuries reported",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdDJMWUg0SjJQSWszRmc0c040Snp4b3J6NUowNnlJakhzZmgwRzdxUTZ6MkhwU09yeWprSjhMTHI3WkRmMXRQTlpSWE1GQlBKSWdnaHNLYVF1QTNjd25KM2NZNE8wUDVpcVpJZXpWZ2hoUmVnMlRlYmFRSktSc1M1YzE2ZlhCOGVrbWlmU3NaM3VveHR3VEY2SdIBngFBVV95cUxPQnNfclppVFU5cWRBazZHX1pFcktBUnZJNmFyWHhnYWlyWHoxcWEyVzNQeDJYNkpUbHllMTlfOFlYSjhjdTVmTXIyR0Raal96dzJDbHVVeTByam80REhtb3gya1BGVmNsUGpfWmNyQm5fUVBFaEZndnJIdm9JMWI2OGRmVkp4N3BYSy12MVJvdFNFSW9DMlQ3S1pkSl9Jdw",
+      "source_count": 1,
+      "sources": [
+        "ThePrint"
+      ]
+    },
+    {
+      "title": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQldwVWR3em9TY096SmpFX1QwbXhwNjlJS3kyVGxfSjJVMFkxTlphS2hhekVEeHd2Y2hxQnJSUVZ2VnNjVFBPTWNSSHVQeWg3WjR1cGlRdG5OdHZXTzdrQTZWMWdxNHlFVkZSaThWZUN5eUtBVDZjWHNZT1ZaYWc2NGpR",
+      "source_count": 1,
+      "sources": [
+        "AOL.com"
       ]
     },
     {
@@ -480,67 +517,59 @@
       ]
     },
     {
-      "title": "Scientists break the code of a bird eggshell's biomechanics",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oSVVySW5WcUN3bGhOVGJYTGZzQkdkbHBKUmI2aF9RdXgwVFhhN3d1SHhmZjM0dXl0YjJfNzdVclJBNk1EX0tueTVFUHpHaEhSUGNBM1JaT2Z1TlBYMUF2NHB4cnNfRWRXa2pZMA",
-      "source_count": 1,
-      "sources": [
-        "Somoy News"
-      ]
-    },
-    {
-      "title": "Convoy of Venezuelan opposition leader Machado targeted with stones, bottles",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNE1uZDJjNHQxUXYxc1dRNW50X3ZFQWFoRkc0ZmJTTkpqSTBGTGxMeHBzRFpSLUxDNjVuQm4wU3BuTV9MQlJ4ZXFVbXo4Ny1VVjRDa1VvdlFVVEIyLV9WYURLOVBMdVhyMzVQMzFldkRYQ0E1RUk3OTVxMENZWE1LX0VKUUVZRDAyZGZCSDctMEQyOF9DZnpqc29HVjhwaGpGVnBiU3RvSXZ0Y2lOREt30gG0AUFVX3lxTFB2UF9wVWRkRUc0dnJuRTA1Zl9XZi11UlZ0TWhOaFNlNGJvc0JSLWRMTFF6SG9LdW84TkQ5dTVnRzEydmZQckpnQnBEUmZoUmxpVW5fN1R0ck84V3NpelctWGxwYWpwN0hPOW01TG94UFpCUHdhek1ScnA3al9JcmRYTUt0RGFWNHVBelk4VEJyYm5ZTF9EeUZyRXV2ZFlRU09aVUdHSXEwdDFPdFFVTVg2c0cwNA",
-      "source_count": 1,
-      "sources": [
-        "ThePrint"
-      ]
-    },
-    {
-      "title": "IndieWire's Casting Roundtable Celebrated the Search for This Year's Movie Stars",
-      "url": "https://www.indiewire.com/features/craft/craft-roundtables-casting-panel-watch-1235233478/",
-      "source_count": 1,
-      "sources": [
-        "Watch"
-      ]
-    },
-    {
-      "title": "Tatiana Maslany and Noah Segan Celebrate John Turturro, Who Inhabits Every Character 'Like a Rent-Controlled Apartment'",
-      "url": "https://www.indiewire.com/news/events/indiewire-honors-noah-segan-tatiana-maslany-john-turturro-1235233398/",
+      "title": "Costume Designer Trish Summerville Signed On to 'Cliff Booth' Without Knowing What Film David Fincher Was Making",
+      "url": "https://www.indiewire.com/news/events/costume-designer-trish-summerville-cliff-booth-1235233603/",
       "source_count": 1,
       "sources": [
         "IndieWire"
       ]
     },
     {
-      "title": "Ruth Madeley Pays Tribute to Judy Heumann at IndieWire Honors: 'It's Been the Privilege of a Lifetime' to Play the Activist",
-      "url": "https://www.indiewire.com/news/events/indiewire-honors-ruth-madeley-remembers-judy-heumann-1235233391/",
+      "title": "Rare Marilyn Monroe Photographs Reveal the Care Behind This Short Film About Time Travel",
+      "url": "https://www.indiewire.com/features/interviews/new-marilyn-monroe-photos-dark-paradise-short-film-1235233517/",
       "source_count": 1,
       "sources": [
         "IndieWire"
       ]
     },
     {
-      "title": "'Josephine' Director Beth de Araújo Calls for 'Equal Financing for Films Directed by Women'",
-      "url": "https://www.indiewire.com/news/events/josephine-beth-de-araujo-financing-women-directors-1235233481/",
+      "title": "'Project Hail Mary' Team Shares the Credit for Its Scene-Stealing Alien: 'We Play Rocky'",
+      "url": "https://www.indiewire.com/news/events/project-hail-mary-team-rocky-indiewire-honors-speech-1235233388/",
       "source_count": 1,
       "sources": [
         "IndieWire"
       ]
     },
     {
-      "title": "The 'Artificial' Cast Is Already So Sick of Talking About AI, Ike Barinholtz Is Ready to Vomit",
-      "url": "https://www.indiewire.com/news/events/artificial-cast-indiewire-honors-ike-barinholtz-1235233138/",
+      "title": "David Greaves Is 'Overcome' by the Reaction to 'Once Upon in Harlem' - a Film 54 Years in the Making",
+      "url": "https://www.indiewire.com/news/events/david-greaves-once-upon-in-harlem-reaction-1235233541/",
       "source_count": 1,
       "sources": [
         "IndieWire"
       ]
     },
     {
-      "title": "Jeon Do-yeon Says Her 'Possible Love' Performance Was Led by Lee Chang-dong Telling Her to 'Just Feel, Instead of Trying to Express'",
-      "url": "https://www.indiewire.com/news/events/jeon-do-yeon-possible-love-indiewire-honors-1235233259/",
+      "title": "Box Office: 'The Hunger Games: Sunrise on the Reaping' Crosses $500 Million Globally",
+      "url": "https://www.indiewire.com/news/box-office/hunger-games-sunrise-on-the-reaping-earns-500-million-1235233564/",
       "source_count": 1,
       "sources": [
         "IndieWire"
+      ]
+    },
+    {
+      "title": "Box Office: Pedro Pascal's 'Behemoth!' Fizzles with $2.7 Million Debut",
+      "url": "https://www.indiewire.com/news/box-office/box-office-pedro-pascal-behemoth-flops-1235233557/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
+      ]
+    },
+    {
+      "title": "Luigi Mangione's Family Speaks Out For First Time in Emotional Letters",
+      "url": "https://www.rollingstone.com/culture/culture-news/luigi-mangione-family-speaks-out-first-time-1235670576/",
+      "source_count": 1,
+      "sources": [
+        "Rolling Stone Culture"
       ]
     },
     {
@@ -584,49 +613,48 @@
       ]
     },
     {
-      "title": "Warren Buffett, 'Oracle' Billionaire Revered by Main Street and Wall Street, Dead at 96",
-      "url": "https://www.rollingstone.com/culture/culture-news/warren-buffett-oracle-billionaire-dead-obituary-1235667479/",
-      "source_count": 1,
-      "sources": [
-        "Rolling Stone Culture"
-      ]
-    },
-    {
-      "title": "Don Toliver Makes 'Saturday Night Live' Debut Following Release of 'NITROUS'",
-      "url": "https://www.billboard.com/music/rb-hip-hop/don-toliver-snl-debut-performance-nitrous-1236396307/",
-      "source_count": 2,
-      "sources": [
-        "Billboard",
-        "Billboard"
-      ]
-    },
-    {
-      "title": "Jennifer Hudson Meets the Pope, Headlines Vatican Concert With Aretha Franklin Classics",
-      "url": "https://www.billboard.com/music/music-news/jennifer-hudson-pope-leo-xiv-vatican-concert-1236396287/",
+      "title": "Amanda Seyfried Sings 'Mamma Mia' and Shares Hopes for Third Film During 'SNL' Monologue: Watch",
+      "url": "https://www.billboard.com/music/music-news/amanda-seyfried-snl-mamma-mia-3-monologue-1236396438/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "Inside Drake's Epic 'Fortnite' Concert: Captain X Reveal, Hit-Filled Setlist & More",
-      "url": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-recap-highlights-1236396269/",
+      "title": "'Grand Theft Auto VI: The Album' Spends Second Week Atop Billboard 200 Chart",
+      "url": "https://www.billboard.com/music/chart-beat/grand-theft-auto-iv-album-second-week-atop-billboard-200-1236396437/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "Taylor Swift Gushes Over Sabrina Carpenter as a Collaborator: 'She's Such a Spark'",
-      "url": "https://www.billboard.com/music/pop/taylor-swift-sabrina-carpenter-julia-roberts-interview-1236396260/",
+      "title": "Ella Langley Opens Up About Mental Health and the One Word That Defines Her Record-Breaking Year",
+      "url": "https://www.billboard.com/music/country/ella-langley-mental-health-record-breaking-year-interview-1236396390/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "Ariana Grande's 'Petal' Blooms Atop Pop Airplay Chart",
-      "url": "https://www.billboard.com/music/chart-beat/ariana-grande-petal-number-one-pop-airplay-1236396256/",
+      "title": "Drake's 'Fortnite' Concert Makes History With Record-Breaking Global Turnout",
+      "url": "https://www.billboard.com/music/music-news/drake-fortnite-concert-digital-attendance-record-1236396368/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
+      "title": "Ashe Celebrates First U.K. No. 1 Single With 'Stop the Wedding!'",
+      "url": "https://www.billboard.com/music/chart-beat/ashe-stop-the-wedding-number-one-uk-singles-chart-1236396331/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
+      "title": "Cliff Richard Becomes Oldest Male Solo Act to Hit No. 1 on U.K.'s LP Chart",
+      "url": "https://www.billboard.com/music/chart-beat/cliff-richard-number-one-uk-album-chart-1236396328/",
       "source_count": 1,
       "sources": [
         "Billboard"
@@ -681,53 +709,53 @@
       ]
     },
     {
-      "title": "Forgotten Realms Creator's New D&D Book Is a Return to Form",
-      "url": "https://www.polygon.com/dnd-forgotten-realms-guide-to-the-dalelands-ed-greenwood-review-interview/",
+      "title": "Apple TV's Masterclass Satire Series Is So Good, Even Its Weakest Episode Is a Masterpiece",
+      "url": "https://www.polygon.com/apple-the-studio-missing-reel-worst-episode/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "6 Perfect Star Trek Episodes That Prove Patrick Stewart Was Born to Play Picard",
-      "url": "https://www.polygon.com/star-trek-best-patrick-stewart-picard-episodes/",
+      "title": "Violent Night 3's Potential Setting Could Finally Reveal the Franchise's Biggest Mystery",
+      "url": "https://www.polygon.com/violent-night-3-story-setting-teasers/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "9 Best Books From the 21st Century That Hooked Me From the Opening Chapter",
-      "url": "https://www.polygon.com/best-books-21st-century-hooked-me-opening-chapter/",
+      "title": "New Switch 2 Game Finally Puts the Console's Most Overlooked Feature to Use",
+      "url": "https://www.polygon.com/mouse-work-impressions-switch-2/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays",
-      "url": "https://www.polygon.com/calvin-and-hobbes-best-christmas-comics/",
+      "title": "28 Years Later, Paramount's Near-Perfect Sci-Fi Classic is Officially Free on Streaming",
+      "url": "https://www.polygon.com/star-trek-insurrection-underrated-next-generation-movie/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History",
-      "url": "https://www.polygon.com/calvin-and-hobbes-best-rosalyn-quote-babysitter/",
+      "title": "Power Rangers' 2019 Fighting Game Is Going Offline This Month",
+      "url": "https://www.polygon.com/power-rangers-battle-for-the-grid-delisted/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "When Will 'Godzilla Minus Zero' Come to Streaming, Blu-ray, and DVD?",
-      "url": "https://www.polygon.com/godzilla-minus-zero-movie-streaming-release-date-vod-netflix/",
+      "title": "GTA 6 Proves More Games Need to Embrace Failure",
+      "url": "https://www.polygon.com/gta-6-mission-failure-shark-breakfast-run/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     }
   ],
-  "summary": "Verified intelligence gathered across 90 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 94 deduplicated editorial clusters."
 }
