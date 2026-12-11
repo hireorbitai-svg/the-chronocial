@@ -1,135 +1,174 @@
 {
-  "timestamp": "2026-12-11T01:08:34.895304+00:00",
-  "headline_count": 87,
+  "timestamp": "2026-12-11T17:41:46.857132+00:00",
+  "headline_count": 91,
   "headlines": [
     {
-      "title": "Rainn Wilson Says 'The Office' Got Him Out of $17,000 Debt",
-      "url": "https://variety.com/2026/tv/news/rainn-wilson-the-office-got-him-out-of-debt-1236971983/",
+      "title": "'Avengers: Doomsday' Score Drops Online, Including 15-Minute 'Doctor Doom' Track and 'End Credits' Music",
+      "url": "https://variety.com/2026/film/news/avengers-doomsday-soundtrack-doctor-doom-song-1236972550/",
       "source_count": 1,
       "sources": [
         "Variety"
       ]
     },
     {
-      "title": "'South Park' Season 29 Grows 21% in Ratings and 3% in Multiplatform Viewership",
-      "url": "https://variety.com/2026/tv/ratings/south-park-season-29-grows-ratings-and-viewership-1236971919/",
+      "title": "'From' Wraps Production on Fifth and Final Season",
+      "url": "https://variety.com/2026/tv/news/from-final-season-5-production-wrap-1236972577/",
       "source_count": 1,
       "sources": [
         "Variety"
       ]
     },
     {
-      "title": "How Andrew Scott's Hamlet Inspired 'Elsinore' Score's Bold Evolution",
-      "url": "https://variety.com/2026/artisans/news/elsinore-score-composer-stefan-gregory-hamlet-1236971849/",
+      "title": "Stephan James to Star in 'Molepeople' From Paramount Primal, Blumhouse Atomic (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/news/stephan-james-molepeople-ben-mendelsohn-1236958161/",
       "source_count": 1,
       "sources": [
         "Variety"
       ]
     },
     {
-      "title": "FilmQuest's Inaugural Marché du Cthulhu Market Lands Four Deals Ahead of 2027 Return (EXCLUSIVE)",
-      "url": "https://variety.com/2026/film/news/filmquest-inaugural-marche-du-cthulhu-market-four-deals-1236971801/",
+      "title": "Netflix Lands FIFA Men's World Cup Streaming Rights for 2030 and 2034 in $3.5 Billion-Plus Deal: Report",
+      "url": "https://variety.com/2026/tv/news/netflix-fifa-world-cup-streaming-rights-2030-2034-1236972516/",
       "source_count": 1,
       "sources": [
         "Variety"
       ]
     },
     {
-      "title": "TelevisaUnivision Names Juan Pablo Newman CEO, Replacing Daniel Alegre",
-      "url": "https://variety.com/2026/tv/news/televisaunivision-juan-pablo-newman-ceo-daniel-alegre-1236971952/",
-      "source_count": 3,
+      "title": "Ian McKellen and Channing Tatum Didn't Understand a Key 'Avengers: Doomsday' Moment While Filming: 'Do You Know What's Going on in This Scene?'",
+      "url": "https://variety.com/2026/film/news/ian-mckellen-channing-tatum-avengers-doomsday-1236972435/",
+      "source_count": 1,
       "sources": [
-        "Variety",
+        "Variety"
+      ]
+    },
+    {
+      "title": "'Mother Bhumi' Director Chong Keat Aun Unveils Comfort Women Drama, 'Comb Sister' Film at Hainan Festival",
+      "url": "https://variety.com/2026/film/festivals/mother-bhumi-director-chong-keat-aun-two-new-films-hainan-1236972521/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Kingsley Ben-Adir To Star In Josh Giuliano's Next Pic 'Occupant' From Focus Features & Blumhouse Atomic",
+      "url": "https://deadline.com/2026/12/kingsley-ben-adir-occupant-blumhouse-movie-1237248170/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Brett Gelman & Zachary Gordon Headline '70s L.A.-Set 'The Gucci Diaries'",
+      "url": "https://deadline.com/2026/12/brett-gelman-zachary-gordon-gucci-diaries-movie-1237248197/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Maggie Siff Among Final Additions To Searchlight's 'The Families Stone' As Production Wraps",
+      "url": "https://deadline.com/2026/12/the-family-stone-sequel-movie-new-cast-maggie-siff-1237248202/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Elevate Entertainment Signs Filmmaker Gregory Kasunich",
+      "url": "https://deadline.com/2026/12/gregory-kasunich-signs-elevate-entertainment-1237248175/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Skyh Black, Shannon Thornton & Jason London Lead Cast In 'The Door Beneath The House'",
+      "url": "https://deadline.com/2026/12/skyh-black-shannon-thornton-jason-london-door-beneath-house-1237248167/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "J.K. Rowling To Skip HBO's 'Harry Potter' Series World Premiere In London",
+      "url": "https://deadline.com/2026/12/jk-rowling-skip-hbo-harry-potter-series-premiere-london-1237246533/",
+      "source_count": 2,
+      "sources": [
         "Deadline Hollywood",
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "'The Murder of JonBenet Ramsey' Cast Guide: Who's Who in Netflix's True Crime Series",
-      "url": "https://variety.com/lists/murder-of-jonbenet-ramsey-cast-guide-netflix-true-crime/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "'Mistletoe Murders' Renewed For Expanded Season 4 By Hallmark",
-      "url": "https://deadline.com/2026/12/mistletoe-murders-renewed-season-4-hallmark-sarah-drew-1237247153/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "'Artificial' Composer Damon Albarn & Director Luca Guadagnino On Depicting The \"Deepest Hallucinatory Recesses Of Man In His Cave\" Through Music",
-      "url": "https://deadline.com/2026/12/artificial-damon-albarn-interview-1237247495/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "'Tenzing': Read The Screenplay That Reframes The Historic First Ascent Of Mount Everest",
-      "url": "https://deadline.com/2026/12/tenzing-script-luke-davies-read-the-screenplay-1237247006/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Robert Pattinson Found Out About James Bond Casting \"20 Minutes\" Before It Was Announced: \"Oh Ok, It's Happening\"",
-      "url": "https://deadline.com/2026/12/robert-pattinson-james-bond-casting-20-minutes-before-announced-1237247389/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Oscar Contender 'Barbara Forever,' About Pioneering Lesbian Filmmaker Barbara Hammer, Earns Awards For Doc's Director, Editor, And Composer",
-      "url": "https://deadline.com/2026/12/barbara-forever-interview-director-brydie-oconnor-composer-taul-katz-1237247395/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Alec Baldwin Says Americans Must Become \"One Among Many\" in a Global World",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/alec-baldwin-global-world-tribeca-lisboa-trump-1236774507/",
+      "title": "Ludwig Göransson Built 'The Odyssey' Score With 35 Bronze Gongs and an Ancient Flute",
+      "url": "https://www.hollywoodreporter.com/movies/movie-features/the-odyssey-ludwiggoransson-score-greece-1236769980/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Lola Blankets x Rare Beauty: Selena Gomez's Favorite Throw Meets Her Signature Blush Shades",
-      "url": "https://www.hollywoodreporter.com/lifestyle/shopping/rare-beauty-lola-blankets-discount-code-2026-selena-gomez-collab-1236774325/",
+      "title": "Maggie Gyllenhaal on Why She Chose Dakota Johnson and Ellen Burstyn As Her Two Marilyn Monroes in 'Flesh Impact' Short Film",
+      "url": "https://www.hollywoodreporter.com/movies/movie-features/reimagining-marilyn-monroe-maggie-gyllenhaal-1236766658/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Is Dario Amodei the Worst Time Person of the Year Choice in Recent Memory or Just the Weirdest?",
-      "url": "https://www.hollywoodreporter.com/news/general-news/dario-amodei-time-person-of-the-year-won-read-cover-1236774376/",
+      "title": "Alec Baldwin Says Donald Trump Has Left Americans \"Spiritually Exhausted\"",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/alec-baldwin-trump-era-spiritually-exhausted-1236774825/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "The Sisters Helping Guide Next Era of Hollywood's Favored Luxury Fashion House Brunello Cucinelli",
-      "url": "https://www.hollywoodreporter.com/lifestyle/style/brunello-cucinelli-sisters-camilla-carolina-interview-1236773363/",
+      "title": "Gavin Newsom Appoints Exec Who Built $1.8 Billion AI-Led Startup to California Film Commission",
+      "url": "https://www.hollywoodreporter.com/business/business-news/gavin-newsom-california-film-commission-1236774799/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Streaming Ratings: 'Hunting Wives' Shoots Back Onto Charts With Season 2 Premiere",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/streaming-ratings-nov-23-29-2026-1236774375/",
+      "title": "Lucien Laviscount Felt Destined for Alfie in 'Emily in Paris.' Now He's Deciding What's Next",
+      "url": "https://www.hollywoodreporter.com/tv/tv-features/lucien-laviscount-emily-in-paris-s6-tyler-perry-interview-1236772340/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "First look of Yashvardhan Ahuja from Sajid Khan's Hero Ki Horrorine out, film to release on February 5, 2027",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/first-look-of-yashvardhan-ahuja-from-sajid-khans-hero-ki-horrorine-out-film-to-release-on-february-5-2027/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "Anand Pandit and Vikram Bhatt's 1920: Cold Winter begins filming today, stars Ahan Shetty, Anya Singh and Larissa Bonesi",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/anand-pandit-and-vikram-bhatts-1920-cold-winter-begins-filming-today-stars-ahan-shetty-anya-singh-and-larissa-bonesi/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "Dhanda Nyoliwala signs exclusive partnership with Warner Music India, eyes wider global reach for Haryanvi music",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/dhanda-nyoliwala-signs-exclusive-partnership-with-warner-music-india-eyes-wider-global-reach-for-haryanvi-music/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "Gauri Khan's Mumbai restaurant TORII shut after FDA action over food safety violations: Report",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/gauri-khans-mumbai-restaurant-torii-shut-after-fda-action-over-food-safety-violations-report/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
       ]
     },
     {
@@ -149,83 +188,83 @@
       ]
     },
     {
-      "title": "BREAKING: Avengers: Doomsday passed by CBFC with ZERO cuts; longer than Avengers: Infinity War by JUST 37 seconds; after Salman Khan's Maatrubhumi, CBFC chairman himself signs the censor certificate",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-avengers-doomsday-passed-by-cbfc-with-zero-cuts-longer-than-avengers-infinity-war-by-just-37-seconds-after-salman-khans-maatrubhumi-cbfc-chairman-himself-signs-the-censor-certi/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Jumanji: Open World AVOIDS Christmas clash with Shah Rukh Khan's King in India, to now release on December 31",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/jumanji-open-world-avoids-christmas-clash-with-shah-rukh-khans-king-in-india-to-now-release-on-december-31/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Trailer of Sanjay Leela Bhansali's Love & War set to be launched on December 10",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/trailer-of-sanjay-leela-bhansalis-love-war-set-to-be-launched-on-december-10/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Rajkummar Rao and Keerthy Suresh's Raftaar postponed again; film now set for February 26, 2027 release",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/rajkummar-rao-and-keerthy-sureshs-raftaar-postponed-again-film-now-set-for-february-26-2027-release/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Casting News: Colin Farrell's Prime Video Drama, The Corrections Adds Sarah Pidgeon, And More",
-      "url": "https://www.tvline.com/2342952/colin-farrell-cast-we-begin-at-the-end-prime-video-sarah-pidgeon-cast-the-corrections/",
+      "title": "Before Diagnosis: Murder, Barry Van Dyke Starred In A Forgotten '80s Western Series",
+      "url": "https://www.tvline.com/2338064/barry-van-dyke-forgotten-80s-western-series-gun-shy/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Off Campus Season 2 First Look Photos, Allie And Dean's Romance Teased By Stars",
-      "url": "https://www.tvline.com/2342904/off-campus-season-2-first-look-photos-allie-dean-romance/",
+      "title": "Don Knotts Played Three Different Scooby-Doo Characters",
+      "url": "https://www.tvline.com/2338106/don-knotts-three-different-scooby-doo-characters/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "5 Hunger Games Characters Whose Stories Deserve A TV Series",
-      "url": "https://www.tvline.com/2335969/hunger-games-characters-stories-deserve-tv-series/",
+      "title": "Matlock's Andy Griffith Wasn't Too Concerned About Learning The Law For The Show",
+      "url": "https://www.tvline.com/2338090/matlock-andy-griffith-not-concerned-about-learning-law/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Boston Blue Kills Off [Spoiler] As Danny And Baez's Worst Nightmare Unfolds (Exclusive Sneak Peek)",
-      "url": "https://www.tvline.com/2342666/boston-blue-danny-baez-elena-kidnapped-grandmother-killed-video/",
+      "title": "5 Best ABC Western TV Shows Of All Time, Ranked",
+      "url": "https://www.tvline.com/2338085/best-abc-western-tv-shows-ranked/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "NCIS: Origins Video: Ziva Runs And Guns With Gibbs In Cote De Pablo's Return",
-      "url": "https://www.tvline.com/2342644/ncis-origins-cote-de-pablo-return-ziva-season-3-video/",
-      "source_count": 1,
-      "sources": [
-        "Watch"
-      ]
-    },
-    {
-      "title": "Einstein Trailer: Matthew Gray Gubler And Melissa Fumero Make A Quirky Crime-Solving Team In New CBS Procedural",
-      "url": "https://www.tvline.com/2342398/einstein-full-trailer-matthew-gray-gubler-melissa-fumero-cbs/",
+      "title": "5 Best Sitcom Adaptations Of A Christmas Carol",
+      "url": "https://www.tvline.com/2343405/a-christmas-carol-best-sitcom-adaptations-ranked/",
       "source_count": 1,
       "sources": [
         "TVLine"
+      ]
+    },
+    {
+      "title": "Big Changes Are Coming To Disney+ In 2027",
+      "url": "https://www.tvline.com/2338069/disney-plus-2027-changes-explained/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
+      ]
+    },
+    {
+      "title": "Share of the Week: Grand Theft Auto VI",
+      "url": "https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/",
+      "source_count": 1,
+      "sources": [
+        "PlayStation Blog"
+      ]
+    },
+    {
+      "title": "The Game Awards 2026 highlights: 27 games coming to PlayStation",
+      "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/",
+      "source_count": 1,
+      "sources": [
+        "PlayStation Blog"
+      ]
+    },
+    {
+      "title": "[Asia] PlayStation Store: November 2026's top downloads",
+      "url": "https://blog.playstation.com/2026/12/10/20261211-top/",
+      "source_count": 1,
+      "sources": [
+        "PlayStation Blog"
+      ]
+    },
+    {
+      "title": "God of War Laufey's new Story Trailer showcases Faye's deadly magic",
+      "url": "https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/",
+      "source_count": 1,
+      "sources": [
+        "PlayStation Blog"
       ]
     },
     {
@@ -245,209 +284,206 @@
       ]
     },
     {
-      "title": "PlayStation Plus Game Catalog for December: Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins and more",
-      "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
-      "source_count": 1,
-      "sources": [
-        "PlayStation Blog"
-      ]
-    },
-    {
-      "title": "Gran Turismo 7 Spec IV (Part 2) launches today, The Playerbase winner announced",
-      "url": "https://blog.playstation.com/2026/12/09/gran-turismo-7-spec-iv-part-2-launches-today-the-playerbase-winner-announced/",
-      "source_count": 1,
-      "sources": [
-        "PlayStation Blog"
-      ]
-    },
-    {
-      "title": "Payday: Aces High brings action-filled heists to PS VR2 in 2027",
-      "url": "https://blog.playstation.com/2026/12/08/payday-aces-high-brings-action-filled-heists-to-ps-vr2-in-2027/",
-      "source_count": 1,
-      "sources": [
-        "PlayStation Blog"
-      ]
-    },
-    {
-      "title": "Relive your year of gaming with PlayStation Wrap-Up 2026, available starting this week",
-      "url": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/",
-      "source_count": 1,
-      "sources": [
-        "PlayStation Blog"
-      ]
-    },
-    {
-      "title": "Return to Arrakis with Microsoft Flight Simulator 2024 Dune Ornithopter Expansion",
-      "url": "https://news.xbox.com/en-us/2026/12/10/return-to-arrakis-with-microsoft-flight-simulator-2024-dune-ornithopter-expansion/",
+      "title": "Inside ARK: Survival Ascended's 2026 and Beyond",
+      "url": "https://news.xbox.com/en-us/2026/12/11/ark-survival-ascended-2026-and-beyond/",
       "source_count": 1,
       "sources": [
         "Xbox Wire"
       ]
     },
     {
-      "title": "Bringing RuneScape's Iconic Prayer Skill to Dragonwilds",
-      "url": "https://news.xbox.com/en-us/2026/12/10/bringing-runescapes-iconic-prayer-skill-to-dragonwilds/",
+      "title": "Next Week on XBOX: New Games for December 14 to 18",
+      "url": "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18/",
       "source_count": 1,
       "sources": [
         "Xbox Wire"
       ]
     },
     {
-      "title": "Free Play Days - EA SPORTS Takeover: FC 27, Madden NFL 27, NHL 27, and More",
-      "url": "https://news.xbox.com/en-us/2026/12/10/free-play-days-ea-sports-takeover-december-2026/",
+      "title": "From Springfield to Okinawa: New XBOX Announcements from The Game Awards 2026",
+      "url": "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/",
       "source_count": 1,
       "sources": [
         "Xbox Wire"
       ]
     },
     {
-      "title": "Celebrate Avengers: Doomsday with XBOX",
-      "url": "https://news.xbox.com/en-us/2026/12/10/xbox-avengers-doomsday-doombox-controller/",
+      "title": "Race to the Top in Forza Horizon 6: Racers Paradise, Coming January 21",
+      "url": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
       "source_count": 1,
       "sources": [
         "Xbox Wire"
       ]
     },
     {
-      "title": "The Most Requested Online Co-op Feature Comes to Lost Twins 2 in the New Update",
-      "url": "https://news.xbox.com/en-us/2026/12/09/the-most-requested-online-co-op-feature-comes-to-lost-twins-2/",
+      "title": "The Fall of Sil Myrrha Revealed: A Puzzle-Adventure Set in the Universe of Chants of Sennaar",
+      "url": "https://news.xbox.com/en-us/2026/12/10/the-fall-of-sil-myrrha-revealed/",
       "source_count": 1,
       "sources": [
         "Xbox Wire"
       ]
     },
     {
-      "title": "EA SPORTS Week Returns to XBOX",
-      "url": "https://news.xbox.com/en-us/2026/12/09/ea-sports-week/",
+      "title": "Spyro: A Realm Beyond Arrives April 2, 2027- Here's How It Became a True Open World Game for the First Time",
+      "url": "https://news.xbox.com/en-us/2026/12/10/spyro-a-realm-beyond-arrives-april-2-2027/",
       "source_count": 1,
       "sources": [
         "Xbox Wire"
       ]
     },
     {
-      "title": "Save Mass Effect Campaign Comes to The Game Awards With a Mobile Billboard Driving Around LA",
-      "url": "https://www.ign.com/articles/save-mass-effect-campaign-comes-to-the-game-awards-with-a-mobile-billboard-driving-around-la",
-      "source_count": 1,
-      "sources": [
-        "IGN Games"
-      ]
-    },
-    {
-      "title": "LIVE: The Game Awards 2026 Set for Big Reveals, but Who Will Win Game of the Year?",
-      "url": "https://www.ign.com/articles/the-game-awards-2026-live",
-      "source_count": 3,
+      "title": "CD Projekt Red On Why \"Larger Than Life\" Lady Gaga is a Perfect Fit for The Witcher 4",
+      "url": "https://www.ign.com/articles/cd-projekt-red-on-why-larger-than-life-lady-gaga-is-a-perfect-fit-for-the-witcher-4",
+      "source_count": 2,
       "sources": [
         "IGN Games",
-        "Polygon",
+        "GameSpot"
+      ]
+    },
+    {
+      "title": "The Lord of the Rings: Legolas Details Reveal What Kind of Game Crystal Dynamics Is Making",
+      "url": "https://www.ign.com/articles/the-lord-of-the-rings-legolas-details-reveal-what-kind-of-game-crystal-dynamics-is-making",
+      "source_count": 2,
+      "sources": [
+        "IGN Games",
         "Polygon"
       ]
     },
     {
-      "title": "How to Play the Resident Evil Games in Chronological Order",
-      "url": "https://www.ign.com/articles/resident-evil-games-in-order",
+      "title": "Here's Why This Baldur's Gate 3 Mod Just Won The Top Prize In a New Category at The Game Awards",
+      "url": "https://www.ign.com/articles/why-a-baldurs-gate-3-mod-won-at-the-game-awards",
       "source_count": 1,
       "sources": [
         "IGN Games"
       ]
     },
     {
-      "title": "Embracer CEO Says Proving Company Can Lead Lord of the Rings Is 'Going to Take Time,' After It Went Through 2 Years of 'Reset Mode'",
-      "url": "https://www.ign.com/articles/embracer-ceo-says-proving-company-can-lead-lord-of-the-rings-is-going-to-take-time-after-it-went-through-2-years-of-reset-mode",
+      "title": "BioShock Remake Devs Consulted With Original Creator Ken Levine",
+      "url": "https://www.ign.com/articles/bioshock-remake-devs-consulted-with-original-creator-ken-levine",
       "source_count": 1,
       "sources": [
         "IGN Games"
       ]
     },
     {
-      "title": "Humble's Award Nomination Bundle Includes Citizen Sleeper, Disco Elysium, and 6 More Games for $15",
-      "url": "https://www.ign.com/articles/humble-bundle-award-nomination-bundle-2026",
+      "title": "Star Wars: Knights of the Old Republic Remake Dev Says It Hasn't Signed Any Xbox Game Pass Day One Deals Yet",
+      "url": "https://www.ign.com/articles/knights-of-the-old-republic-remake-isnt-confirmed-for-game-pass-no-release-date",
       "source_count": 1,
       "sources": [
         "IGN Games"
       ]
     },
     {
-      "title": "BioShock: Legacy Collection Update Shadow-Drops, Adds Lore-Expanding Collectibles, New Achievements, and More",
-      "url": "https://www.ign.com/articles/bioshock-legacy-collection-update-shadow-drops-adds-lore-expanding-collectibles-new-achievements-and-more",
-      "source_count": 3,
+      "title": "How the BioShock Remake Aims To Improve a Classic - 'If We Weren't Cataloging the Biggest Criticisms and Trying To Address Them, We Would Be Making a Mistake'",
+      "url": "https://www.ign.com/articles/how-the-bioshock-remake-aims-to-improve-a-classic-if-we-werent-cataloging-the-biggest-criticisms-and-trying-to-address-them-we-would-be-making-a-mistake",
+      "source_count": 1,
       "sources": [
-        "IGN Games",
-        "GameSpot",
+        "IGN Games"
+      ]
+    },
+    {
+      "title": "The Best Mobile Games Of 2026 For iOS And Android",
+      "url": "https://www.gamespot.com/articles/the-best-mobile-games-of-2026-for-ios-and-android/",
+      "source_count": 1,
+      "sources": [
+        "GameSpot"
+      ]
+    },
+    {
+      "title": "Don't Expect Future Remedy Games To Follow Control Resonant's New Direction",
+      "url": "https://www.gamespot.com/articles/dont-expect-future-remedy-games-to-follow-control-resonants-new-direction/",
+      "source_count": 1,
+      "sources": [
+        "GameSpot"
+      ]
+    },
+    {
+      "title": "The Duskbloods Is Getting Switch 2 Console, And It Looks Incredible",
+      "url": "https://www.gamespot.com/articles/the-duskbloods-is-getting-switch-2-console-and-it-looks-incredible/",
+      "source_count": 1,
+      "sources": [
+        "GameSpot"
+      ]
+    },
+    {
+      "title": "Kingdom Hearts 4 Teased Final Fantasy's Return Before Vincent Rose From The Dead",
+      "url": "https://www.gamespot.com/articles/kingdom-hearts-4-teased-final-fantasys-return-before-vincent-rose-from-the-dead/",
+      "source_count": 1,
+      "sources": [
+        "GameSpot"
+      ]
+    },
+    {
+      "title": "Capcom Got 13 Nominations At The Game Awards And Somehow Won Absolutely Nothing",
+      "url": "https://www.gamespot.com/articles/capcom-got-13-nominations-at-the-game-awards-and-somehow-won-absolutely-nothing/",
+      "source_count": 1,
+      "sources": [
+        "GameSpot"
+      ]
+    },
+    {
+      "title": "After more than 3 years in early access, Witchfire, the 'RPG shooter' where you do murders for the Vatican, is set to launch in February",
+      "url": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february/",
+      "source_count": 1,
+      "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "The Game Awards 2026: All The Biggest Announcements And Games",
-      "url": "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/",
-      "source_count": 3,
+      "title": "All Silksong Groll Egg locations: How to complete Egg Gathering",
+      "url": "https://www.pcgamer.com/games/action/silksong-groll-egg-locations-egg-gathering/",
+      "source_count": 1,
       "sources": [
-        "GameSpot",
-        "GameSpot",
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "It feels like we're already in the cyberpocalypse",
+      "url": "https://www.pcgamer.com/software/security/it-feels-like-were-already-in-the-cyberpocalypse/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "I grew up with Spyro, and I'm actually glad the new game'll be trying something new",
+      "url": "https://www.pcgamer.com/games/action/i-grew-up-with-spyro-and-im-actually-glad-the-new-gamell-be-trying-something-new/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "How to start Sea of Sorrow in Silksong",
+      "url": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-how-to-start-access/",
+      "source_count": 2,
+      "sources": [
+        "PC Gamer",
         "Polygon"
       ]
     },
     {
-      "title": "Level-5's Harsh Professor Layton Content Rules Are Causing Consternation For Fans",
-      "url": "https://www.gamespot.com/articles/level-5s-harsh-professor-layton-content-rules-are-causing-consternation-for-fans/",
-      "source_count": 1,
-      "sources": [
-        "GameSpot"
-      ]
-    },
-    {
-      "title": "GTA 6 Online Might Not Be Here For A While, Report Says",
-      "url": "https://www.gamespot.com/articles/gta-6-online-might-not-be-here-for-a-while-report-says/",
-      "source_count": 1,
-      "sources": [
-        "GameSpot"
-      ]
-    },
-    {
-      "title": "Xbox's New Doombox Console Is Dressed Better Than You Are",
-      "url": "https://www.gamespot.com/articles/xboxs-new-doombox-console-is-dressed-better-than-you-are/",
-      "source_count": 1,
-      "sources": [
-        "GameSpot"
-      ]
-    },
-    {
-      "title": "Besiege Together brings 4-player co-op chaos to the hit medieval destruction simulator",
-      "url": "https://www.pcgamer.com/games/action/besiege-together-brings-4-player-co-op-chaos-to-the-hit-medieval-destruction-simulator/",
+      "title": "That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…",
+      "url": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "WoW: Forever's new raid is demolishing players more than Blizzard intended: 'I think it's pretty safe to say the raids were a bit harder than we expected'",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-new-raid-is-demolishing-players-more-than-blizzard-intended-i-think-its-pretty-safe-to-say-the-raids-were-a-bit-harder-than-we-expected/",
+      "title": "Family behind Lego to take full control of Legoland operator Merlin",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdlBucVNnVTRocHZLUGsyWnk3N0ZVUHVqLVZwTWVTTXBURnR2alN6YmNmc0Z6a1B0bWhoYTdQVFhxY2QxaUtpdUlnRmcycE80bEJreW54dTBGSTYtMlo4VDRsTDlOTDVlOVdleEhkVjZrN0kzWW1XUDFfSUc1YW4yQ1ZwdkV5TlhKbmNMbGxnN3ZuY2Y5MnlRRFdEMFlVVjJSb0V4NW1EUklSNlp2WGRGd1NEUzFfUzRURjFoYW1HUlM",
       "source_count": 1,
       "sources": [
-        "PC Gamer"
+        "Reuters"
       ]
     },
     {
-      "title": "Get the world's first 'quadruple-A' game for free in the Epic Games Store's 2026 Holiday Sale",
-      "url": "https://www.pcgamer.com/games/get-the-worlds-first-quadruple-a-game-for-free-in-the-epic-games-stores-2026-holiday-sale/",
+      "title": "Reuters Entertainment News Summary",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlBpbDBzU2ExcGxQYnlpY2RpeXpOTVVOeGZvZncyalJnQXdDNUJ4S1A0SjI2UFdvLWNqeUUzSWVhME4wb3Z5VjF4cURybHNHVklHWk9FNW5SSXV4aUF3RUMtVmtsRVBQaERMdkdiN0dUXzEzZGswUE9jNm81VXJ4c3VCRzZLUVZ3dzVjMkx2Vkdwd0xyYUoxddIBngFBVV95cUxQYXhLS1JHeGhmWEpaS2ljSHZDUGVxeHFyOWRleHVNbEhBalR3b292TUYzVkhPaU9TOTktb0hWdGNCYXlKYndqU1lEb2traFhpNERUYW9PMVd4bmZFYU1wQTJmMXJDVmljcWVWV29QeDBwQ05rdG9Ob0FRYlMtaVNVZk1OOGN5WnZOM3ZHYWtyRnJaQ2dXVVdvMEFGTnZPZw",
       "source_count": 1,
       "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "Arkheron devs kick off a last-ditch effort to save the game after player numbers spike following closure announcement",
-      "url": "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "Here's the Path of Exile 2 release time for your region",
-      "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-launch-times/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
+        "Devdiscourse"
       ]
     },
     {
@@ -460,35 +496,59 @@
       ]
     },
     {
-      "title": "Foreign actor breaches U.S. Cyber Command networks; Chinese code found",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaU02T3E5YVJnTTZnN0ctVEZHVDlJSGdQTjM3dFRVenVsMnFkV005VmNkdHFfREZEMzRIOS1UeEoyUHdkLXlSMXptU2xyVVlnR3phbmFDT3FxWjVOT1ZqYlpJZ2pRYko1dTF6U0NlaFZucmw1TG5EeFpDR0Y1S2VfX3MzMWtyTVdKWm1teDFQd0U2c2YzREs4RlcxTnbSAZwBQVVfeXFMTmlNNk9xOWFSZ002ZzdHLVRGR1Q5SUhnUE4zN3RUVXp1bDJxZFdNOVZjZHRxX0RGRDM0SDktVHhKMlB3ZC15UjF6bVNsclVZZ0d6YW5hQ09xcVo1Tk9WamJaSWdqUWJKNXUxelNDZWhWbnJsNUxuRHhaQ0dGNUtlX19zMzFrck1XSlptbXgxUHdFNnNmM0RLOEZXMU52",
-      "source_count": 1,
-      "sources": [
-        "Chosunbiz"
-      ]
-    },
-    {
-      "title": "JPMorgan plans London HQ that will be one of Europe's largest buildings",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ21IQ25NUVRGYnVicEw4cWJIb1lUR0VZTTNHcXZhQk5SN3N5UWNER05HdThyVTQxeGc4dHpKVmF2OXhleFEyS2ZEaFlmZ2dsQTd6Y1lyYTF2SlQzbUhTY2l6OVZZRnBnMVNDekF3WHBmb0F3SmgxNHJzTUhCUlVTdV9ZckpOWUNLdkh1WkRKVlpWSlJWcDZnUERUNUhVSnNGalNVQldSVzVBejNZXzJB",
-      "source_count": 1,
-      "sources": [
-        "New York Post"
-      ]
-    },
-    {
-      "title": "D4vd's wrongful death lawsuit dismissed at request of slain teen's parents",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdG82bVhVV0ZUNmNYWV9CQ05kQUU0MXpWTm4tTXlaQ1dDeXE1eUlWajRPMmY1T3FsVE4yMVVUWlFNQmNuT0tudE9pVlowdlAxcmtxbDE4QXFJbVpFXzdlSm0xWjBIZHo2ZjRRWWpxRmJMZWNNMDYybTQ0NjdVaGhFUUF0WDJmTVR6YVNNb2lSY2xpZE1NTmNUWGRQSjl1Z2Vxd3AyZ0IwZmpOZTRnUTJPUEpzdFBvM1Fyck1iMWhIUUJQZXpqTG5vN0NEX005alZZWXBIVFQyeG9UUEV3MUo5WQ",
+      "title": "Quentin Tarantino says classical masculinity is missing from Hollywood today",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSEs3NVotNUVsaERZQkY1U2JXdUtWWEk4NUk0b0plSkp4QTJObXBwSGZrbGMtXzJjUmlxbmQtMG9FVDhFd19YWmdNZlVnVnFzX1MwSl9KZjZmZUdVYXg4NEVQXzRyV0FVdGxLVE9rakxWcEI2bjBCNjJuT3VXcjBtdXY3SVdZVXJnSC1qUlB2dGY2Q19waVB4a05Ucnp1VEpLbDZLcl95SFVOcEk3blBkT2Rib19oSWlLRDBsWFJaa01kLXZzSHc3TGtZLURMc3hPcVZ0MVFGT0F2WDA",
       "source_count": 1,
       "sources": [
         "ANI News"
       ]
     },
     {
-      "title": "Jamie Miller's 'last try' led to chart topper 'Babydoll'",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWjV0V09wOXpiNnpPMEJ0WTBGQlBNRzlhd290cnppNVRpMGUyRElIY3NkQ3doSlZKNzNzZTJHZUh3bnJtd0N2cnNiQjFDU3NWSWJEcU02ci1KQVJSZzBOUFZhZEpGem1STEVnWFpvaGJvVU1WeW91U3NEekl3TXE1OA",
+      "title": "Madison Square Garden Entertainment Corp - On Dec 10, Authorized Share Repurchase Program Up To $100 Million Class A Common Stock - SEC Filing",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQTmhrazYxS1h6c0FTTzZJQmtDS1U0clktbF9RbzBiZlN4QlQ3V0EycU1NRDI3LUtxalJJWkJEbEhscXMyUWtTY0pxY21USDBBNTQ1dVV4YnJPRFo4RXV0MkQ3MVJ3TUFNOVVEaFRwbFpEWFVscjVOMERxSC01MjJ3YnF5WUlrdm5UblVlbVprR09BZW1lU1E2RVhRXzZyeWQzY0NYelFEOWdLY2tGMWo3UE5ucnVSdGd2bVJmM1dRVXVYdDR4amhEaVZDMG5jM21ybDE3eXpGdUJCdFhzYjkxNExMaEVpXy0yWnc0ZFhvTkoxelVib2VjMTRGRDNmc2ZndGI5UnBpLTBlWmdkV1lYZlhESTJ5UThmc3lXZXgzak5pQzZyamtSeUd1Wk9tTms",
       "source_count": 1,
       "sources": [
-        "Reuters"
+        "TradingView"
+      ]
+    },
+    {
+      "title": "Fall Festival Movies Sold: Derek Jarman Doc 'Queer Edward II' Lands at Janus",
+      "url": "https://www.indiewire.com/news/festivals/fall-festival-movies-sold-so-far-babies-ink-elsinore-1235213179/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
+      ]
+    },
+    {
+      "title": "'Bunker' Review: A Tech Billionaire Asks Javier Bardem to Build a Doomsday Ark in Florian Zeller's Heavy-Handed Social Thriller",
+      "url": "https://www.indiewire.com/criticism/movies/bunker-review-javier-bardem-penelope-cruz-1235215377/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
+      ]
+    },
+    {
+      "title": "Majority of Americans Have Negative Views About AI in Arts and Entertainment",
+      "url": "https://www.indiewire.com/news/analysis/majority-of-americans-hate-ai-entertainment-1235235706/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
+      ]
+    },
+    {
+      "title": "'Ink' Review: Danny Boyle's Rupert Murdoch Pressure Cooker Is a Journalism Thriller Tabloid-Ready for Our Political Apocalypse",
+      "url": "https://www.indiewire.com/criticism/movies/ink-movie-review-danny-boyle-rupert-murdoch-1235213549/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
+      ]
+    },
+    {
+      "title": "NBC100: The Live Celebration - The Best, Worst, and Weirdest Moments",
+      "url": "https://www.indiewire.com/criticism/shows/nbc-100-special-best-worst-live-celebration-1235235230/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
       ]
     },
     {
@@ -500,43 +560,19 @@
       ]
     },
     {
-      "title": "Where Does Fashion End and Costume Design Begin? Watch IndieWire's Roundtable Explain",
-      "url": "https://www.indiewire.com/features/craft/craft-roundtables-costume-panel-watch-1235235430/",
+      "title": "MrBeast Took 'Beast Games' to the Colosseum. Some Officials Are Pissed",
+      "url": "https://www.rollingstone.com/culture/culture-news/mrbeast-rome-colosseum-1235674247/",
       "source_count": 1,
       "sources": [
-        "IndieWire"
+        "Rolling Stone Culture"
       ]
     },
     {
-      "title": "How Screenwriter Ed Solomon Found His Ideal Collaborator in Steven Soderbergh",
-      "url": "https://www.indiewire.com/awards/consider-this/ed-solomon-christophers-script-collaborating-soderbergh-1235234340/",
+      "title": "Watch Lady Gaga Make Her Bloodthirsty Debut in 'The Witcher 4' Game Trailer",
+      "url": "https://www.rollingstone.com/culture/rs-gaming/lady-gaga-the-witcher-4-game-video-trailer-aurelia-1235674180/",
       "source_count": 1,
       "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "The 90-Year-Old 'Nashville' Screenwriter on Why Robert Altman's Classic 'Pissed' Audiences Off - and How 'Digger' Is Doing the Same Thing",
-      "url": "https://www.indiewire.com/features/interviews/nashville-screenwriter-altman-1975-movie-pissed-people-off-1235235226/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "James Cameron Teams with David Ellison's Skydance After Criticizing Netflix's Planned Warner Bros. Acquisition",
-      "url": "https://www.indiewire.com/news/breaking-news/james-cameron-skydance-big-film-tv-deal-1235235486/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "Laura Poitras and Rachel Lauren Mueller's ICE Documentary Short 'They're Here' Isn't a Horror Movie, but It Was Made to Feel Like One",
-      "url": "https://www.indiewire.com/awards/consider-this/laura-poitras-ice-short-theyre-here-horror-movie-1235235254/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
+        "Rolling Stone Culture"
       ]
     },
     {
@@ -572,67 +608,91 @@
       ]
     },
     {
-      "title": "Frank Miller, 'Sin City' Comics Creator Who Reinvented Batman, Dead at 69",
-      "url": "https://www.rollingstone.com/culture/culture-news/frank-miller-dead-obituary-1235672039/",
-      "source_count": 1,
-      "sources": [
-        "Rolling Stone Culture"
-      ]
-    },
-    {
-      "title": "Ruby Franke: 'I Agree With My Kids' After They Tell Parole Board to Keep Her Incarcerated",
-      "url": "https://www.rollingstone.com/culture/culture-news/ruby-franke-parole-hearing-1235668223/",
-      "source_count": 1,
-      "sources": [
-        "Rolling Stone Culture"
-      ]
-    },
-    {
-      "title": "Justin Timberlake Discusses Janet Jackson, Britney Spears & DWI in New Docuseries: Here's Where to Watch Free Online",
-      "url": "https://www.billboard.com/culture/product-recommendations/how-to-watch-justin-timberlake-2026-docuseries-free-online-1236402207/",
+      "title": "Cameron Whitcomb & Wyatt Flores Get Candid About Fame, Loneliness & Mental Health",
+      "url": "https://www.billboard.com/video/cameron-whitcomb-wyatt-flores-fame-loneliness/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "Don McLean's Girlfriend Paris Dylan Mourns Musician's Death: 'My Rock, My Safe Space, My Best Friend'",
-      "url": "https://www.billboard.com/music/music-news/don-mclean-girlfriend-paris-dylan-death-reaction-1236402484/",
+      "title": "15 Questions for the Music Business in 2027: AI, Live Nation, Drake v. UMG & More",
+      "url": "https://www.billboard.com/lists/music-industry-questions-2027-ai-drake-live-nation/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "Fuerza Regida Can't Yet Declare Victory in Record Deal Lawsuit, Rancho Humilde Argues",
-      "url": "https://www.billboard.com/pro/fuerza-regida-lawsuit-rancho-humilde-deal-feud-isnt-over/",
+      "title": "Op-Ed: AI Remixing Tools Will Soon Let You Mess With Masters. What Does That Mean For Artists?",
+      "url": "https://www.billboard.com/pro/music-ai-remixing-tools-impact-master-recordings-analysis/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "Don McLean, 'American Pie' Singer/Songwriter, Dies at 81",
-      "url": "https://www.billboard.com/music/pop/don-mclean-dead-american-pie-singer-songwriter-1236402449/",
+      "title": "Romeo Santos and Prince Royce Finally Collaborated - And The Results Were Massive: 'Everything Has Been A Blessing'",
+      "url": "https://www.billboard.com/music/latin/romeo-santos-prince-royce-collaborative-album-tour-setlist-1236401222/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "U.S. Copyright Office to Review Music Modernization Act",
-      "url": "https://www.billboard.com/pro/u-s-copyright-office-review-music-modernization-act/",
+      "title": "Watch The Weeknd and Michael McDonald Team Up For a Surprise 'GTA VI' Soundtrack Duet at 2026 Game Awards",
+      "url": "https://www.billboard.com/music/rb-hip-hop/watch-weeknd-michael-mcdonald-gta-vi-duet-2026-game-awards-1236403612/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "Cardi B Brings Boisterous 'Live From NPR's Tiny Desk' Concert to Streaming Services: 'Surprise Surprise'",
-      "url": "https://www.billboard.com/music/rb-hip-hop/cardi-b-npr-tiny-desk-concert-streaming-1236402040/",
+      "title": "Travis Kelce Acknowledges Taylor Swift Pregnancy Rumors With a Subtle Comment",
+      "url": "https://www.billboard.com/music/music-news/taylor-swift-pregnancy-rumors-travis-kelce-reacts-post-1236403601/",
       "source_count": 1,
       "sources": [
         "Billboard"
+      ]
+    },
+    {
+      "title": "Oscar Winner Paolo Sorrentino Sets Netflix Four-Part Series Based on His Novel 'Everybody's Right'",
+      "url": "https://www.whats-on-netflix.com/news/paolo-sorrentino-everybodys-right-netflix-series/",
+      "source_count": 1,
+      "sources": [
+        "What's on Netflix"
+      ]
+    },
+    {
+      "title": "New Indian Netflix Original Movies and Series Coming to Netflix in 2027",
+      "url": "https://www.whats-on-netflix.com/coming-soon/new-indian-netflix-original-movies-and-series-coming-to-netflix-in-2027/",
+      "source_count": 1,
+      "sources": [
+        "What's on Netflix"
+      ]
+    },
+    {
+      "title": "'In Waves' Creator AJ Dungo on Kristen's Parents Watching Netflix's Heartbreaking Animated Film for the First Time",
+      "url": "https://www.whats-on-netflix.com/interviews/in-waves-aj-dungo-interview-netflix/",
+      "source_count": 1,
+      "sources": [
+        "What's on Netflix"
+      ]
+    },
+    {
+      "title": "Most-Watched Anime on Netflix November 2026: 'Cyberpunk' Holds Top Spot as Ghibli Takes Over the Film Chart",
+      "url": "https://www.whats-on-netflix.com/news/anime/netflix-monthly-anime-top-10-november-2026/",
+      "source_count": 1,
+      "sources": [
+        "What's on Netflix"
+      ]
+    },
+    {
+      "title": "Keanu Reeves Returns as Johnny Silverhand in Netflix's 'Cyberpunk: Night City Stories' Anthology",
+      "url": "https://www.whats-on-netflix.com/news/cyberpunk-night-city-stories-keanu-reeves-netflix/",
+      "source_count": 1,
+      "sources": [
+        "What's on Netflix"
       ]
     },
     {
@@ -644,69 +704,37 @@
       ]
     },
     {
-      "title": "'Permafrost' Review: Netflix's Swedish Action-Comedy is the Perfect Slapstick Alternative to Christmas Movies",
-      "url": "https://www.whats-on-netflix.com/what-to-watch/permafrost-netflix-movie-review/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "Little House on the Prairie Season 2 Expected Netflix Release Date & What We Know So Far",
-      "url": "https://www.whats-on-netflix.com/news/little-house-on-the-prairie-season-2-netflix-release-date/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "Millie Bobby Brown's Upcoming Netflix Movies & Series, Including a 'Stranger Things' Reunion",
-      "url": "https://www.whats-on-netflix.com/coming-soon/upcoming-millie-bobby-brown-netflix-projects-2027/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "January 2027 Release Confirmed For 'Blood Coast' Season 3 on Netflix",
-      "url": "https://www.whats-on-netflix.com/news/blood-coast-season-3-production-status-release-date/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "Netflix Sets February 2027 Release Date for Spanish Crime Thriller 'Echoes of a Killer'",
-      "url": "https://www.whats-on-netflix.com/news/echoes-of-a-killer-netflix-release-date/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "Tales of the Abyss Is Officially Getting a Remake",
-      "url": "https://www.polygon.com/tales-abyss-reprise-reveal-game-awards-2026/",
+      "title": "Travis Willingham teases the Critical Role movie!",
+      "url": "https://www.polygon.com/video/travis-willingham-teases-the-critical-role-movie/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "'It's Improviser Christmas': Very Important People's Vic Michaelis on How Ben Schwartz Took Over the Premiere",
-      "url": "https://www.polygon.com/very-important-people-season-4-vic-michaelis-interview-ben-schwartz-johnny-cupid/",
+      "title": "'Yellowjackets' Season 4 Episode 4 Ending Explained: Whose Pregnancy Test Did Jeff Find?",
+      "url": "https://www.polygon.com/yellowjackets-season-4-episode-4-feed-on-the-weak-ending-explained-pregnancy-test/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "How to fix the 'moonpool not wide enough' error in Subnautica 2",
-      "url": "https://www.polygon.com/subnautica-2-how-to-fix-moonpool-not-wide-enough-error/",
+      "title": "Every 'One More Thing' at The Game Awards Since 2014",
+      "url": "https://www.polygon.com/game-awards-one-more-thing-final-reveals/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
+      "title": "How to get meteorite ore in Petit Planet",
+      "url": "https://www.polygon.com/petit-planet-meteorite-ore-how-to-get/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     }
   ],
-  "summary": "Verified intelligence gathered across 87 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 91 deduplicated editorial clusters."
 }
