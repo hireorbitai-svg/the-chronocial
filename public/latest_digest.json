@@ -1,58 +1,71 @@
 {
-  "timestamp": "2026-12-17T04:47:02.904124+00:00",
-  "headline_count": 90,
+  "timestamp": "2026-12-17T12:27:01.044328+00:00",
+  "headline_count": 86,
   "headlines": [
     {
-      "title": "Tom Holland's Fred Astaire Biopic Delayed Due to Script; 'Everybody's Still Working On It,' Says Sony's Tom Rothman",
-      "url": "https://variety.com/2026/film/news/tom-holland-fred-astaire-biopic-delayed-avengers-1236977638/",
+      "title": "'The Odyssey' and 'The Invite' Lead London Critics' Circle Film Awards Nominations",
+      "url": "https://variety.com/2026/film/awards/london-critics-circle-film-awards-2027-nominations-1236977739/",
+      "source_count": 3,
+      "sources": [
+        "Variety",
+        "Full List",
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "Berlinale Series Market Selects 2027 Lineup Unveiled, Led by Lynn Novick and Ken Burns' 'Crime and Punishment in America'",
+      "url": "https://variety.com/2026/film/global/berlinale-series-market-selects-2027-lineup-1236977762/",
       "source_count": 1,
       "sources": [
         "Variety"
       ]
     },
     {
-      "title": "Javier Bardem's 'The Beloved' and Cannes Winner 'Minotaur' to Bookend India's Ajanta-Ellora Festival (EXCLUSIVE)",
-      "url": "https://variety.com/2026/film/festivals/javier-bardem-beloved-india-ajanta-ellora-festival-1236976806/",
+      "title": "Denis Villeneuve Says Robert Pattinson Will Be a 'Rock Star James Bond'",
+      "url": "https://variety.com/2026/film/global/denis-villeneuve-robert-pattinson-rock-star-james-bond-1236977767/",
+      "source_count": 2,
+      "sources": [
+        "Variety",
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Sky Italia Appoints Former Italian State Broadcaster RAI Chief Fabrizio Salini as EVP of Sports, News, and Entertainment",
+      "url": "https://variety.com/2026/tv/global/sky-italia-italian-broadcaster-rai-fabrizio-salini-evp-1236977729/",
       "source_count": 1,
       "sources": [
         "Variety"
       ]
     },
     {
-      "title": "'Avengers: Doomsday' Director Says It's 'Not a Safe Movie' and Was 'Made' for Fans: 'Form Your Own Opinions. Get Angry. Argue. Take Ownership'",
-      "url": "https://variety.com/2026/film/news/avengers-doomsday-director-not-safe-made-for-fans-1236977556/",
-      "source_count": 1,
+      "title": "Jimmy Kimmel Thanks Trump for ABC Show Renewal: 'Without You, I Would Be at Home Enjoying My Life'",
+      "url": "https://variety.com/2026/tv/global/jimmy-kimmel-thanks-trump-abc-show-renewal-1236977734/",
+      "source_count": 2,
       "sources": [
-        "Variety"
+        "Variety",
+        "ANI News"
       ]
     },
     {
-      "title": "Howard Stanton Ex, Former Movie Gaffer, Dies at 95",
-      "url": "https://variety.com/2026/film/news/howard-stanton-ex-dead-movie-gaffer-1236977200/",
-      "source_count": 1,
+      "title": "'Unaccustomed Earth' Review: Freida Pinto Leads a Masterful Drama About Love, Loss and Friendship",
+      "url": "https://variety.com/2026/tv/reviews/unaccustomed-earth-review-netflix-1236973989/",
+      "source_count": 2,
       "sources": [
-        "Variety"
+        "Variety",
+        "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Clark Gable Resurrected by AI to Star in Microdrama; Actor's Son Defends the Choice: 'A Great Way to Keep My Father's Legacy Alive'",
-      "url": "https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/",
+      "title": "BBC Warns Jewish Staff Not To Share \"Confidential\" Information With External Antisemitism Inquiry",
+      "url": "https://deadline.com/2026/12/bbc-jewish-staff-confidential-info-antisemitism-inquiry-1237252998/",
       "source_count": 1,
       "sources": [
-        "Variety"
+        "Deadline Hollywood"
       ]
     },
     {
-      "title": "Film Independent Will 'Not Be Programming' Screenings at LACMA's New Steve Tisch Theater Amid Epstein Connection",
-      "url": "https://variety.com/2026/film/news/film-independent-lacma-steve-tisch-theater-epstein-1236977322/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "'Survivor 52' First Look Revealed Following Season 51 Finale On CBS",
-      "url": "https://deadline.com/2026/12/survivor-52-first-look-video-cbs-1237252896/",
+      "title": "TikTok Hit With $2B European Union Fine Over 'Addictive Features'",
+      "url": "https://deadline.com/2026/12/tiktok-hit-2b-european-union-fine-addictive-features-1237253028/",
       "source_count": 2,
       "sources": [
         "Deadline Hollywood",
@@ -60,83 +73,59 @@
       ]
     },
     {
-      "title": "Book-To-Movie Adaptations Coming Out In 2027",
-      "url": "https://deadline.com/feature/book-to-movie-adaptations-1236035322/",
+      "title": "RisingJoy Partners With Sockets To Adapt Japanese Stories Into Vertical Micro-Anime",
+      "url": "https://deadline.com/2026/12/vertical-micro-anime-sockets-risingjoy-japan-1237253013/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "Clark Gable Set For His First Screen Role In 65 Years - Well, The AI Version Of Him",
-      "url": "https://deadline.com/2026/12/clark-gable-ai-microdrama-series-1237252780/",
+      "title": "Doctor Foster Is Chasing Her Happily-Ever-After In Trailer For BBC Thriller's Return",
+      "url": "https://deadline.com/2026/12/doctor-foster-season-3-trailer-bbc-suranne-jones-1237253008/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "'The View' Hosts Tell Charles Barkley He's \"Always Been Welcome\" After He Calls Them \"Bitter Women\": \"I Think He's Hilarious\"",
-      "url": "https://deadline.com/2026/12/the-view-hosts-charles-barkley-always-welcome-1237252757/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Everything We Know About 'The Housemaid's Secret' Film So Far",
-      "url": "https://deadline.com/feature/the-housemaid-2-movie-news-updates-sequel-adaptation-1237045522/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Alan Cumming & 'Romy & Michele 2' Writer Agreed To Make Sandy \"Gay Or Bi\" In Sequel: \"Sandy And I Have Both Blossomed\"",
-      "url": "https://deadline.com/2026/12/alan-cumming-romy-michele-2-writer-make-sandy-gay-bi-1237252723/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Second 'Narnia' Trailer Sparks Backlash Over Meryl Streep's Aslan",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/narnia-trailer-fan-fury-meryl-streep-aslan-1236778990/",
+      "title": "'Woman Unknown,' 'Coward' Actors Among 2027 European Shooting Stars",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/european-shooting-stars-2027-woman-unknown-coward-1236779165/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "'Survivor': All 49 Winners Who Outwitted, Outplayed and Outlasted Their Competition",
-      "url": "https://www.hollywoodreporter.com/lists/survivor-all-winners-list/",
+      "title": "Owen Cooper Confirmed as Lead in Ridley Scott's 'Treasure Island' Movie With Hugh Jackman, Hugh Grant",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/owen-cooper-ridley-scott-treasure-island-hugh-jackman-film-1236779137/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "'Doomsday' Explosion: How Did Marvel Studios Ignite the Box Office After Fatigue Debate?",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-dune-part-three-dunesday-1236778758/",
+      "title": "The 25 Best Film Performances of 2026",
+      "url": "https://www.hollywoodreporter.com/lists/best-film-performances-2026/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Five Things to Know About the States' Lawsuit Against the AI Giants",
-      "url": "https://www.hollywoodreporter.com/business/digital/states-sue-ag-ai-companies-why-1236778944/",
+      "title": "Dhurandhar The Revenge to release in Japan on April 9, 2027; makers share Japanese poster",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/dhurandhar-the-revenge-to-release-in-japan-on-april-9-2027-makers-share-japanese-poster/",
       "source_count": 1,
       "sources": [
-        "The Hollywood Reporter"
+        "Bollywood Hungama"
       ]
     },
     {
-      "title": "This 4D Sound Resort in Costa Rica Has All the Makings of Hollywood's Next Hot Spot",
-      "url": "https://www.hollywoodreporter.com/lifestyle/shopping/the-vessyl-costa-rica-4d-sound-wellness-resort-review-guide-1236778086/",
+      "title": "EXCLUSIVE: Distributors of Shah Rukh Khan's King demand ALL shows in single screens and 6 out of 7 screens in multiplexes; opt for Ramayana-style ticket pricing; 6 am shows permitted",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-distributors-of-shah-rukh-khans-king-demand-all-shows-in-single-screens-and-6-out-of-7-screens-in-multiplexes-opt-for-ramayana-style-ticket-pricing-6-am-shows-permitted/",
       "source_count": 1,
       "sources": [
-        "The Hollywood Reporter"
+        "Bollywood Hungama"
       ]
     },
     {
@@ -166,22 +155,6 @@
     {
       "title": "BREAKING: 77 minutes GONE! Akshay Kumar-Saif Ali Khan starrer Haiwaan gets re-certified with drastically reduced runtime of just 86.57 minutes; Priyadarshan UNAWARE of the new version",
       "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-77-minutes-gone-akshay-kumar-saif-ali-khan-starrer-haiwaan-gets-re-certified-with-drastically-reduced-runtime-of-just-86-57-minutes-priyadarshan-unaware-of-the-new-version/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Oscars 2027: Priyanka Chopra-backed We Were Here among three India-backed shorts on shortlist; Ramayana, Gondhal and Angh miss out",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/oscars-2027-priyanka-chopra-backed-we-were-here-among-three-india-backed-shorts-on-shortlist-ramayana-gondhal-and-angh-miss-out/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Chhoti Si Baat and Kasautii Zindagii Kay actor Nandita Thakur passes away",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/chhoti-si-baat-and-kasautii-zindagii-kay-actor-nandita-thakur-passes-away/",
       "source_count": 1,
       "sources": [
         "Bollywood Hungama"
@@ -236,6 +209,14 @@
       ]
     },
     {
+      "title": "Escape the Backrooms invites you to the Afterparty Update, live today",
+      "url": "https://blog.playstation.com/2026/12/17/escape-the-backrooms-invites-you-to-the-afterparty-update-live-today/",
+      "source_count": 1,
+      "sources": [
+        "PlayStation Blog"
+      ]
+    },
+    {
       "title": "Mega Man: Dual Override launches April 23 on PS5 & PS4",
       "url": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
       "source_count": 3,
@@ -272,14 +253,6 @@
     {
       "title": "Astro Bot joins the Game Catalog today as we look back at PlayStation Plus in 2026",
       "url": "https://blog.playstation.com/2026/12/15/astro-bot-joins-the-game-catalog-today-as-we-look-back-at-playstation-plus-in-2026/",
-      "source_count": 1,
-      "sources": [
-        "PlayStation Blog"
-      ]
-    },
-    {
-      "title": "Behind the scenes of Outbound's Meet the Locals update, out today on PS5",
-      "url": "https://blog.playstation.com/2026/12/14/behind-the-scenes-of-outbounds-meet-the-locals-update-out-today-on-ps5/",
       "source_count": 1,
       "sources": [
         "PlayStation Blog"
@@ -408,6 +381,22 @@
       ]
     },
     {
+      "title": "Gigabyte is teasing a new 'ultra-thin' Nova Lake gaming laptop, but the AI marketing is putting me off",
+      "url": "https://www.pcgamer.com/hardware/gaming-laptops/gigabyte-is-teasing-a-new-ultra-thin-nova-lake-gaming-laptop-but-the-ai-marketing-is-putting-me-off/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "GameMaker announces layoffs as it says it needs 'to change our business model and restructure the company'",
+      "url": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
       "title": "Everything we know about Exodus, the space RPG from former Mass Effect devs",
       "url": "https://www.pcgamer.com/games/rpg/exodus-guide/",
       "source_count": 1,
@@ -432,22 +421,6 @@
       ]
     },
     {
-      "title": "Marathon is getting a free 'Starter Edition' in early 2027",
-      "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "Google reverses decision to disable search in schools that reject its AI tools after FTC hits it with a $1 billion fine",
-      "url": "https://www.pcgamer.com/software/ai/google-reverses-decision-to-disable-search-in-schools-that-reject-its-ai-tools-after-ftc-hits-it-with-a-usd1-billion-fine/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
       "title": "Disney's ABC extends Jimmy Kimmel's late-night run through May 2028",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLVdxWFdUYk9SZnNldmpqUEpScEdOV1V2LWtxZDN6ZE1rbkNyamlRQXBNR3VoUjEtZ1FvS3duVXIzaFRfRG1LOGl2elhzNEhxS1F1VVF6eU0xS09ZTHNwVUFpSWUxN0FVMVQzNkY5c1VaMGFfQ1JjU29fLWlCbTFMVWRvNnI5Sjh4cmFWQXhUc1NlNGFKUUhDZ3ZKeFpKVE56ekI4WWhtaHFjZlhkLXJDMktHNzBtVnZRVVpCTjZHZkpqZw",
       "source_count": 1,
@@ -464,11 +437,11 @@
       ]
     },
     {
-      "title": "Angelina Jolie, Brad Pitt's daughter Shiloh makes first public statement in plea for privacy",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWmFsOEpNM3lST3pVTHAtN0xQR2dNaWlDbUU2VS1ZdVZDLVJneHhYaUpXMG11TTc2a0lHOVl3SmM4M2hSQ3NWMkJESjNJUWNhQUpGdjFXNHFYbWR4eVBUbm1sVlNOTDFpMzdESGczdVY1VHlLbWo1Q0E2RkNQU3cwSldBTjd3bnFPUEsxeHJZcHpvSmlUR0NLUS0zSFZ6MlJtWDg4SDNvdUdPcEp1eEFmUm1OQ1IxcGlGem9MRGRhZmxva2JMYjVnNnl2dmxPOTBHUmJDRFBtcUxqbHZBTUxzZ01QcXBrQmE2N0FwV0pB",
+      "title": "New York AG probes Nvidia board's knowledge of Huang affairs, source says By Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPelBaQTJFZTA3ZXI1YXdtUzdCYjMtNzFLWFZfMDJac1ZXazYya3E5Mm4wenJLQ2ZpcU92Tlp4ZExCSEdkNE90dy1sSlI0UlFXUDY0cmczM0dyYWdHYzFUaUVGNWlyZVVpcnp0WVFPVGZISTdienVSanJwZHVSS1p2RUdlVGJaZE5WOU5tSjhPLXhENmFRMl9GbEFvUFp1bFMxYzlXLXd4QjJOdHlYNmJuemk3Vld4M0xQc1Q4UDVyRkhlbVc2Q1pF",
       "source_count": 1,
       "sources": [
-        "ANI News"
+        "Investing.com"
       ]
     },
     {
@@ -480,19 +453,19 @@
       ]
     },
     {
-      "title": "New York AG probes Nvidia board's knowledge of Huang affairs, source says",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE00QnRMVk5jdTk2YlVST3NxQkJ2OVpvWjh6dVRjSEpaTE1qVEVxRGY5Qklka09EYThZRUlra3l0Z3ZEU0k0Y0VmakRDQmdBLVpvSmo0XzRTMkM5YzRJOXJ5c3VLLUJGaF9wNTFncFJlWEFacHQ5OW96ZktHVXM",
+      "title": "Philippine vice president Duterte set to be convicted in impeachment trial, Asia News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hTTlrc2wxRzhaY2ZFSjJfMldiTDIwYXV2YWRKdF9ya1lvOV9pNFhnZVVYMjdRTkFUYUNrWEotU3hKVkxEZl9aNVBVakVMU1NhOUhTNHg5U29JVHV5OHltUkhJcVZvb0RWai1zalMwZ29FYTJQ",
       "source_count": 1,
       "sources": [
-        "AOL.com"
+        "AsiaOne"
       ]
     },
     {
-      "title": "Meta launches teen safety controls for Instagram, Facebook in US",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRFBQcjI1RHRRN3dyS0k1cG9VZXRLLVhMRWxzbUNldUVRVXBpWHhGLXpLSEF6a2ZZWlVJMmFIbmhkeE1HNm9pS1Q5NlZkSzM1bUhRWHpaQTYydnJTajQ0UHp1QWpxVWpjQmo5TGlXSkw1OEJlbnktOTBpcjZwQUpvSE93T1J6dlN2T0ZDQkU2aEJMY0JOMlc2Q1VIM2REU2dVUDBzZ2JiT05Ja3Qz",
+      "title": "'Window Between Us' First Look: 'Your Name' Director Makoto Shinkai Unveils Next Anime Film",
+      "url": "https://www.indiewire.com/news/business/window-between-us-anime-film-your-name-makoto-shinkai-1235237176/",
       "source_count": 1,
       "sources": [
-        "CNA"
+        "IndieWire"
       ]
     },
     {
@@ -530,14 +503,6 @@
     {
       "title": "Frederick Wiseman's Complete Filmography to Be Streamed on Criterion Channel",
       "url": "https://www.indiewire.com/news/general-news/frederick-wiseman-complete-works-distributed-janus-films-1235230945/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "Inside the First Feature Shot with Ray-Ban Meta Glasses, Which Have More in Common with Film Cameras Than You'd Think",
-      "url": "https://www.indiewire.com/features/interviews/first-date-new-york-meta-glasses-trailer-1235229617/",
       "source_count": 1,
       "sources": [
         "IndieWire"
@@ -592,6 +557,46 @@
       ]
     },
     {
+      "title": "Larissa Lambert Lands Global Publishing Deal With BMG",
+      "url": "https://www.billboard.com/pro/larissa-lambert-global-publishing-deal-bmg/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
+      "title": "Maroon 5's 'Animals' Roars Into YouTube's Billion Views Club",
+      "url": "https://www.billboard.com/music/music-news/maroon-5s-animals-youtube-billion-views-club-1236408971/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
+      "title": "Ixaras Signs Global Deal With Wise Music Australia",
+      "url": "https://www.billboard.com/pro/ixaras-signs-global-deal-wise-music-australia/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
+      "title": "The Temper Trap Blasts Australia's Prime Minister For 'Tone Deaf' Use of Song",
+      "url": "https://www.billboard.com/music/music-news/the-temper-trap-blasts-australia-leader-tone-deaf-use-song-1236408847/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
+      "title": "Lil Wayne and Bruno Mars' 'Mirror' Cracks 1B Views on YouTube",
+      "url": "https://www.billboard.com/music/rb-hip-hop/lil-wayne-bruno-mars-mirror-1b-views-youtube-1236408837/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
       "title": "Prince's Sisters Again Ask Judge to Remove Estate Managers, Say $1 Million Was 'Improperly Diverted'",
       "url": "https://www.billboard.com/pro/prince-estate-lawsuit-sisters-ask-judge-remove-managers/",
       "source_count": 1,
@@ -600,43 +605,43 @@
       ]
     },
     {
-      "title": "Music Sustainability Summit 2027 Initial Program Revealed: Extreme Weather, Cutting Waste & More",
-      "url": "https://www.billboard.com/pro/music-sustainability-summit-2027-initial-program/",
+      "title": "'Minerva Academy' Season 2: Netflix Officially Renews Italian Military School Drama",
+      "url": "https://www.whats-on-netflix.com/news/minerva-academy-renewed-for-season-2-at-netflix/",
       "source_count": 1,
       "sources": [
-        "Billboard"
+        "What's on Netflix"
       ]
     },
     {
-      "title": "Billboard's Music Industry Events Calendar",
-      "url": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
+      "title": "Ice Hockey Drama 'The Sticks' Sets February 2027 Netflix Release Date",
+      "url": "https://www.whats-on-netflix.com/news/the-sticks-netflix-release-date/",
       "source_count": 1,
       "sources": [
-        "Billboard"
+        "What's on Netflix"
       ]
     },
     {
-      "title": "hrtz.wav Is Billboard's K-Pop Up & Comer of the Month for December: Exclusive Photos",
-      "url": "https://www.billboard.com/photos/hrtz-wav-k-pop-up-and-comer-december-photos-1236406071/",
+      "title": "'Free Bert' Season 2 Sets January 2027 Release",
+      "url": "https://www.whats-on-netflix.com/news/free-bert-season-2-netflix-release-date/",
       "source_count": 1,
       "sources": [
-        "Billboard"
+        "What's on Netflix"
       ]
     },
     {
-      "title": "Pretty Lights, 2manyDJs, Romy & Many More Join Ultra 2027 Lineup",
-      "url": "https://www.billboard.com/music/music-news/ultra-2027-phase-two-lineup-pretty-lights-2manydjs-romy-1236408610/",
+      "title": "BBC Children's Boss Reveals Early CBeebies Netflix Top 10 Success & What Decides Its Future",
+      "url": "https://www.whats-on-netflix.com/news/bbc-cbeebies-netflix-partnership-future-metrics/",
       "source_count": 1,
       "sources": [
-        "Billboard"
+        "What's on Netflix"
       ]
     },
     {
-      "title": "Jeezy & Metro Boomin Announce 'Abominable' Mixtape Release Date & Track List",
-      "url": "https://www.billboard.com/music/rb-hip-hop/jeezy-metro-boomin-abominable-mixtape-date-track-list-1236408160/",
+      "title": "'The Champs' Netflix Review: Alessandro Gassmann's Italian 'Campeones' Remake Is a Slam Dunk Crowd-Pleaser",
+      "url": "https://www.whats-on-netflix.com/what-to-watch/the-champs-netflix-review-alessandro-gassmanns-italian-campeones-remake-is-a-slam-dunk-crowd-pleaser/",
       "source_count": 1,
       "sources": [
-        "Billboard"
+        "What's on Netflix"
       ]
     },
     {
@@ -648,86 +653,53 @@
       ]
     },
     {
-      "title": "Every New Documentary Coming to Netflix in January 2027",
-      "url": "https://www.whats-on-netflix.com/coming-soon/new-documentaries-january-2027/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "Netflix's 'Twisted Love' Series Moving Forward and Taps 'You' Writer Kelli Breslin as Showrunner",
-      "url": "https://www.whats-on-netflix.com/news/twisted-love-netflix-series-showrunner-kelli-breslin/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "Netflix Sets Release for Extended 158-Minute Director's Cut of Guillermo del Toro's 'Frankenstein'",
-      "url": "https://www.whats-on-netflix.com/news/frankenstein-the-reborn-cut-netflix-release-date/",
-      "source_count": 2,
-      "sources": [
-        "What's on Netflix",
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "'Bad Day' Writer Laura Solon on Taking Her Cameron Diaz Comedy From Spec Script to Netflix",
-      "url": "https://www.whats-on-netflix.com/interviews/bad-day-writer-laura-solon-on-taking-her-cameron-diaz-comedy-from-spec-script-to-netflix/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "'Avengers: Doomsday' May Not Have Been Patrick Stewart's Final Role After All",
-      "url": "https://www.polygon.com/avengers-doomsday-may-not-have-been-patrick-stewarts-final-role-after-all/",
+      "title": "WoW: Forever's Permadeath Mode Gets a Release Date",
+      "url": "https://www.polygon.com/wow-forever-hardcore-release-date/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "'Avengers: Doomsday' Ending Explained and What Means for 'Secret Wars'",
-      "url": "https://www.polygon.com/avengers-doomsday-ending-explained-secret-wars/",
+      "title": "The Lord of the Rings Is Coming to Fortnite, According to Leaks",
+      "url": "https://www.polygon.com/fortnite-the-lord-of-the-rings-lotr-collab-leak/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Bungie Veteran Officially Joins New Halo Studio",
-      "url": "https://www.polygon.com/new-halo-game-studio-methodical-games/",
+      "title": "3 Makoto Shinkai Movies That Are 10/10 Anime Masterpieces",
+      "url": "https://www.polygon.com/makoto-shinkai-best-anime-movies/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Tattoo parlor locations and options in GTA 6",
-      "url": "https://www.polygon.com/gta-6-tattoo-parlor-locations-options/",
+      "title": "Your Name and Suzume Director's New Movie Is His Most Ambitious Ever",
+      "url": "https://www.polygon.com/makoto-shinkai-mado-the-window-new-movie/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Exclusive: Critical Role Campaign 4 Reveals Unseen Concept Art",
-      "url": "https://www.polygon.com/critical-role-campaign-4-exclusive-concept-art-spoilers/",
+      "title": "Severance star officially joins Star Wars: Starfighter",
+      "url": "https://www.polygon.com/star-wars-starfighter-adam-scott-severance-ratchet/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Does 'Avengers: Doomsday' Have a Post-Credits Scene? Here's Your Spoiler Free Answer",
-      "url": "https://www.polygon.com/does-avengers-doomsday-have-a-post-credits-scene-no-spoilers/",
+      "title": "3 'Peanuts' Comics That Made History",
+      "url": "https://www.polygon.com/3-peanuts-comics-that-made-history/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     }
   ],
-  "summary": "Verified intelligence gathered across 90 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 86 deduplicated editorial clusters."
 }
