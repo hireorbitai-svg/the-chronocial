@@ -1,90 +1,118 @@
 {
-  "timestamp": "2026-12-18T04:04:36.250831+00:00",
-  "headline_count": 88,
+  "timestamp": "2026-12-18T12:01:51.987793+00:00",
+  "headline_count": 94,
   "headlines": [
     {
-      "title": "Justin Timberlake Was 'Hurt' by Britney Spears Writing About Her Abortion: 'We Both Agreed We'd Never Talk About It' and Then It Got 'Weaponized Against Me'",
-      "url": "https://variety.com/2026/music/news/justin-timberlake-hurt-britney-spears-abortion-memoir-1236976371/",
-      "source_count": 2,
-      "sources": [
-        "Variety",
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "'Avengers: Doomsday' Cast: All the Deaths and Who Survives for 'Secret Wars'",
-      "url": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/",
-      "source_count": 2,
-      "sources": [
-        "Variety",
-        "Variety"
-      ]
-    },
-    {
-      "title": "Blast to Host Largest Esports Event in North American History in Las Vegas in 2028",
-      "url": "https://variety.com/2026/digital/news/blast-esports-event-las-vegas-2028-1236976074/",
+      "title": "'Foundation' Star Cassian Bilton Sets Directorial Debut 'The Missing Piece,' Starring Honor Swinton Byrne and Mila Jankovic (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/global/cassian-bilton-directorial-debut-the-missing-piece-1236978693/",
       "source_count": 1,
       "sources": [
         "Variety"
       ]
     },
     {
-      "title": "Justin Timberlake Reveals He Was Sexually Abused as a Child: 'I Didn't Know How to Process What Had Happened to Me'",
-      "url": "https://variety.com/2026/music/news/justin-timberlake-child-abuse-documentary-1236978217/",
+      "title": "Yamada Yoji's 'Tokyo Taxi,' Ken Watanabe's 'Samurai Vengeance' Set for Record Japan Foundation U.K. Film Tour (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/news/yamada-yoji-tokyo-taxi-record-uk-tour-japanese-films-1236977944/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Imelda Staunton Joins Tanya Reynolds, James Norton and Hugh Bonneville in 'Dog Person' (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/global/imelda-staunton-james-norton-hugh-bonneville-dog-person-1236978312/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "'Big Brother' is U.K.'s Most Complained About Show of 2026 Thanks to Contestants Omar and Rhianna's 'Toxic' Relationship",
+      "url": "https://variety.com/2026/tv/global/big-brother-uk-most-complained-2026-1236978690/",
       "source_count": 2,
       "sources": [
         "Variety",
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Global Box Office to Slip to $34.9 Billion in 2027 as China Rebounds, Gower Street Predicts",
+      "url": "https://variety.com/2026/film/box-office/global-box-office-slip-34-billion-2027-gower-street-1236978109/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "'Golden Eve' Moves to Bigger Room as Al Pacino, Carol Burnett and Samuel L. Jackson Celebrate Sylvester Stallone and Melissa McCarthy (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/news/golden-eve-2027-sylvester-stallone-melissa-mccarthyive-1236978665/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Kevin Connolly Leads Horror Film 'Break'",
+      "url": "https://deadline.com/2026/12/kevin-connolly-break-randall-emmett-1237254184/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Shiver Vertical Locks Licensing Deal With 'Sharknado' Studio The Asylum",
+      "url": "https://deadline.com/2026/12/shiver-vertical-sharknado-the-asylum-1237254180/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Working Title Films Appoints Ruby Kaye Senior Talent & Development Executive",
+      "url": "https://deadline.com/2026/12/working-title-hire-ruby-kaye-talent-development-executive-1237254147/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Viu Expands Microdrama Slate Through Deals With China's Judian Group & Hongzhou Culture",
+      "url": "https://deadline.com/2026/12/viu-microdrama-judian-group-hongzhou-culture-1237254107/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Elizabeth Holmes Vows \"Now You Can See Everything\" In Latest Bid To Repeal Fraud Conviction",
+      "url": "https://deadline.com/2026/12/elizabeth-holmes-fraud-filing-you-can-see-everything-film-1237254061/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Global Gloomsday: Critics Worldwide Give New 'Avengers' Movie Franchise-Low Review Scores",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-global-critics-scores-1236779972/",
+      "source_count": 1,
+      "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Robert Pattinson and Matt Reeves to Produce Remake of 'The Hidden' at New Line",
-      "url": "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610/",
-      "source_count": 3,
+      "title": "Palestine Film Showcase Set for Copenhagen's CPH:DOX Festival Program",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/palestine-film-showcase-copenhagen-cphdox-docs-conference-1236779993/",
+      "source_count": 1,
       "sources": [
-        "Variety",
-        "Deadline Hollywood",
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "'Avengers: Doomsday' Russos On Robert Downey Jr.'s \"Fine Line\" Portrayal As Hero & Villain; Also Who's More Evil: Thanos Or Doom?",
-      "url": "https://deadline.com/2026/12/avengers-doomsday-russo-brothers-interview-1237253814/",
+      "title": "No 'Dunesday,' No Problem: 2027 Box Office Forecast to Hit $35B",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/2027-box-office-forecast-to-hit-35-billion-1236779967/",
       "source_count": 1,
       "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Donnie Wahlberg Mourns Death Of 'Blue Bloods' Makeup Artist Nicole Cerro: \"Truly A Special Person\"",
-      "url": "https://deadline.com/2026/12/donnie-wahlberg-mourns-death-blue-bloods-makeup-artist-1237253957/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Aaron Taylor-Johnson Learned To \"Walk On All Fours\" For 'Werwulf', \"Didn't Speak A Single Word\" For Six Weeks",
-      "url": "https://deadline.com/2026/12/aaron-taylor-johnson-learned-walk-all-fours-werwulf-1237253935/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "'SNL' Promo: It Seems Timothée Chalamet Is Still Bitter About Not Winning An Oscar",
-      "url": "https://deadline.com/2026/12/snl-promo-timothee-chalamet-oscar-1237253898/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "How Many Post-Credit Scenes Does 'Avengers: Doomsday' Have?",
-      "url": "https://deadline.com/2026/12/avengers-doomsday-post-credit-scene-explained-savage-land-1237252656/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
+        "The Hollywood Reporter"
       ]
     },
     {
@@ -96,27 +124,51 @@
       ]
     },
     {
-      "title": "David Letterman and Julia Roberts Reunite for First Time in Decade - and Dropped Paint Off Rooftop",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/david-letterman-julia-roberts-reunite-netflix-show-painting-1236779112/",
+      "title": "Justin Timberlake Reveals He Was Sexually Abused as a Toddler",
+      "url": "https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-childhood-sexual-abuse-docuseries-1236776583/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Streaming Ratings: 'The Hunting Wives' Gets Back on Top",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/streaming-ratings-nov-30-dec-6-2026-1236779475/",
+      "title": "Justin Timberlake Opens Up About Britney Spears Abortion Memoir Reveal, Says He Planned to Keep Their Secret Forever",
+      "url": "https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-responds-britney-spears-abortion-1236775969/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "Guru Randhawa's family gets police protection after firing outside his ancestral home in Punjab; FIR registered",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/guru-randhawas-family-gets-police-protection-after-firing-outside-his-ancestral-home-in-punjab-fir-registered/",
+      "source_count": 2,
+      "sources": [
+        "Bollywood Hungama",
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "Hungama's BrandLoreIQ brings a new micro drama led storytelling approach to brand communication, turning briefs into Stories in 24 Hours. Takes it to Screens and brings virality via Share too",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/hungamas-brandloreiq-brings-a-new-micro-drama-led-storytelling-approach-to-brand-communication-turning-briefs-into-stories-in-24-hours-takes-it-to-screens-and-brings-virality-via-share-too/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "EXCLUSIVE: Firoz A. Nadiadwallah plans MEGA film Mahabharata from Lord Krishna's point of view; Avengers: Doomsday second unit director, action and creative teams shortlisted",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-firoz-a-nadiadwallah-plans-mega-film-mahabharata-from-lord-krishnas-point-of-view-avengers-doomsday-second-unit-director-action-and-creative-teams-shortlisted/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
       ]
     },
     {
       "title": "EXCLUSIVE: 22 seconds of footage in Shah Rukh Khan's King gets CENSORED; religious reference, violent scenes and 'obscene' gesture come under CBFC scanner",
       "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-22-seconds-of-footage-in-shah-rukh-khans-king-gets-censored-religious-reference-violent-scenes-and-obscene-gesture-come-under-cbfc-scanner/",
-      "source_count": 2,
+      "source_count": 1,
       "sources": [
-        "Bollywood Hungama",
         "Bollywood Hungama"
       ]
     },
@@ -129,27 +181,35 @@
       ]
     },
     {
-      "title": "Dhurandhar The Revenge to release in Japan on April 9, 2027; makers share Japanese poster",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/dhurandhar-the-revenge-to-release-in-japan-on-april-9-2027-makers-share-japanese-poster/",
+      "title": "Before M*A*S*H, Wayne Rogers Starred In This Forgotten Western TV Show",
+      "url": "https://www.tvline.com/2345990/mash-wayne-rogers-star-western-tv-show-stagecoach-west/",
       "source_count": 1,
       "sources": [
-        "Bollywood Hungama"
+        "TVLine"
       ]
     },
     {
-      "title": "Deepika Padukone to resume film and ad shoots in March 2027 after welcoming second daughter: Report",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/deepika-padukone-to-resume-film-and-ad-shoots-in-march-2027-after-welcoming-second-daughter-report/",
+      "title": "The First TV Adaptation Of Charles Dickens' A Christmas Carol Was Narrated By A Horror Legend",
+      "url": "https://www.tvline.com/2343447/first-tv-adaptation-charles-dickens-a-christmas-carol-narrator-vincent-price/",
       "source_count": 1,
       "sources": [
-        "Bollywood Hungama"
+        "TVLine"
       ]
     },
     {
-      "title": "Shah Rukh Khan to meet fans at Dubai Mall for King promotions; Burj Khalifa to feature film's Arabic song: Reports",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-to-meet-fans-at-dubai-mall-for-king-promotions-burj-khalifa-to-feature-films-arabic-song-reports/",
+      "title": "Quote Of The Day By Pamela Anderson: 'It Was A Death Sentence. That's What My Doctor...'",
+      "url": "https://www.tvline.com/2323404/quote-of-the-day-pamela-anderson-being-diagnosed-with-hepatitis-c/",
       "source_count": 1,
       "sources": [
-        "Bollywood Hungama"
+        "TVLine"
+      ]
+    },
+    {
+      "title": "What To Watch Friday: Tulsa King Finale And Spin-Off, New Yellowjackets, And More",
+      "url": "https://www.tvline.com/2349837/what-to-watch-december-18-2026-tv-shows-movies-streaming/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
       ]
     },
     {
@@ -161,29 +221,11 @@
       ]
     },
     {
-      "title": "9-1-1: Lone Star's Ronen Rubinstein To Appear On 9-1-1: Nashville As T.K. Strand",
+      "title": "9-1-1: Lone Star's Ronen Rubinstein To Appear On 9-1-1: Nashville As T.K.",
       "url": "https://www.tvline.com/2350132/911-nashville-ronen-rubinstein-first-look-911-lone-star-tk/",
       "source_count": 1,
       "sources": [
         "First Look"
-      ]
-    },
-    {
-      "title": "Ted: The Animated Series Bosses Weigh In On Potential Family Guy Crossover - And Why The Baby Doesn't Talk",
-      "url": "https://www.tvline.com/2350100/ted-animated-series-family-guy-crossover-baby-mikey-talking-stewie/",
-      "source_count": 3,
-      "sources": [
-        "TVLine",
-        "TVLine",
-        "TVLine"
-      ]
-    },
-    {
-      "title": "The Pitt's Sepideh Moafi Will Have A Reduced Role In Season 3 - Here's Why You'll See Less Of Dr. Baran Al-Hashimi",
-      "url": "https://www.tvline.com/2350078/the-pitt-season-3-sepideh-moafi-dr-baran-al-hashimi-reduced-role-explained/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
       ]
     },
     {
@@ -283,6 +325,22 @@
       ]
     },
     {
+      "title": "GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restricted Vehicle of Your Choice",
+      "url": "https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit",
+      "source_count": 1,
+      "sources": [
+        "IGN Games"
+      ]
+    },
+    {
+      "title": "The Best Tabletop Games You Can Actually Stuff Into a Stocking for Christmas",
+      "url": "https://www.ign.com/articles/best-tabletop-games-for-stocking-stuffers",
+      "source_count": 1,
+      "sources": [
+        "IGN Games"
+      ]
+    },
+    {
       "title": "'I Don't Pander to Them' - RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
       "url": "https://www.ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans",
       "source_count": 1,
@@ -315,19 +373,11 @@
       ]
     },
     {
-      "title": "Outlast Movie in the Works From NEON, JT Petty to Write Script",
-      "url": "https://www.ign.com/articles/outlast-movie-in-the-works-from-neon-jt-petty-to-write-script",
+      "title": "Onimusha: Way Of The Sword Director Is Already Thinking About What Comes Next",
+      "url": "https://www.gamespot.com/articles/onimusha-way-of-the-sword-director-is-already-thinking-about-what-comes-next/",
       "source_count": 1,
       "sources": [
-        "IGN Games"
-      ]
-    },
-    {
-      "title": "Path of Exile 2 Patch Should Make Your Armies Much Less Expensive",
-      "url": "https://www.ign.com/articles/path-of-exile-2-patch-should-make-your-armies-much-less-expensive",
-      "source_count": 1,
-      "sources": [
-        "IGN Games"
+        "GameSpot"
       ]
     },
     {
@@ -371,11 +421,27 @@
       ]
     },
     {
-      "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here's The First",
-      "url": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+      "title": "Holy crap, that Intel chip is mostly cache now. I guess someone finally told them we like AMD's X3D processors",
+      "url": "https://www.pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors/",
       "source_count": 1,
       "sources": [
-        "GameSpot"
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "Rand Miller, creator of Myst, is retiring from Cyan Worlds",
+      "url": "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "A Redditor is building a browser for the Steam Deck on their Steam Deck, and it allows for picture-in-picture while you play",
+      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/a-redditor-is-building-a-browser-for-the-steam-deck-on-their-steam-deck-and-it-allows-for-picture-in-picture-while-you-play/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
       ]
     },
     {
@@ -403,30 +469,6 @@
       ]
     },
     {
-      "title": "The first 10 GTA 6 mods we want when it comes to PC",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "A notorious puzzle stumped this roguelike's community for 7 years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
-      "url": "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "The Steam Winter Sale returns for 2026",
-      "url": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
       "title": "Saudi wealth fund PIF combines EA, Savvy to create video game giant",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSURiUTh2d1JmQUNnZnVwaEstUGV5dDRtVEM1UGlJeDRZd3Y1N09MdHEyUFRXUTZmT1hIS3JaMDlBLUtkV1o1QmFLMVcxSE10OWp4ZWdDajFzX0lkaUItWUt3azJSTWlqV3F3ME92VGIxSUxCR284bm05dzlGSkJmM2tXRzhRTXliYzJiYmhMMFFfRFV6MTBSa3FfakxKODhKenpXRHJ0cF80QzlBd2dWbjZpVnFIV2dU",
       "source_count": 1,
@@ -435,8 +477,8 @@
       ]
     },
     {
-      "title": "Pictures of the year: Entertainment",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oZ1BLS1lYc0UwQnhPNVIyTzRWQlZZOEJVNmxsMkM4QVlTSjQyR2UwaUN3czM5M2lTYXljWEluOTQxR1l6UzV4UEhJUHBWLTBYNjBGcFFnQ2VjQ2Y5OVV4NzllRm5menFNZkRxWnhlLTNIS1lpQTB3RXZGLWk",
+      "title": "68th Annual Grammy Awards in Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZjZWblpDUjZBX0E1S000SFVwSDE5WEhmZlNDU3VhdlI2YmljQ1Z2Vm41QnkxZVQ1VGU5V1pqX1JkMWU2NU9QZ19RNnUyb2tVU1FFLWJuV0dtUWJ0SW5KOHVSQV9hX0lEbXdrRHNxYVh5cmM1VzAzZ1VlZVJfOEI4Q0pVcHFmWVlNcVNOLTNONWw4R2NwS2c1VUxLRVd6LS12",
       "source_count": 1,
       "sources": [
         "Reuters"
@@ -467,11 +509,11 @@
       ]
     },
     {
-      "title": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkVZakN0NmQycXBscWF3clUweDVCSG9hb3hpRm5KZm00MHZBQmNWYk5tVEhyM0t4TE5EeHQ0SUVzLTZtR09FOEtyUmJJVUhHMUlLbjVWb0hYb0EyNEdVTklqeUhSdTViZTZ4MlpfdURUcEl4UjducXlFSDdsYUFRdzh6SmVLNTF0alZZckVQR1VtelprTW5BaUhKbFB4OGFiQTVuQnRTYWdaZ1paX08ydnNXZ2s",
+      "title": "Exclusive-ECB policymakers sparred over higher inflation projections, sources say By Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRDRPQzRnMFJSY0lYZmszUTdHQ0k3VTR4YXA1WHRyMEtXTTM5enBHd3hEVEhWVWNlS0QzaFBuRVpJSXVKdy1tS01Gak1JRXBlWXk4ZXdHTnV1NFRIZzBJOWhxZWVYVlRWU3lPWlZ0R18yTVdSem0yYkxtem1HY2l5RUgxenZGWUpveVhzNjlMT1NsQkFFLUFZazE4X3Ywc3B5LVJheVRBamQ0Zkh2TVJuM3RMTEVJU3N5S2FETElWV0dIdFhENEZpQjZjWQ",
       "source_count": 1,
       "sources": [
-        "CTV News"
+        "Investing.com"
       ]
     },
     {
@@ -571,51 +613,83 @@
       ]
     },
     {
-      "title": "7 Biggest Revelations From 'Timberlake' Episode 3",
-      "url": "https://www.billboard.com/lists/justin-timberlake-episode-3-recap-documentary-revelations/",
+      "title": "Justice Bags Top Debut on ARIA Chart With 'Grand Theft Auto VI'",
+      "url": "https://www.billboard.com/music/chart-beat/justice-aria-chart-grand-theft-auto-vi-1236409902/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "James Taylor Breaks Silence After Fire Destroys His Massachusetts Home: 'Details Are Slowly Coming Into Focus'",
-      "url": "https://www.billboard.com/music/country/james-taylor-breaks-silence-after-fire-destroys-massachusetts-home-1236409768/",
+      "title": "Morgan Wallen and Ashton Kutcher Set a Friendly Wager for a Very Good Cause",
+      "url": "https://www.billboard.com/music/country/morgan-wallen-ashton-kutcher-set-wager-for-football-game-1236409855/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "Elton John Plays Intimate, Hits-Filled Set at London Spotify Concert: Surprise Duet, Celeb Attendees & More Highlights",
-      "url": "https://www.billboard.com/music/concerts/elton-john-concert-spotify-billions-club-live-london-review-1236407806/",
+      "title": "Stray Kids, Jeezy with Metro Boomin & More: New Music Friday Guide",
+      "url": "https://www.billboard.com/music/music-news/stray-kids-jeezy-metro-boomin-new-music-friday-guide-1236408307/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "How Many Times Has Ye Been Sued Over Samples? Here's Every Single Lawsuit He's Faced.",
-      "url": "https://www.billboard.com/lists/kanye-west-ye-sampling-lawsuits-full-list/",
+      "title": "Alan Jackson's 'Last Show' Live Album Makes Top 10 Debut",
+      "url": "https://www.billboard.com/music/chart-beat/alan-jackson-last-show-live-album-top10-chart-debut-1236409837/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "Ye Settles Lawsuit Over Marshall Jefferson Sample on 'Donda 2' Song 'Flowers'",
-      "url": "https://www.billboard.com/pro/kanye-west-settles-lawsuit-marshall-jefferson-sample-donda/",
+      "title": "TikTok Is Obsessed With These Spicy Audio Stories Where the Listener Is the Main Character",
+      "url": "https://www.billboard.com/culture/product-recommendations/listen-to-romance-audio-stories-online-free-trial-1236408698/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "Jung Kook of BTS Reveals Which Music Video Look 'Is the Closest' to His 'Actual Style' in Real Life",
-      "url": "https://www.billboard.com/music/music-news/bts-jung-kook-video-look-closest-to-actual-style-1236409679/",
+      "title": "The LOX Spread Holiday Cheer Hosting NYC Luncheon for 50 Formerly Incarcerated Individuals: 'There's Always an Opportunity for a Fresh Start'",
+      "url": "https://www.billboard.com/music/rb-hip-hop/the-lox-sei-less-nyc-holiday-luncheon-2026-1236409761/",
       "source_count": 1,
       "sources": [
         "Billboard"
+      ]
+    },
+    {
+      "title": "'Emily in Paris' Is Getting a Behind-the-Scenes Retrospective Special on Netflix Alongside the Final Season",
+      "url": "https://www.whats-on-netflix.com/news/emily-in-paris-is-getting-a-behind-the-scenes-retrospective-special-on-netflix-alongside-the-final-season/",
+      "source_count": 1,
+      "sources": [
+        "What's on Netflix"
+      ]
+    },
+    {
+      "title": "'Give Me Some Sugah' Netflix Review: Taraji P. Henson Can't Save a Lopsided True Story",
+      "url": "https://www.whats-on-netflix.com/what-to-watch/give-me-some-sugah-netflix-review-taraji-p-henson-cant-save-a-lopsided-true-story/",
+      "source_count": 1,
+      "sources": [
+        "What's on Netflix"
+      ]
+    },
+    {
+      "title": "'But Your Love' SBS K-drama Coming to Netflix Korea in August 2027",
+      "url": "https://www.whats-on-netflix.com/news/but-your-love-netflix-k-drama-lee-min-ho/",
+      "source_count": 1,
+      "sources": [
+        "What's on Netflix"
+      ]
+    },
+    {
+      "title": "'Living the Dream' Review: The 'Apple & Onion' Creator's Netflix Adult Sitcom Is a Messy but Welcome Step Forward",
+      "url": "https://www.whats-on-netflix.com/what-to-watch/living-the-dream-series-review/",
+      "source_count": 1,
+      "sources": [
+        "What's on Netflix"
       ]
     },
     {
@@ -635,85 +709,53 @@
       ]
     },
     {
-      "title": "Julia Chan, Blake DeLong, and John Ales Set for Roles in Netflix's 'The Beast in Me' Season 2",
-      "url": "https://www.whats-on-netflix.com/news/the-beast-in-me-season-2-cast-julia-chan-blake-delong-and-john-ales/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "'Saturn Return' to Close Sundance As Movie Sets February 2027 Netflix Release",
-      "url": "https://www.whats-on-netflix.com/news/saturn-return-gets-sundance-2027-premiere-and-netflix-release-date/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "'Living the Dream' Creator George Gendi on Going Adult, Satirising Corporate Life, and Turning His Boss Into a Cartoon",
-      "url": "https://www.whats-on-netflix.com/interviews/living-the-dream-creator-george-gendi-on-going-adult-satirising-corporate-life-and-turning-his-boss-into-a-cartoon/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "'Black Doves' Season 3 Eyes Spring 2027 Filming Start, Pushing Netflix Release to 2028",
-      "url": "https://www.whats-on-netflix.com/news/black-doves-season-3-filming-start-2028-release/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "Jurassic World Director Officially Tackles Attack on Titan Movie",
-      "url": "https://www.polygon.com/attack-on-titan-movie-news-jurassic-world-director/",
+      "title": "Anthony Mackie Remembers Patrick Stewart",
+      "url": "https://www.polygon.com/video/anthony-mackie-remembers-patrick-stewart/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Marvel's Baldur's Gate 3 Alternative Is Basically Free on Steam Right Now",
-      "url": "https://www.polygon.com/marvels-midnight-suns-discount-steam-xbox/",
+      "title": "Clair Obscur Fans Swear They've Figured Out the Expedition 33 Sequel",
+      "url": "https://www.polygon.com/clair-obscur-expedition-33-sequel-fan-theories-everything-we-know-sandfall-next-game/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "A Near-Perfect Zombie Classic Is About to Leave Streaming",
-      "url": "https://www.polygon.com/train-to-busan-leaving-peacock-december-2026/",
+      "title": "Jumanji: Open World Officially Drops Final Trailer Before Its Big Cinema Debut",
+      "url": "https://www.polygon.com/jumanji-open-world-final-trailer-release-cinema/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "5 Funniest 'Far Side' Comics About the Meaning of Life",
-      "url": "https://www.polygon.com/best-far-side-comics-about-the-meaning-of-life/",
+      "title": "When to Take a Bathroom Break During 'Dune: Part Three'",
+      "url": "https://www.polygon.com/dune-part-three-pee-break-guide/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Steam's Winter Sale Is Live With the Last Good PC Gaming Sale of 2026",
-      "url": "https://www.polygon.com/steam-winter-sale-best-discounts-price-cut-goty-game-picks/",
+      "title": "Palworld Has Been Indefinitely Removed from the Epic Games Store Ahead of Fortnite Collab",
+      "url": "https://www.polygon.com/palworld-epic-games-store-removed-fortnite-skin-delayed/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "'Avengers: Doomsday' Couldn't Break Doctor Doom's 30-Year Movie Curse",
-      "url": "https://www.polygon.com/avengers-doomsday-doctor-doom-fantastic-four-live-action-movie-curse/",
+      "title": "The Batman Star and Director Officially Team Up Again for Cult 1980s Sci-Fi Horror Remake",
+      "url": "https://www.polygon.com/robert-pattinson-matt-reeves-the-hidden-remake-sci-fi-horror/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     }
   ],
-  "summary": "Verified intelligence gathered across 88 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 94 deduplicated editorial clusters."
 }
