@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-19T09:57:36.820414+00:00",
-  "headline_count": 89,
+  "timestamp": "2026-12-19T15:24:49.847376+00:00",
+  "headline_count": 86,
   "headlines": [
     {
       "title": "'Jujutsu Kaisen' Season 4 Trailer Leads Toho's Jump Festa Slate With Madhouse's 'Ultimate Exorcist Kiyoshi,' 'Phantom Busters'",
@@ -21,10 +21,11 @@
     {
       "title": "'Dune: Part Three' China Premiere With Denis Villeneuve Canceled",
       "url": "https://variety.com/2026/film/news/dune-part-three-china-premiere-denis-villeneuve-canceled-1236979734/",
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
         "Variety",
-        "Variety"
+        "Variety",
+        "The Hollywood Reporter"
       ]
     },
     {
@@ -43,6 +44,22 @@
         "Variety",
         "Deadline Hollywood",
         "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "Channing Wilroy Dies: John Waters 'Dreamlander' Who Appeared In 'Pink Flamingos', 'Female Trouble' & Others Was 86",
+      "url": "https://deadline.com/2026/12/channing-wilroy-dead-1237254944/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "King Charles III Recalls Meeting The Spice Girls In New Netflix Film",
+      "url": "https://deadline.com/2026/12/king-charles-meeting-spice-girls-netflix-doc-1237254280/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
       ]
     },
     {
@@ -70,56 +87,32 @@
       ]
     },
     {
-      "title": "Gerardo Celasco & Natalia Castellanos Launch Mentorship Initiative Supporting Latinos In Entertainment",
-      "url": "https://deadline.com/2026/12/el-nido-mentorship-initiative-latinos-entertainment-1237254779/",
+      "title": "The Question Marvel Must Ask Itself Now",
+      "url": "https://www.hollywoodreporter.com/movies/movie-features/the-question-marvel-must-ask-itself-now-1236780385/",
       "source_count": 1,
       "sources": [
-        "Deadline Hollywood"
+        "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Longtime SAG-AFTRA Comms Chief Pam Greenwalt Makes A Change For 2027; Exec Praised By Union CEO As \"Creative Force\"",
-      "url": "https://deadline.com/2026/12/pam-greenwalt-exits-sag-aftra-1237254774/",
+      "title": "How a Two-Line Audition Led Jamie Roy to His Leading Man Turn in 'Outlander: Blood of My Blood'",
+      "url": "https://www.hollywoodreporter.com/tv/tv-features/jamie-roy-outlander-blood-of-my-blood-interview-1236780141/",
       "source_count": 1,
       "sources": [
-        "Deadline Hollywood"
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "Clive Owen Unpacks the Ending of 'The Murder of JonBenét Ramsey' Netflix Series: \"We Don't Know What Happened\"",
+      "url": "https://www.hollywoodreporter.com/tv/tv-features/the-murder-of-jonbenet-ramsey-netflix-clive-owen-interview-1236780590/",
+      "source_count": 1,
+      "sources": [
+        "The Hollywood Reporter"
       ]
     },
     {
       "title": "Matt Damon Jokes He's a Better Actor Than Ben Affleck, According to Netflix Analytics",
       "url": "https://www.hollywoodreporter.com/movies/movie-news/matt-damon-better-actor-ben-affleck-netflix-analytics-1236780553/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "Three Questions With Burke Williams' Chief of Treatments About Popular ULTRAfusion Facial",
-      "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/burke-williams-treatments-massages-ultrafusion-facial-cost-1236780348/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "Ahmanson Theatre Hosts Opening Night of 'Christmas Carol Goes Wrong': \"Embrace the Chaos\"",
-      "url": "https://www.hollywoodreporter.com/lifestyle/arts/ahmanson-theatre-christmas-carol-goes-wrong-tickets-mischief-1236780490/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "Why One 'Survivor' Season 51 Finalist Never Wanted to Be Taken Too Seriously",
-      "url": "https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-finale-eric-macksoud-interview-1236779836/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "'Survivor' Season 51 Finalist Explains Method Behind \"Weaponized Honesty\" After Finale",
-      "url": "https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-devin-way-finalist-interview-1236779619/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
@@ -160,41 +153,48 @@
       ]
     },
     {
-      "title": "Quote Of The Day By Dustin Hoffman: 'I Was Designated To Be The Failure In The Family, And I...'",
-      "url": "https://www.tvline.com/2347250/quote-of-the-day-dustin-hoffman-expectations-failure/",
+      "title": "Ghosts' Flower Actress Got Her Acting Start On An Acclaimed Period Piece Crime Drama",
+      "url": "https://www.tvline.com/2346664/ghosts-flower-actress-acting-start-period-piece-crime-drama-the-untouchables/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "What To Watch Saturday: Timothée Chalamet Hosts SNL, New Hallmark Movie, And More",
-      "url": "https://www.tvline.com/2350613/what-to-watch-december-19-2026-tv-shows-movies-streaming/",
+      "title": "TVLine's Performers Of The Week: Christine Baranski And Cynthia Nixon",
+      "url": "https://www.tvline.com/2351257/christine-baranski-cynthia-nixon-agnes-ada-the-gilded-age-performances/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Boston Blue Boss Teases Danny 'On A Warpath' After Fall Finale, Clarifies Baez's NYPD Status And Future In Boston",
-      "url": "https://www.tvline.com/2348761/boston-blue-season-2-danny-baez-nypd-status-elena-kidnapping/",
-      "source_count": 2,
-      "sources": [
-        "TVLine",
-        "TVLine"
-      ]
-    },
-    {
-      "title": "Before Avengers: Doomsday, Doctor Doom Was An Absolute Menace In A '90s Spider-Man Cartoon",
-      "url": "https://www.tvline.com/2346353/avengers-doomsday-doctor-doom-menace-90s-spider-man-cartoon/",
+      "title": "Gilligan's Island Actor Dawn Wells Guest-Starred On This Cult '60s Sci-Fi Series",
+      "url": "https://www.tvline.com/2346599/gilligans-island-actor-dawn-wells-cult-sci-fi-60s-series-the-invaders/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "5 Best Captain Picard And William Riker Moments, Ranked",
-      "url": "https://www.tvline.com/2348308/best-captain-picard-william-riker-moments-ranked/",
+      "title": "How Richard Pryor Inspired Shifting Gears Star Tim Allen's Approach To Sitcom Comedy",
+      "url": "https://www.tvline.com/2346592/richard-pryor-inspired-shifting-gears-tim-allen-comedy-approach/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
+      ]
+    },
+    {
+      "title": "10 Best NBC Sitcoms Of All Time, Ranked",
+      "url": "https://www.tvline.com/2351373/best-nbc-sitcoms-all-time-ranked/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
+      ]
+    },
+    {
+      "title": "Who Plays Ron Weasley In HBO's Harry Potter Series? Meet Alastair Stout",
+      "url": "https://www.tvline.com/2337776/ron-weasley-harry-potter-hbo-tv-series-actor-alastair-stout/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -297,11 +297,21 @@
       ]
     },
     {
-      "title": "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
-      "url": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
+      "title": "Until Dawn 2: First Impressions of Sony's Choice-Driven Horror Game Sequel",
+      "url": "https://www.ign.com/articles/until-dawn-2-first-impressions-of-sonys-choice-driven-horror-game-sequel-ign-preview",
       "source_count": 1,
       "sources": [
-        "IGN Games"
+        "IGN Preview"
+      ]
+    },
+    {
+      "title": "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
+      "url": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
+      "source_count": 3,
+      "sources": [
+        "IGN Games",
+        "GameSpot",
+        "Polygon"
       ]
     },
     {
@@ -323,23 +333,16 @@
     {
       "title": "Vampire Survivors Developer Poncle Suddenly Releases Vampire Party for Free on Steam",
       "url": "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
         "IGN Games",
-        "GameSpot"
+        "GameSpot",
+        "PC Gamer"
       ]
     },
     {
       "title": "Simu Liu Says He Taught Angelina Jolie About League of Legends at an Avengers: Endgame Cast Dinner",
       "url": "https://www.ign.com/articles/simu-liu-says-he-taught-angelina-jolie-about-league-of-legends-at-an-avengers-endgame-cast-dinner",
-      "source_count": 1,
-      "sources": [
-        "IGN Games"
-      ]
-    },
-    {
-      "title": "Without Kratos, God of War Laufey Is a Bold, Exciting Opportunity to Expand His Universe",
-      "url": "https://www.ign.com/articles/without-kratos-god-of-war-laufey-is-a-bold-exciting-opportunity-to-expand-his-universe",
       "source_count": 1,
       "sources": [
         "IGN Games"
@@ -378,11 +381,19 @@
       ]
     },
     {
-      "title": "007 First Light Studio Embraces AI For Workflows, But Stresses Importance Of \"Humanity\" In Making Games",
-      "url": "https://www.gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games/",
+      "title": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
+      "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
       "source_count": 1,
       "sources": [
-        "GameSpot"
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
+      "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
       ]
     },
     {
@@ -410,43 +421,11 @@
       ]
     },
     {
-      "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
-      "url": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
+      "title": "Paper Tiger director James Gray on the future of cinema",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOHdQNW5MOGcwUTItdkJfQm55WmRpOWgxelhTNWNUNFdUNkQtaVRkd0gtUU5VOXl4b2hPcVN5Q25VQno3ZFYza1VqZ1l3WnUyOTdtbEVMS2tuQmFSV3V2NXhKTGlfLUoyb21OVks0cndFb3FHWXdLS3U5MlcxVmQtNll0bFpDbnVIZDNUbWdSaHpWOUt4V3JTcGctRWJqNXBvVnU2RWtBSXVkbW8",
       "source_count": 1,
       "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "The spirit of '90s FMV games is alive and well in China",
-      "url": "https://www.pcgamer.com/games/adventure/the-spirit-of-90s-fmv-games-is-alive-and-well-in-china/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "Hipfire is the best-fire: How 'aim-down-sights' made shooters boring",
-      "url": "https://www.pcgamer.com/games/fps/hipfire-is-the-best-fire-how-aim-down-sights-made-shooters-boring/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "Hollywood roared back in 2026 as media underwent transformation",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQXc2MWREc2hIWVNlTDFOdVpETXFmT1g1eFBpVjdMZ3d4RTc4ZExYRGNUbmFXLVU0WTZnRmZiUnFqeXU4UEtHYzdyd293bm5CbjBXeXZvc183RHAyekQxRFRjRzV5ODRXbFFwVWVwMHBHNFpUSVdwNl92d1ZxWG1aVDhKdEFoVmhWRS03R1ZiOXRlX0ZGRnBXdmhQTHFWbjJTWFVwVkh6NkFaeFc2QUlUWDhRMFd6Q0FV",
-      "source_count": 1,
-      "sources": [
-        "Reuters"
-      ]
-    },
-    {
-      "title": "Caesars Entertainment Insiders Sold Shares Worth Over $1.5M",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOW1Pb1Z0TmNSYnlPV1RnMndvUlpXbDZKdU1fSU4xb2N5NmhlN2dDNjFSelRNSHhJNkowMUtRejh6aTltSmlVVThLdW5rZ0k2cEs0YndoOE1TZFBIZloxMEkxLXJaSlJMendaeW5sa0N5US1wWFNHM0kxeTUxOVFzZE12TGdiT3F0MV9HM1l5ZDVyWEF0ZXo3Z0N2dF8yLTJ4cXBmSGFTQ256RENEU19iNG9UdE1yQ1Q1eTdWTQ",
-      "source_count": 1,
-      "sources": [
-        "TradingView"
+        "RTE.ie"
       ]
     },
     {
@@ -458,6 +437,14 @@
       ]
     },
     {
+      "title": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNzNGY1JBbXAtYXlZN1pwa2FtUXF0NG1XbkF3bHF2aU5yMU9CYVkxRDhDOUR5U3BCcjNueTFLVm54OV9idEp6RFpydW5scDdLQ3d3Ykl3bHdXOG5maVRlSFVhLVZTbGhRb0pHbnpEMGU4cHlCcEs3RFRlMmFReTZneUxSUzlqQnhETUtGUGcyQ1dXY0tYY1ZLQXkwRTV5dlMyZGlUNNIBqgFBVV95cUxNbUNXNWJuUjVPMWdIeWpza2dEdnhnbGVDbHAzd1NIY0lkTjQ2QWk3NlR4bnlsVm0tQnFSQWszZFNhc2ZTQmJHQm5qSXdGUEhfQ2NIckZxaVN4Ukk5VnFqSFc3VG5MY2hibUhUUkFENW1FVG8tOTY0UEwzLXlXU1NxU2NCNDBSTUluNXZ5eWNXNmZkSG9KRVc3SXNXM2JLbEk1bUdycXBkN0RIZw",
+      "source_count": 1,
+      "sources": [
+        "ThePrint"
+      ]
+    },
+    {
       "title": "McKenna Grace nearly busts out of VERY low-cut see-through dress at swanky pre-Golden Globes party in Beverly Hills",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMUduUi1mSlFkeGZsaEZ0aHBQbHl3aEtsQTNra3gySTAwMHBESmQ0SkY2Zmk5algwWU1fTnFELURINi1DNGJDbWs5SlloMC1MOHYyOEtTWEZHM2RfTldNWjB1MTA1bDJXV1NIYUczLWhkRm1KUXZDT1JMTzdValM1bmZPak1jbzUzcEJ2bVZjeHZhWmNFWkE",
       "source_count": 1,
@@ -466,19 +453,19 @@
       ]
     },
     {
-      "title": "Lula expected to name Audo Faleiro as Brazil's foreign minister, sources say",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVlhwN0lOWHVSdlFDTTg0N0FqRG44LXNyUmtIdzJDZFhoV1ZRTnhydzF3SFVwMlc2UEE1OFl6d2tpbVZWMXFiTzNMRExVMGZUSEV5THdoM3BvWWwxbGtxcjYwUDBaeDI4bEphMVR6NjRJVUxKMUplRG5pNUdRWEJVMkJGSC1EelVfc3JRWERRcUttMWJoT1BRZ0lSMHU3d29zSm9UTXNUbjl2Y19Ga0HSAbMBQVVfeXFMTUtfcHd0aVZDdHA1UmVWWmphTnRpVXZ0ak1JbEItZ0F2UVF1NEVWeC11VUxlRm90aE9fbjZTeDJCamxJMDI1YnlwUWdTUWJodzBmMEtFLVpSQkZJUFEwZklKSWUzN2pFb2h0SUwwbUQxeE0zWkFPS3gtZlR5QUhhdnlFWmNRakFiSmE2anhwNEp5bjVoQWNVUU9PUnNRRmlwaUJraXJxTkxhd0Vnc1ZEM2FYUDg",
+      "title": "From underdog to Hollywood hero, Sylvester Stallone earns Golden Globes honor",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWtoX2t3QldUTENaRFl4cG1jQ25TMzF6M2lVX0ZUWHZYb0NGd0E1Q1p2eURFaGgxMm5ta3pKTDlJeWtiNXF2bkRTYVoxOE51anJMWURZWVF1TFNCVlp2dXJGZU9jQU1xQ01vZ2JZNHE0VGdZT29TRFptcTY2c2RLMlhMdnZoMUhKRFowLXY5UDdUdHRDNGVabUFFVzg5TlhDb2xLSGR2M25IdFdDc2NiTEVsTTl4OTd4eXc",
       "source_count": 1,
       "sources": [
-        "ThePrint"
+        "FBC News"
       ]
     },
     {
-      "title": "30 Classical Music Fun Facts Sure to Conduct a Symphony of a Conversation at the Dinner Table",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYUUwaEhmWHo5Z2Y5SVVZd3Y5Q0E1ejRYek5fM2liUVJYYy0xdXJEWURrTWFlQWl2WlRMWGpJOU9OX3MyZnFGa0JHZDFkamYwcXdHRWtvTWE5WVhGWDZhb0RZa3k1YjNwMlhlcEdHZXRqaDRVOFlucHN5Yk9wdm44aTlQTXhPclBEOFZYOThjaEZuRF82NUV4TzJ5c1F0eExf",
+      "title": "Reuters: Chinese, Indian refiners seek looser terms in 2027 Gulf oil contracts",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6VE5iYjFFZDJqZTNVdFYzUnBxc2N4VjB6MmE3eGNRdVk5RVNEbzFvMkVRRHQ2V0FsR2wwZnpTQWJoQmVGSndEZDdQWEVfLW13N2c",
       "source_count": 1,
       "sources": [
-        "Yahoo"
+        "Digg"
       ]
     },
     {
@@ -530,54 +517,6 @@
       ]
     },
     {
-      "title": "Bigg Boss 20 Grand Finale: Date, Winner Announcement Time, Finalists, Prize Money and Guest List",
-      "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-finale-date-time-finalists-prize-money-guests-11009658/",
-      "source_count": 1,
-      "sources": [
-        "The Indian Express Cinema"
-      ]
-    },
-    {
-      "title": "Neetu Kapoor says she always gives daughter-in-law Alia Bhatt priority: 'Whatever she wants'",
-      "url": "https://indianexpress.com/article/entertainment/bollywood/neetu-kapoor-always-gives-daughter-in-law-alia-bhatt-priority-11012508/",
-      "source_count": 1,
-      "sources": [
-        "The Indian Express Cinema"
-      ]
-    },
-    {
-      "title": "Avengers Doomsday post-credits scene explained: How does it set up Secret Wars?",
-      "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-post-credits-scene-explained-how-does-it-set-up-secret-wars-11012605/",
-      "source_count": 1,
-      "sources": [
-        "The Indian Express Cinema"
-      ]
-    },
-    {
-      "title": "Dune 3's China release threatened after costume designer's Dalai Lama comment",
-      "url": "https://indianexpress.com/article/entertainment/hollywood/dune-3-china-release-threatened-after-costume-designer-dalai-lama-comment-11012459/",
-      "source_count": 1,
-      "sources": [
-        "The Indian Express Cinema"
-      ]
-    },
-    {
-      "title": "Nagarjuna felt like a failure during son Naga Chaitanya's childhood: 'I wasn't there for him'",
-      "url": "https://indianexpress.com/article/entertainment/telugu/nagarjuna-failure-son-naga-chaitanya-childhood-wasnt-there-for-him-11012417/",
-      "source_count": 1,
-      "sources": [
-        "The Indian Express Cinema"
-      ]
-    },
-    {
-      "title": "Nitesh Tiwari shares update on Ramayana Part 2: 'Shot some emotional bits, action left'",
-      "url": "https://indianexpress.com/article/entertainment/bollywood/nitesh-tiwari-update-ramayana-part-2-shot-some-emotional-bits-action-left-11012354/",
-      "source_count": 1,
-      "sources": [
-        "The Indian Express Cinema"
-      ]
-    },
-    {
       "title": "Inside the Courtroom When Luigi Mangione Was Sentenced to 35 Years in Prison",
       "url": "https://www.rollingstone.com/culture/culture-news/luigi-mangione-sentenced-35-years-prison-brian-thompson-1235679263/",
       "source_count": 1,
@@ -626,6 +565,14 @@
       ]
     },
     {
+      "title": "Goyo Nurtures the Next Generation of Colombian Musicians & More Uplifting Moments in Latin Music",
+      "url": "https://www.billboard.com/music/latin/goyo-nurtures-next-gen-colombian-musicians-uplifting-moments-1236410183/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
       "title": "Niall Horan Cancels Five Dates on 2027 'Dinner Party' North American Tour",
       "url": "https://www.billboard.com/music/pop/niall-horan-cancels-dinner-party-tour-dates-2027-1236410657/",
       "source_count": 1,
@@ -666,61 +613,93 @@
       ]
     },
     {
-      "title": "From Stray Kids to Jeezy & Metro Boomin to Vybz Kartel, Which New Music Release Is Your Favorite This Week? Vote!",
-      "url": "https://www.billboard.com/music/music-news/stray-kids-jeezy-metro-boomin-vybz-kartel-new-music-poll-1236410579/",
+      "title": "Prime Video's 'Goliath' Starring Billy Bob Thornton Makes Surprise Drop on Netflix",
+      "url": "https://www.whats-on-netflix.com/news/prime-videos-goliath-starring-billy-bob-thornton-makes-surprise-drop-on-netflix/",
       "source_count": 1,
       "sources": [
-        "Billboard"
+        "What's on Netflix"
       ]
     },
     {
-      "title": "Deep Impact is better than Armageddon, and it's streaming for free on Tubi",
-      "url": "https://www.polygon.com/deep-impact-free-streaming-tubi/",
+      "title": "Brad Bird on 'Ray Gunn': Why the Movie Cut a Character, and Why He Thinks We Were Cheated of the Future",
+      "url": "https://www.whats-on-netflix.com/interviews/brad-bird-ray-gunn-release-interview/",
+      "source_count": 1,
+      "sources": [
+        "What's on Netflix"
+      ]
+    },
+    {
+      "title": "Every Netflix Movie on the 2027 Oscar Shortlists: 'La Bola Negra' Leads 14 Mentions",
+      "url": "https://www.whats-on-netflix.com/what-to-watch/every-netflix-movie-on-the-2027-oscar-shortlists-la-bola-negra-leads-14-mentions/",
+      "source_count": 1,
+      "sources": [
+        "What's on Netflix"
+      ]
+    },
+    {
+      "title": "'Leanne' Not Returning for Season 3 at Netflix",
+      "url": "https://www.whats-on-netflix.com/news/leanne-canceled-at-netflix-after-2-seasons-cbs-rescue/",
+      "source_count": 1,
+      "sources": [
+        "What's on Netflix"
+      ]
+    },
+    {
+      "title": "Japanese Crime Thriller 'DONOR' Sets February 2027 Netflix Release Date",
+      "url": "https://www.whats-on-netflix.com/news/japanese-crime-thriller-donor-sets-february-2027-netflix-release-date/",
+      "source_count": 1,
+      "sources": [
+        "What's on Netflix"
+      ]
+    },
+    {
+      "title": "How 'Ray Gunn's Costume Designer Turned Bogart's Trench Coat and 1940s Radios Into Brad Bird's Retro Future",
+      "url": "https://www.whats-on-netflix.com/interviews/ray-gunn-netflix-bogart-inspiration/",
+      "source_count": 1,
+      "sources": [
+        "What's on Netflix"
+      ]
+    },
+    {
+      "title": "Jujutsu Kaisen Season 4 Teases Its Release Month With Flashy New Trailer",
+      "url": "https://www.polygon.com/jujutsu-kaisen-season-4-release-date/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "When Will 'Avengers: Doomsday' Come to Disney Plus Streaming, Blu-ray, and DVD?",
-      "url": "https://www.polygon.com/avengers-doomsday-movie-streaming-release-date-vod-disney-plus/",
+      "title": "Crimson Desert Franchise Could Expand Beyond Games Says Insider",
+      "url": "https://www.polygon.com/crimson-desert-sequel-future/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "9 Returning X-Men Movie Characters in 'Avengers: Doomsday,' Ranked From Wasted to Worth the Wait",
-      "url": "https://www.polygon.com/avengers-doomsday-best-x-men-cameos-ranked/",
+      "title": "Amber Glenn is serious about Magic: The Gathering",
+      "url": "https://www.polygon.com/video/amber-glenn-is-serious-about-magic-the-gathering-shelf-quest/",
+      "source_count": 1,
+      "sources": [
+        "Shelf Quest"
+      ]
+    },
+    {
+      "title": "5 Best Team-Ups in 'Avengers: Doomsday,' Ranked",
+      "url": "https://www.polygon.com/5-best-team-ups-in-avengers-doomsday/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Every Marvel Character Doctor Doom Captures in 'Avengers: Doomsday'",
-      "url": "https://www.polygon.com/avengers-doomsday-doom-trophy-room-explained-secret-wars/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "5 Perfect PS Vita Games That Slipped Out of Everyone's Memory",
-      "url": "https://www.polygon.com/forgotten-ps-vita-games/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "Every Officially Confirmed Marvel Movie and TV Show Coming Through 2029",
-      "url": "https://www.polygon.com/marvel-mcu-movies-tv-releases-2026-upcoming-releases/",
+      "title": "Quentin Tarantino's Most Iconic Movie Is About to Disappear From Streaming",
+      "url": "https://www.polygon.com/pulp-fiction-leaving-paramount-plus-december-2026/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     }
   ],
-  "summary": "Verified intelligence gathered across 89 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 86 deduplicated editorial clusters."
 }
