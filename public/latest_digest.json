@@ -1,7 +1,32 @@
 {
-  "timestamp": "2026-12-19T19:31:45.454660+00:00",
-  "headline_count": 91,
+  "timestamp": "2026-12-19T22:47:21.255260+00:00",
+  "headline_count": 92,
   "headlines": [
+    {
+      "title": "John Leguizamo Didn't Watch 'You Can See Everything' Because It's 'Journalistically Compromised' and Elizabeth Holmes Is a 'Sociopath'",
+      "url": "https://variety.com/2026/film/news/john-leguizamo-you-can-see-everything-elizabeth-holmes-sociopath-1236980017/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Here's Where to Watch Devin Haney vs. Liam Paro Welterweight Unification Title Boxing Match Live Online",
+      "url": "https://variety.com/2026/shopping/news/how-to-watch-haney-vs-paro-dazn-boxing-live-online-1236976083/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Scarlett Johansson Signed on for 'Batman 2' Because She'd 'Been Trying' to Work With Robert Pattinson 'For a Long Time' and Said: 'Maybe This Is Our Moment'",
+      "url": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/",
+      "source_count": 2,
+      "sources": [
+        "Variety",
+        "The Hollywood Reporter"
+      ]
+    },
     {
       "title": "Justin Timberlake 'Didn't Have Final Cut' of His Documentary and Wasn't 'Happy' When He First Watched It, Says Director: 'He Definitely Wanted Some Things Out'",
       "url": "https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/",
@@ -27,37 +52,28 @@
       ]
     },
     {
-      "title": "Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why 'Movies Are Like Sex'",
-      "url": "https://variety.com/2026/film/features/curry-barker-chris-rock-obsession-movies-sex-1236976868/",
+      "title": "Willie Geist Says Goodbye To Joe & Mika In Final 'Morning Joe' Segment: \"Twenty Years Is Not A Job, It's A Life\"",
+      "url": "https://deadline.com/2026/12/willie-geist-morning-joe-final-appearance-1237255070/",
       "source_count": 1,
       "sources": [
-        "Variety"
+        "Deadline Hollywood"
       ]
     },
     {
-      "title": "Box Office: 'Avengers: Doomsday' Breaks Opening Day Record with $180 Million on Friday, Unseating 'Spider-Man: Brand New Day'",
-      "url": "https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/",
-      "source_count": 3,
-      "sources": [
-        "Variety",
-        "Deadline Hollywood",
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "'Jujutsu Kaisen' Season 4 Trailer Leads Toho's Jump Festa Slate With Madhouse's 'Ultimate Exorcist Kiyoshi,' 'Phantom Busters'",
-      "url": "https://variety.com/2026/tv/news/jujutsu-kaisen-season-4-trailer-toho-jump-festa-anime-slate-1236979750/",
+      "title": "'Boston Blue' Creator Explains Casting Change As Amaury Nolasco Takes Role",
+      "url": "https://deadline.com/2026/12/boston-blue-amaury-nolasco-recast-1237255052/",
       "source_count": 1,
       "sources": [
-        "Variety"
+        "Deadline Hollywood"
       ]
     },
     {
       "title": "'Avengers: Doomsday' $533M Global Cume Already Ahead Of 'Force Awakens' Opening; 'Dune 3' At $92M+ WW",
       "url": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
-      "source_count": 1,
+      "source_count": 2,
       "sources": [
-        "Box Office Update"
+        "Box Office Update",
+        "Deadline Hollywood"
       ]
     },
     {
@@ -77,19 +93,11 @@
       ]
     },
     {
-      "title": "'Dune 3' China Controversy: Denis Villeneuve No Longer Traveling As Beijing Premiere & Press Are Canceled",
-      "url": "https://deadline.com/2026/12/dune-3-china-ban-1237254423/",
+      "title": "The Perfect K-pop Songs for Your Christmas Playlist",
+      "url": "https://www.hollywoodreporter.com/lists/kpop-music-playlist-bts-aespa-exo-red-velvet/",
       "source_count": 1,
       "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Sandra Bullock Rules: 'While You Were Sleeping' Is A Christmas Movie",
-      "url": "https://deadline.com/2026/12/sandra-bullock-while-you-were-sleeping-christmas-movie-1237254957/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
+        "The Hollywood Reporter"
       ]
     },
     {
@@ -119,14 +127,6 @@
     {
       "title": "I Used to Work On Reality TV Sets. Now Jobs Are All In Branded Content",
       "url": "https://www.hollywoodreporter.com/business/business-news/reality-tv-branded-content-producer-1236778274/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "The Question Marvel Must Ask Itself Now",
-      "url": "https://www.hollywoodreporter.com/movies/movie-features/the-question-marvel-must-ask-itself-now-1236780385/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
@@ -167,48 +167,48 @@
       ]
     },
     {
-      "title": "5 Most Watched Sitcom Finales In Television History",
-      "url": "https://www.tvline.com/2346885/most-watched-sitcom-finales-television-history/",
+      "title": "The Andy Griffith Show Was A Spin-Off Of A Hit '50s Sitcom That Nobody Talks About Today",
+      "url": "https://www.tvline.com/2346981/the-andy-griffith-show-spin-off-50s-sitcom-that-nobody-talks-about-danny-thomas-show/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Ghosts' Nancy Actress Was A Recurring Character On A Forgotten Downton Abbey Sitcom Parody",
-      "url": "https://www.tvline.com/2346815/ghosts-nancy-actress-character-downton-abbey-parody-sitcom-another-period/",
+      "title": "10 Best Forgotten Sitcoms From The 2010s",
+      "url": "https://www.tvline.com/2351376/best-forgotten-2010s-sitcoms/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Tom Cruise Was The Original Star Of Captain Planet's Immensely Popular Cartoon Show",
-      "url": "https://www.tvline.com/2346775/tom-cruise-original-star-captain-planet-cartoon-show/",
+      "title": "Donnie Wahlberg Has A Dream Roster Of A-List Boston Blue Guest Stars",
+      "url": "https://www.tvline.com/2347429/donnie-wahlberg-boston-blue-dream-guest-star-roster-ben-affleck-matt-damon/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "15 Best TV Shows Of 2026, Ranked",
-      "url": "https://www.tvline.com/2351394/best-tv-shows-of-2026-ranked/",
+      "title": "What To Watch This Week: 30+ Premieres, Finales, And More",
+      "url": "https://www.tvline.com/2347298/what-to-watch-week-of-december-20-2026-tv-shows-movies-streaming/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Black Dynamite's Forgotten Sequel Was A Cult Classic Anime Series",
-      "url": "https://www.tvline.com/2346765/black-dynamite-sequel-cult-classic-anime-series/",
+      "title": "Jon Hamm And Daniel Radcliffe's Forgotten Medical Drama Series Deserves More Love",
+      "url": "https://www.tvline.com/2346886/jon-hamm-daniel-radcliffe-medical-drama-series-a-young-doctors-notebook/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "5 Iconic '70s TV Stars Who Are Now All But Forgotten",
-      "url": "https://www.tvline.com/2346750/iconic-70s-tv-stars-forgotten/",
+      "title": "Tim Allen Had One Demand For Last Man Standing's Fox Revival",
+      "url": "https://www.tvline.com/2346960/tim-allen-one-demand-fox-revival-last-man-standing/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -311,6 +311,22 @@
       ]
     },
     {
+      "title": "'Think About It as a Season of TV,' Matsuno On Why Lost Order is a Live Service RPG",
+      "url": "https://www.ign.com/articles/final-fantasys-matsuno-yoshida-cygames-okada-lost-order-interview",
+      "source_count": 1,
+      "sources": [
+        "IGN Interview"
+      ]
+    },
+    {
+      "title": "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev",
+      "url": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
+      "source_count": 1,
+      "sources": [
+        "IGN Games"
+      ]
+    },
+    {
       "title": "Resident Evil Veronica Is Capcom's Chance To Turn a Flawed Favorite Into One of 2027's Best Games",
       "url": "https://www.ign.com/articles/resident-evil-veronica-is-capcoms-chance-to-turn-a-flawed-favorite-into-one-of-2027s-best-games",
       "source_count": 1,
@@ -343,25 +359,16 @@
       ]
     },
     {
-      "title": "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
-      "url": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
-      "source_count": 2,
+      "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here's The Next One",
+      "url": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+      "source_count": 1,
       "sources": [
-        "IGN Games",
         "GameSpot"
       ]
     },
     {
-      "title": "Professor Layton and the New World of Steam Review",
-      "url": "https://www.ign.com/articles/professor-layton-and-the-new-world-of-steam-review",
-      "source_count": 1,
-      "sources": [
-        "IGN Games"
-      ]
-    },
-    {
-      "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here's The Next One",
-      "url": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+      "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
+      "url": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/",
       "source_count": 1,
       "sources": [
         "GameSpot"
@@ -400,6 +407,30 @@
       ]
     },
     {
+      "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
+      "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
+      "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
       "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
       "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
       "source_count": 1,
@@ -424,27 +455,11 @@
       ]
     },
     {
-      "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
-      "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
+      "title": "Paper Tiger director James Gray on the future of cinema",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOHdQNW5MOGcwUTItdkJfQm55WmRpOWgxelhTNWNUNFdUNkQtaVRkd0gtUU5VOXl4b2hPcVN5Q25VQno3ZFYza1VqZ1l3WnUyOTdtbEVMS2tuQmFSV3V2NXhKTGlfLUoyb21OVks0cndFb3FHWXdLS3U5MlcxVmQtNll0bFpDbnVIZDNUbWdSaHpWOUt4V3JTcGctRWJqNXBvVnU2RWtBSXVkbW8",
       "source_count": 1,
       "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards",
-      "url": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/",
-      "source_count": 1,
-      "sources": [
-        "it's the conventional pick"
-      ]
-    },
-    {
-      "title": "My Christmas list of dream MMOs that'll probably never happen",
-      "url": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
+        "RTE.ie"
       ]
     },
     {
@@ -456,11 +471,11 @@
       ]
     },
     {
-      "title": "Paper Tiger director James Gray on the future of cinema",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOHdQNW5MOGcwUTItdkJfQm55WmRpOWgxelhTNWNUNFdUNkQtaVRkd0gtUU5VOXl4b2hPcVN5Q25VQno3ZFYza1VqZ1l3WnUyOTdtbEVMS2tuQmFSV3V2NXhKTGlfLUoyb21OVks0cndFb3FHWXdLS3U5MlcxVmQtNll0bFpDbnVIZDNUbWdSaHpWOUt4V3JTcGctRWJqNXBvVnU2RWtBSXVkbW8",
+      "title": "USMNT is announcing their next soccer coach, according to multiple sources",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUkdOcjFreXNlNjM2ckxOUXV1SS1aY0t5akpqY0VVZ1BXUUs4Q0lpTnY2MDhzVWpLbUVMNVJSM09IS0tCZkhWd0cwWVoxT0lLVlk0eDk3NVBvZVpvTnRaUHc1Wnp4RlN6YjRpUkYzaVM0WGduNkdtOHlPOG5TZFJFYkczNmQ4QQ",
       "source_count": 1,
       "sources": [
-        "RTE.ie"
+        "The Big Lead"
       ]
     },
     {
@@ -472,27 +487,19 @@
       ]
     },
     {
-      "title": "India's panel says no to WhatsApp's plan to limit SIM binding to 3% - 4% of Indian users",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CMXZQc2czOWhwNllJaXZuNkNkV2U3bHdmaFVOUDFELTU0aGRUa3Y4eFR5SVNLa2ZnTE9GNWg5QUpNYWhrRkxlNkxsMTZnczhMemc",
+      "title": "VietJet set to receive 14 new aircraft in two weeks, Bloomberg reports",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVVGtBTGdaazFpSERONERaVC1URjB2YXRwMEpBQW9tc3BLcEFJNzNMSExmU1haZzVBT0UtNkpjNEQ4Ri00TC1lTjFqX3BVclJpdXc",
       "source_count": 1,
       "sources": [
         "Digg"
       ]
     },
     {
-      "title": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNzNGY1JBbXAtYXlZN1pwa2FtUXF0NG1XbkF3bHF2aU5yMU9CYVkxRDhDOUR5U3BCcjNueTFLVm54OV9idEp6RFpydW5scDdLQ3d3Ykl3bHdXOG5maVRlSFVhLVZTbGhRb0pHbnpEMGU4cHlCcEs3RFRlMmFReTZneUxSUzlqQnhETUtGUGcyQ1dXY0tYY1ZLQXkwRTV5dlMyZGlUNNIBqgFBVV95cUxNbUNXNWJuUjVPMWdIeWpza2dEdnhnbGVDbHAzd1NIY0lkTjQ2QWk3NlR4bnlsVm0tQnFSQWszZFNhc2ZTQmJHQm5qSXdGUEhfQ2NIckZxaVN4Ukk5VnFqSFc3VG5MY2hibUhUUkFENW1FVG8tOTY0UEwzLXlXU1NxU2NCNDBSTUluNXZ5eWNXNmZkSG9KRVc3SXNXM2JLbEk1bUdycXBkN0RIZw",
+      "title": "Exclusive-US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbDB0X2RvYlMzU2JmMEljb1BObWZwRUg1VVEyTm9tWFRwbXh0WTB6enlBZVVQUzMzQ0hTQ2lCaGVRa04tU1BKVEFaMVFTZUNpUEVjOWxwQnRacWtPOGNIMFlmNjlVV3lIbmZwSHIyU05CcUFQcTk1MDZaaHFfR2stX3pQUlhtRm9lM1N3Ui1NSDRSUnJCTGRqaGh4UUxqVUU3dkQtWkZGTXhLdkdUNEJzNl81bGxkMWc1NFFfcHRJVDhBbm5WS3kxakNUbklZNXotREVuQUNWS2wwVHlGQXhCRHB0djdoa2gyUlNsYm130gHzAUFVX3lxTE1PM1l1dm1WenY5WkZOOGZWS1NMdXJzbzRvNExCeHM3Z2hkb1BBN0J6TVdiUHFfMDByODRGNEw1eFFYcmx4VC1hSjBKRTR4VllreU5kMVdlMVVSVWxuYVZwS0p0R2RYbUtaMVpLMnk5UUpmLVVLcTdyXzNNOVVCWE0yMEx0LWh1TWcxcHNCcXVBYmo1N0RMd3hHbEFWeDNjY0hOdF9kNG5qNXJ4a0pfQ19XNlZsREpEdjJ6c0d6RnVuRlNFTEtvVllISUZBWWtYQTNQYWtBeExqU1NFWUdEMHp5X0F5bkFQOVBmRXpRSXlZREZ3RQ",
       "source_count": 1,
       "sources": [
         "ThePrint"
-      ]
-    },
-    {
-      "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObzBuUUZ2NGhhTjFsMGlSM1JrMkRBT3ptYzhKalZvVG9rZjdtekV4YVU3Q2dzNFJBVVJ1eER0Wk5iU29xZS1ZSEpocmx4S3lYZ2hMQzBQYTdpR0ZEM1pOR2hJaG1RMmtReTdPNy11aXpJUzhRSEdtOGowZERXSXVabk40X0tUUmhick1aTTB1alhxRi1JSnMyMGdR",
-      "source_count": 1,
-      "sources": [
-        "CNA"
       ]
     },
     {
@@ -592,6 +599,14 @@
       ]
     },
     {
+      "title": "Alex Isley Talks Family Legacy & Singing Mariah Carey's 'Vision of Love' at Age 3 Before Forging 'My Own Path'",
+      "url": "https://www.billboard.com/music/rb-hip-hop/alex-isley-family-legacy-grammy-nomination-interview-1236410845/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
       "title": "Grand Ole Opry No Longer for Sale, Ryman Hospitality Says",
       "url": "https://www.billboard.com/pro/grand-ole-opry-not-for-sale/",
       "source_count": 1,
@@ -632,11 +647,11 @@
       ]
     },
     {
-      "title": "In Canada: Taylor Swift, Bad Bunny, Drake Top Canada's Most-Searched Songs on Google in 2026",
-      "url": "https://www.billboard.com/pro/taylor-swift-canada-google-2026-song-searches-news/",
+      "title": "'Ray Gunn' Costume Designer on Channeling Humphrey Bogart and Dressing Scarlett Johansson in 22 Outfits",
+      "url": "https://www.whats-on-netflix.com/interviews/ray-gunn-costume-designer-on-channeling-humphrey-bogart-and-dressing-scarlett-johansson-in-22-outfits/",
       "source_count": 1,
       "sources": [
-        "Billboard"
+        "What's on Netflix"
       ]
     },
     {
@@ -680,11 +695,19 @@
       ]
     },
     {
-      "title": "'Leanne' Not Returning for Season 3 at Netflix",
-      "url": "https://www.whats-on-netflix.com/news/leanne-canceled-at-netflix-after-2-seasons-cbs-rescue/",
+      "title": "Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel",
+      "url": "https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan/",
       "source_count": 1,
       "sources": [
-        "What's on Netflix"
+        "Polygon"
+      ]
+    },
+    {
+      "title": "Megabonk Creator Finally Reveals Their Secret Identity",
+      "url": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
       ]
     },
     {
@@ -718,23 +741,7 @@
       "sources": [
         "Polygon"
       ]
-    },
-    {
-      "title": "Jujutsu Kaisen Season 4 Teases Its Release Month With Flashy New Trailer",
-      "url": "https://www.polygon.com/jujutsu-kaisen-season-4-release-date/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "Crimson Desert Franchise Could Expand Beyond Games Says Insider",
-      "url": "https://www.polygon.com/crimson-desert-sequel-future/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
     }
   ],
-  "summary": "Verified intelligence gathered across 91 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 92 deduplicated editorial clusters."
 }
