@@ -1,71 +1,69 @@
 {
-  "timestamp": "2026-12-20T15:34:58.524881+00:00",
-  "headline_count": 87,
+  "timestamp": "2026-12-20T19:48:17.576962+00:00",
+  "headline_count": 88,
   "headlines": [
     {
-      "title": "Timothée Chalamet Delivers Passionate Anti-AI Speech During 'SNL' Goodnights: 'We Don't All Want to F",
-      "url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/",
-      "source_count": 3,
-      "sources": [
-        "ing Die'",
-        "Deadline Hollywood",
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "Timothée Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on 'SNL' for Variety's Actors on Actors Parody",
-      "url": "https://variety.com/2026/film/news/timothee-chalamet-pete-davidson-rap-xan-mob-snl-1236980451/",
+      "title": "Marvel Fans Push Back Against 'Avengers: Doomsday' Earning the MCU's Lowest Rotten Tomatoes Score: 'Don't Believe These Critics'",
+      "url": "https://variety.com/2026/film/news/avengers-doomsday-marvel-fans-rotten-tomatoes-reactions-1236980603/",
       "source_count": 1,
       "sources": [
         "Variety"
       ]
     },
     {
-      "title": "Timothée Chalamet's 'SNL' Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; 'Dune' Star Recaps Getting 'Feelings Hurt at The Oscars'",
-      "url": "https://variety.com/2026/tv/news/timothee-chalamets-snl-monologue-michael-b-jordan-tina-fey-1236980439/",
-      "source_count": 3,
+      "title": "Kat Dennings Says a Studio Exec Oversaw Her 'Nick & Norah's Infinite Playlist' Costume Fitting to 'Make Sure I Didn't Look Too Fat': 'They Didn't Want' My 'Upper Arms' On Screen",
+      "url": "https://variety.com/2026/film/news/kat-dennings-nick-norahs-infinite-playlist-costume-fat-1236980610/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "'Dune: Part Three' Artisans Built a 300-Foot Sandworm in the Abu Dhabi Desert",
+      "url": "https://variety.com/2026/artisans/features/dune-3-300-foot-sandworm-1236978188/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Willie Geist Delivers Emotional Goodbye to 'Morning Joe' After 20 Years: It's 'Not a Job, It's a Life'",
+      "url": "https://variety.com/2026/tv/news/willie-geist-emotional-goodbye-morning-joe-20-years-1236980552/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Box Office: 'Avengers: Doomsday' Assembles Second-Biggest Global Debut Ever With $975 Million",
+      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-global-box-office-opening-second-biggest-1236980539/",
+      "source_count": 4,
       "sources": [
         "Variety",
-        "Deadline Hollywood",
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "Pete Davidson Returns to 'SNL' as Howard Lutnick, Mocks Trump: 'Once the Epstein Files Are Released, His Privates Will Be Public'",
-      "url": "https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/",
-      "source_count": 2,
-      "sources": [
         "Variety",
-        "Deadline Hollywood"
+        "Sunday Update",
+        "The Hollywood Reporter"
       ]
     },
     {
-      "title": "'Dan Da Dan' Heads to Theaters With 'Zuma Arc' Movie in 2028, Sets July Launch for Season 3",
-      "url": "https://variety.com/2026/film/news/dan-da-dan-zuma-arc-movie-2028-season-3-july-2027-1236979000/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Denis Villeneuve Says 'Dune 3' Has 'No AI,' But He Doesn't Judge Directors Who Use It: If It's 'An Extension of Human Creativity, That's OK'",
-      "url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Michael Che Tricks Colin Jost Into Taking Shot On 'SNL's Final Weekend Update Of 2026: \"Don't Tell The FCC\"",
-      "url": "https://deadline.com/2026/12/michael-che-tricks-colin-jost-taking-shot-snl-weekend-update-1237255172/",
+      "title": "Indian Sneaker Fest Apologizes, Opens Investigation After Chainsmokers' Andrew Taggart Hit With \"Unauthorized Drone\"",
+      "url": "https://deadline.com/2026/12/indian-sneaker-fest-chainsmokers-andrew-taggart-hit-drone-1237255268/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "Caleb Hearon Wants Actors To Stop Getting \"Psychotic Paychecks,\" Urges Studios To Be \"More Generous\" With Crew \"Or It Will All Die\"",
-      "url": "https://deadline.com/2026/12/caleb-hearon-actors-stop-getting-psychotic-paychecks-1237255127/",
+      "title": "'The Debut' Tops $1 Million On Second Weekend In Limited Release",
+      "url": "https://deadline.com/2026/12/indie-film-box-office-the-debut-tops-one-million-dollars-1237255235/",
+      "source_count": 1,
+      "sources": [
+        "Specialty Box Office"
+      ]
+    },
+    {
+      "title": "Colman Domingo Praises Kenan Thompson's 'SNL' Impression Of Him: \"Beyond Honored & Tickled\"",
+      "url": "https://deadline.com/2026/12/colman-domingo-praises-kenan-thompson-snl-impression-1237255251/",
       "source_count": 2,
       "sources": [
         "Deadline Hollywood",
@@ -73,32 +71,48 @@
       ]
     },
     {
-      "title": "Danny Boyle Explains Sony Wants \"A Little Bit Of A Gap\" Before '28 Years Later III' After Releasing 'Bone Temple' \"Too Quickly\"",
-      "url": "https://deadline.com/2026/12/danny-boyle-sony-wants-gap-before-28-years-later-iii-1237255113/",
+      "title": "Denis Villeneuve Used \"No AI\" In Making 'Dune: Part Three' But Says \"I Don't Judge Filmmakers\" Who Do",
+      "url": "https://deadline.com/2026/12/denis-villeneuve-used-no-ai-making-dune-part-three-1237255242/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "Kat Dennings Says 'Nick and Norah's Infinite Playlist' Studio Wanted Her Upper Arms Covered in Costume \"To Make Sure I Didn't Look Too Fat\"",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/kat-dennings-nick-norahs-infinite-playlist-studio-upper-arms-1236780815/",
+      "title": "'Avengers: Doomsday' $975M WW Is 2nd Highest Opening Of All-Time Behind 'Endgame'; 'Dune 3' $181M WW",
+      "url": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
+      "source_count": 1,
+      "sources": [
+        "Global Box Office Update"
+      ]
+    },
+    {
+      "title": "The Joys of Flying (Semi) Private",
+      "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/joys-flying-semi-private-1236777756/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Aaron Taylor-Johnson Reveals Extreme 'Werwulf' Preparation: 500-Calorie Diet, Six-Week Vow of Silence and More",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/aaron-taylor-johnson-werwulf-preparation-diet-silence-1236780760/",
+      "title": "Why Is Hollywood So Hot for Tech Villains?",
+      "url": "https://www.hollywoodreporter.com/business/digital/hollywood-tech-villains-1236777612/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Where to Stream Timothée Chalamet's 2026 'SNL' Christmas Episode Live Online",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-timothee-chalamet-snl-christmas-episode-dec-2026-free-1236780502/",
+      "title": "Cynthia Nixon Discusses Her 'Gilded Age' Evolution",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/cynthia-nixon-gilded-age-season-4-interview-1236780891/",
+      "source_count": 1,
+      "sources": [
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "Timothée Chalamet Calls for \"Guardrails\" on AI During 'SNL' Goodnights",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-guardrails-ai-snl-1236780876/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
@@ -139,48 +153,48 @@
       ]
     },
     {
-      "title": "After Gilligan's Island, Sherwood Schwartz Had A Fantasy Sitcom About The Fountain Of Youth",
-      "url": "https://www.tvline.com/2347438/after-gilligans-island-sherwood-schwartz-fantasy-sitcom-fountain-of-youth/",
+      "title": "Why Tim Allen Believes Grief Is Important To Shifting Gears",
+      "url": "https://www.tvline.com/2347075/tim-allen-believes-grief-important-shifting-gears/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Will Trent's Erika Christensen Snuck In An Ad-Lib Inspired By Her Real-Life Pregnancy",
-      "url": "https://www.tvline.com/2347411/will-trent-erika-christensen-pregnancy-inspired-ad-lib/",
+      "title": "'70s Icons The Harlem Globetrotters Starred In Two Very Different Cartoon Shows",
+      "url": "https://www.tvline.com/2347874/harlem-globetrotters-star-two-cartoon-shows-70s/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "24 Years Ago Today: Nathan Fillion's Legendary Sci-Fi Series Aired Its Final Episode",
-      "url": "https://www.tvline.com/2344786/nathan-fillion-sci-fi-series-firefly-final-episode-24-year-anniversary/",
+      "title": "This Avengers: Doomsday Star's Failed Fantasy Western Pilot Had A Wild Premise",
+      "url": "https://www.tvline.com/2347118/avengers-doomsday-star-pedro-pascal-failed-fantasy-western-pilot-the-sixth-gun/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "One Of TV's Most Famous Clowns Only Spoke Once (Which Upset The Original Actor)",
-      "url": "https://www.tvline.com/2347406/clarabell-the-clown-only-spoke-once-upset-actor-bob-keeshan/",
+      "title": "10 Best Saturday Morning Cartoons Of The '70s, Ranked",
+      "url": "https://www.tvline.com/2351538/best-saturday-morning-cartoons-70s-ranked/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "10 Best Marvel TV Couples, Ranked",
-      "url": "https://www.tvline.com/2351535/best-marvel-tv-couples-ranked/",
+      "title": "An ER Legend Played An Important Role In Law & Order: SVU's 600th Episode",
+      "url": "https://www.tvline.com/2347285/er-actress-laura-innes-law-and-order-svu-episode-600-role/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Who Plays Hermione Granger In HBO's Harry Potter Series? Meet Arabella Stanton",
-      "url": "https://www.tvline.com/2338013/hermione-granger-harry-potter-hbo-tv-series-actress-arabella-stanton/",
+      "title": "Henry Winkler Had A Close Call On The Fonz's Happy Days Motorcycle",
+      "url": "https://www.tvline.com/2345955/henry-winkler-close-call-the-fonz-happy-days-motorcycle/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -283,6 +297,14 @@
       ]
     },
     {
+      "title": "GTA 6 Has \"Given a Spark to the Whole Industry,\" Says BioShock and Judas Creator Ken Levine",
+      "url": "https://www.ign.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-and-judas-creator-ken-levine",
+      "source_count": 1,
+      "sources": [
+        "IGN Games"
+      ]
+    },
+    {
       "title": "Riftbound Team Will Adjust Power Costs In Second Year, and There's a Current Card Example",
       "url": "https://www.ign.com/articles/riftbound-team-will-adjust-power-costs-in-second-year-and-theres-a-current-card-example",
       "source_count": 1,
@@ -317,14 +339,6 @@
     {
       "title": "Resident Evil Veronica Is Capcom's Chance To Turn a Flawed Favorite Into One of 2027's Best Games",
       "url": "https://www.ign.com/articles/resident-evil-veronica-is-capcoms-chance-to-turn-a-flawed-favorite-into-one-of-2027s-best-games",
-      "source_count": 1,
-      "sources": [
-        "IGN Games"
-      ]
-    },
-    {
-      "title": "The Best Deals Today: Modern Warfare 4, Ocarina of Time Remake, Silent Hill Townfall, and More",
-      "url": "https://www.ign.com/articles/best-deals-for-december-19-2026",
       "source_count": 1,
       "sources": [
         "IGN Games"
@@ -379,6 +393,46 @@
       ]
     },
     {
+      "title": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
+      "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "What's your top videogame track of 2026?",
+      "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "The Witcher review (2007)",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'",
+      "url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "Silksong's Sea of Sorrow isn't just the best DLC Team Cherry's made",
+      "url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
+      "source_count": 1,
+      "sources": [
+        "it's the easiest"
+      ]
+    },
+    {
       "title": "Dang, League of Legends players sure do love ARAM Mayehm",
       "url": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/",
       "source_count": 1,
@@ -387,43 +441,28 @@
       ]
     },
     {
-      "title": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious",
-      "url": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/",
-      "source_count": 1,
+      "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93",
+      "source_count": 2,
       "sources": [
-        "PC Gamer"
+        "Reuters",
+        "The Bangladesh Today"
       ]
     },
     {
-      "title": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
-      "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
+      "title": "AI anxiety shifts from layoff worries to existential fears",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxON29tU0tiaE41Wl8yWDFmOG1YMXpUeE1XaGFKSjBjclNiM1FnekRFYmc0TXJ3SUxWX2NzMF9kUE93ZWRTeWU3VFk4ZDVneUdEbXE0b1dZa29fWG1ZYzVGMDVHMENRbG5uRkFxYkpwS3RsYjM4bU1KWmlyY05zT3NkUUxCRU5sNEU2OVo3VHU4a09OMVp1bEFnMzd6ckVKTHhQdVVMRmI5SUY5eGVjWVhLZmk2RnhWSkZxakJSRzFldnVySDVnY2JqNHhGYXNxZndVVjZnekY2UmxmdEtINjhxZjJRcjBLdDhDR2I5WTZRYV9mWmlvVW40bTRUTl9oU0E",
       "source_count": 1,
       "sources": [
-        "PC Gamer"
+        "Lee News Central"
       ]
     },
     {
-      "title": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+      "title": "DOJ Questions Commerce Aide in Nvidia Chip Smuggling Probe",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rR056cjVuTW80RVdmZ1ZHRTVVT1ZYS2ZyblRRMW1oMTRkNmtxY2xTRHB2ekYtWTNmSW83amVMRHZyM0Eyem93UUNVM25wQWlPSUNfMWVtem1mdVlKNnlYS3VmVQ",
       "source_count": 1,
       "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
-      "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
-      "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
+        "cwibc.co.id"
       ]
     },
     {
@@ -435,36 +474,28 @@
       ]
     },
     {
-      "title": "China cancels premiere, early screenings of Dune: Part Three over reported Dalai Lama link",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWFFwQmp3X2k2WU9UUkR6Rk5XSVF4WGpWV0UwNzNMYnpuLW4xRmNxeHQ5aEhCblZSMGR6bTlhYVpTNjZhbno0azVFMnUxZTg4RnhCYmZkMXJKWHNuQ09oLXJpMkQ0YmtWdnZoQmh3STB2UWxmUjg0bGl2X0dLS1draWwtZlBORWVxMHNvelA0alNwN1RtNGNONUU1NWRuSzNWZm1UZUhLMlVfRzRPZG1yZmw4TWRuQQ",
+      "title": "Taiwan to investigate companies named in new US tech blacklist, Asia News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQazk0SGhSWVU5TDZHeHNBY1dFQlNaSlBnMzlhNVJReUFYNy1ZbVNJSUxwb0ZBRndYZGxWMVBmLUd0UTF3VXdLY3Vlb2RsMDJZTGxDMVlqOEpOTmM2MlZsSU9tMG1aQk12ZFlzbzA4UkJ5dTdMSUdibjZka3NVakluSEU0SU5janp5Vm1PRGtn",
+      "source_count": 1,
+      "sources": [
+        "AsiaOne.com"
+      ]
+    },
+    {
+      "title": "Box Office: 'Ebenezer' Crosses $150 Million Globally, Cementing Johnny Depp's Major Studio Comeback",
+      "url": "https://www.indiewire.com/news/box-office/box-office-ebenezer-crosses-150-million-johnny-depp-comeback-1235238351/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
+      ]
+    },
+    {
+      "title": "'Dunesday' Smashes Records, Earning Astounding $1.16 Billion at Global Box Office",
+      "url": "https://www.indiewire.com/news/box-office/dunesday-smashes-records-1-billion-global-box-office-dune-3-avengers-doomsday-1235238340/",
       "source_count": 2,
       "sources": [
-        "AsiaOne.com",
-        "The Bangladesh Today"
-      ]
-    },
-    {
-      "title": "USMNT is announcing their next soccer coach, according to multiple sources",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUkdOcjFreXNlNjM2ckxOUXV1SS1aY0t5akpqY0VVZ1BXUUs4Q0lpTnY2MDhzVWpLbUVMNVJSM09IS0tCZkhWd0cwWVoxT0lLVlk0eDk3NVBvZVpvTnRaUHc1Wnp4RlN6YjRpUkYzaVM0WGduNkdtOHlPOG5TZFJFYkczNmQ4QQ",
-      "source_count": 1,
-      "sources": [
-        "The Big Lead"
-      ]
-    },
-    {
-      "title": "Russian shelling kills two in Ukraine's Zaporizhzhia, governor says",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkNJLTJ0TWhfWWJEZC1SOXR0SnhIajBUOHJBZ3d5SEc2U0pRUUdjXzVJVFFGd1JmMUhTd2VTbE9Bc1BtVmEtVFV4QWFDWFprQUdHQmk0RnJzbjByMl9uQjdKSkU3aTVIaVNKMkd0SGRkZmVHcnJJakYwOHg5NWpnVnVtY2JDVHh0Tnk3QnJfb0VGaHdkZ20xT3lhNzRuamRkc0HSAacBQVVfeXFMTkpTemZqbHQ3eGZ5U1ZGN2dsLXJsUUhYM1lkU1RxeEpYVzFxOV82Q2ZfQ2x0NlZBbjM2RnRhSnZYVl9jei1HQmVNdkJ4bWNKcWtpSjJvdE5sWHZlRUNYOVZjZWFJN3NQUlNENFR0YWdnN2VkUHlJcV9GRldoVEQ2Z2JGWkh5bEk0QndsZHFNbkJ6eUhMb2R1MGQ1cFY3OXVSVC1fSFJwZ3M",
-      "source_count": 1,
-      "sources": [
-        "ThePrint"
-      ]
-    },
-    {
-      "title": "Paper Tiger director James Gray on the future of cinema",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOHdQNW5MOGcwUTItdkJfQm55WmRpOWgxelhTNWNUNFdUNkQtaVRkd0gtUU5VOXl4b2hPcVN5Q25VQno3ZFYza1VqZ1l3WnUyOTdtbEVMS2tuQmFSV3V2NXhKTGlfLUoyb21OVks0cndFb3FHWXdLS3U5MlcxVmQtNll0bFpDbnVIZDNUbWdSaHpWOUt4V3JTcGctRWJqNXBvVnU2RWtBSXVkbW8",
-      "source_count": 1,
-      "sources": [
-        "RTE.ie"
+        "IndieWire",
+        "IndieWire"
       ]
     },
     {
@@ -486,30 +517,6 @@
     {
       "title": "How Editor Joe Walker Wrangled the Massive 'Dune: Part Three' Into Submission",
       "url": "https://www.indiewire.com/awards/consider-this/dune-part-three-editor-joe-walker-1235238145/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "Read the Screenplay for 'Your Mother Your Mother Your Mother,' Which Leads This Year's Indie Spirit Noms",
-      "url": "https://www.indiewire.com/features/general/read-your-mother-your-mother-your-mother-screenplay-awards-1235238085/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "How John Cassavetes Inspired 'La Gradiva' Director Marine Atlan's Approach to Improvisation",
-      "url": "https://www.indiewire.com/features/interviews/la-gradiva-director-marine-atlan-cassavetes-influence-1235237842/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "Luca Guadagnino on 'Bigger Splash' Director's Cut, Why AI in Filmmaking Creates 'a Missed Opportunity,' and Surviving 'After the Hunt' Reviews",
-      "url": "https://www.indiewire.com/features/interviews/luca-guadagnino-ai-bigger-splash-directors-cut-artificial-1235238075/",
       "source_count": 1,
       "sources": [
         "IndieWire"
@@ -564,6 +571,14 @@
       ]
     },
     {
+      "title": "Timothée Chalamet & Pete Davidson's 'SNL' Rap Duo Returns",
+      "url": "https://www.billboard.com/culture/tv-film/timothee-chalamet-snl-rapper-smokecheddathaassgetta-returns-1236410892/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
       "title": "Charli xcx Performs 'Camera,' 'Wall of Sound' & 'House' on 'SNL'",
       "url": "https://www.billboard.com/music/pop/charli-xcx-snl-performance-timothee-chalamet-december-2026-1236410883/",
       "source_count": 1,
@@ -604,11 +619,19 @@
       ]
     },
     {
-      "title": "Goyo Nurtures the Next Generation of Colombian Musicians & More Uplifting Moments in Latin Music",
-      "url": "https://www.billboard.com/music/latin/goyo-nurtures-next-gen-colombian-musicians-uplifting-moments-1236410183/",
+      "title": "Jo Nesbø's Detective Hole Set for Season 2 Renewal at Netflix, With Full Reveal Coming Soon",
+      "url": "https://www.whats-on-netflix.com/news/jo-nesbos-detective-hole-season-2-renewal/",
       "source_count": 1,
       "sources": [
-        "Billboard"
+        "What's on Netflix"
+      ]
+    },
+    {
+      "title": "One Piece Season 3: Expected Netflix Release Date & Everything We Know",
+      "url": "https://www.whats-on-netflix.com/news/one-piece-season-3-netflix-release-date-predictions/",
+      "source_count": 1,
+      "sources": [
+        "What's on Netflix"
       ]
     },
     {
@@ -644,69 +667,53 @@
       ]
     },
     {
-      "title": "Brad Bird on 'Ray Gunn': Why the Movie Cut a Character, and Why He Thinks We Were Cheated of the Future",
-      "url": "https://www.whats-on-netflix.com/interviews/brad-bird-ray-gunn-release-interview/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "Every Netflix Movie on the 2027 Oscar Shortlists: 'La Bola Negra' Leads 14 Mentions",
-      "url": "https://www.whats-on-netflix.com/what-to-watch/every-netflix-movie-on-the-2027-oscar-shortlists-la-bola-negra-leads-14-mentions/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "Control Resonant's Creators on Why Trans Fans See Themselves in Dylan",
-      "url": "https://www.polygon.com/control-resonant-dylan-trans-theories/",
+      "title": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
+      "url": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "5 Most Unsettling Christmas Horror Movies of All Time, Ranked",
-      "url": "https://www.polygon.com/best-christmas-horror-movies-ranked/",
+      "title": "Avengers: Doomsday Officially Has The Highest-Grossing Domestic Box Office Opening Weekend Of All Time",
+      "url": "https://www.polygon.com/avengers-doomsday-opening-weekend-box-office/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "One Piece's Next Movie Gets An Official Japanese Release Date",
-      "url": "https://www.polygon.com/one-piece-film-god-valley/",
+      "title": "We Used to Be a Proper Country With Glorious Arcades",
+      "url": "https://www.polygon.com/atlas-arcadia-database-interview-1980s-arcades/",
+      "source_count": 1,
+      "sources": [
+        "Here's Proof"
+      ]
+    },
+    {
+      "title": "Dan Da Dan Will Officially Receive The Feature Film Treatment In 2028",
+      "url": "https://www.polygon.com/dan-da-dan-movie-season-3/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "How to Watch The Legend of Zelda Movie Direct and What to Expect",
-      "url": "https://www.polygon.com/legend-of-zelda-movie-nintendo-direct-when-date-time/",
+      "title": "What free games are on Epic Games Store today (Dec. 20)?",
+      "url": "https://www.polygon.com/epic-games-store-free-games-december-2026-download/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Marvel Must Bury Steve Rogers",
-      "url": "https://www.polygon.com/avengers-doomsday-marvel-must-bury-steve-rogers/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "Anthony Mackie and Jamie Dornan Didn't Do Their Homework!?",
-      "url": "https://www.polygon.com/video/anthony-mackie-and-jamie-dornan-didn-t-do-their-homework/",
+      "title": "Chainsaw Man Anime Returns For The Thrilling Assassins Arc Next Summer",
+      "url": "https://www.polygon.com/chainsaw-man-assassins-arc-release-window/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     }
   ],
-  "summary": "Verified intelligence gathered across 87 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 88 deduplicated editorial clusters."
 }
