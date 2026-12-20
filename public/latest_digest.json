@@ -1,7 +1,16 @@
 {
-  "timestamp": "2026-12-19T22:47:21.255260+00:00",
-  "headline_count": 92,
+  "timestamp": "2026-12-20T03:47:50.325444+00:00",
+  "headline_count": 91,
   "headlines": [
+    {
+      "title": "Denis Villeneuve Says 'Dune 3' Has 'No AI,' But He Doesn't Judge Directors Who Use It: If It's 'An Extension of Human Creativity, That's OK'",
+      "url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286/",
+      "source_count": 2,
+      "sources": [
+        "Variety",
+        "Variety"
+      ]
+    },
     {
       "title": "John Leguizamo Didn't Watch 'You Can See Everything' Because It's 'Journalistically Compromised' and Elizabeth Holmes Is a 'Sociopath'",
       "url": "https://variety.com/2026/film/news/john-leguizamo-you-can-see-everything-elizabeth-holmes-sociopath-1236980017/",
@@ -36,19 +45,27 @@
       ]
     },
     {
-      "title": "How 'Dune 3' Used a Pig's Head to Make Robert Pattinson's Gross, Shape-Shifting Sounds as Scytale",
-      "url": "https://variety.com/2026/artisans/news/dune-3-robert-pattinson-scytale-shape-shifting-pig-head-1236975917/",
+      "title": "Danny Boyle Explains Sony Wants \"A Little Bit Of A Gap\" Before '28 Years Later III' After Releasing 'Bone Temple' \"Too Quickly\"",
+      "url": "https://deadline.com/2026/12/danny-boyle-sony-wants-gap-before-28-years-later-iii-1237255113/",
       "source_count": 1,
       "sources": [
-        "Variety"
+        "Deadline Hollywood"
       ]
     },
     {
-      "title": "'Avengers: Doomsday' Gets 'B' CinemaScore, Tying 'The Marvels' and 'Ant-Man and the Wasp: Quantumania'",
-      "url": "https://variety.com/2026/film/news/avengers-doomsday-b-cinemascore-marvel-eternals-ant-man-1236979899/",
+      "title": "'Donnie Darko' Writer/Director Says Sequel Book Has \"Three Movies' Worth Of Material,\" Would Bring Back \"Entire Original Cast\"",
+      "url": "https://deadline.com/2026/12/donnie-darko-sequel-book-three-movies-worth-material-1237255107/",
       "source_count": 1,
       "sources": [
-        "Variety"
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Zendaya Felt \"Inherently Protective\" Playing Mother Of Teens In 'Dune: Part Three': \"It Wasn't Hard At All\"",
+      "url": "https://deadline.com/2026/12/zendaya-inherently-protective-mother-teens-dune-part-three-1237255102/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
       ]
     },
     {
@@ -70,63 +87,46 @@
     {
       "title": "'Avengers: Doomsday' $533M Global Cume Already Ahead Of 'Force Awakens' Opening; 'Dune 3' At $92M+ WW",
       "url": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
-      "source_count": 2,
+      "source_count": 1,
       "sources": [
-        "Box Office Update",
-        "Deadline Hollywood"
+        "Box Office Update"
       ]
     },
     {
-      "title": "Broadway Shows Closing After The Holidays: Last Chance To See These Six Productions",
-      "url": "https://deadline.com/2026/12/broadway-shows-closing-after-holidays-1237254971/",
+      "title": "Kat Dennings Says 'Nick and Norah's Infinite Playlist' Studio Wanted Her Upper Arms Covered in Costume \"To Make Sure I Didn't Look Too Fat\"",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/kat-dennings-nick-norahs-infinite-playlist-studio-upper-arms-1236780815/",
       "source_count": 1,
       "sources": [
-        "Deadline Hollywood"
+        "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Young Mazino & Christopher Eccleston Topline Sci-Fi Thriller 'Starfish'",
-      "url": "https://deadline.com/2026/12/young-mazino-christopher-eccleston-sci-fi-movie-starfish-1237254282/",
+      "title": "Aaron Taylor-Johnson Reveals Extreme 'Werwulf' Preparation: 500-Calorie Diet, Six-Week Vow of Silence and More",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/aaron-taylor-johnson-werwulf-preparation-diet-silence-1236780760/",
       "source_count": 1,
       "sources": [
-        "Deadline Hollywood"
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "Caleb Hearon Urges Studios to \"Stop Paying People $25 Million\" Per Movie: Actors Can Counter High Offers by Saying \"Pay Me Less and the Crew Better\"",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/caleb-hearon-stop-paying-actors-25-million-crew-pay-better-1236780789/",
+      "source_count": 1,
+      "sources": [
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "Where to Stream Timothée Chalamet's 2026 'SNL' Christmas Episode Live Online",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-timothee-chalamet-snl-christmas-episode-dec-2026-free-1236780502/",
+      "source_count": 1,
+      "sources": [
+        "The Hollywood Reporter"
       ]
     },
     {
       "title": "The Perfect K-pop Songs for Your Christmas Playlist",
       "url": "https://www.hollywoodreporter.com/lists/kpop-music-playlist-bts-aespa-exo-red-velvet/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "25 Years Before Nvidia, Enron Enthralled Us With Corporate Scandal",
-      "url": "https://www.hollywoodreporter.com/business/business-news/nvidia-enron-corporate-scandal-1236777388/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "The Invented Scene That Clinched the 'Elsinore' Script",
-      "url": "https://www.hollywoodreporter.com/movies/movie-features/scene-elsinore-script-1236777610/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "'Hawaii Five-0' Star Chi McBride's Cause of Death Revealed",
-      "url": "https://www.hollywoodreporter.com/news/general-news/hawaii-five-0-star-chi-mcbride-cause-of-death-1236780645/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "I Used to Work On Reality TV Sets. Now Jobs Are All In Branded Content",
-      "url": "https://www.hollywoodreporter.com/business/business-news/reality-tv-branded-content-producer-1236778274/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
@@ -167,48 +167,48 @@
       ]
     },
     {
-      "title": "The Andy Griffith Show Was A Spin-Off Of A Hit '50s Sitcom That Nobody Talks About Today",
-      "url": "https://www.tvline.com/2346981/the-andy-griffith-show-spin-off-50s-sitcom-that-nobody-talks-about-danny-thomas-show/",
+      "title": "5 Smartest Detective Series Villains In TV History",
+      "url": "https://www.tvline.com/2346406/smartest-detective-series-villains-tv-history/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "10 Best Forgotten Sitcoms From The 2010s",
-      "url": "https://www.tvline.com/2351376/best-forgotten-2010s-sitcoms/",
+      "title": "10 Best Family Sitcoms From The '80s, Ranked",
+      "url": "https://www.tvline.com/2351101/best-family-sitcoms-80s-ranked/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Donnie Wahlberg Has A Dream Roster Of A-List Boston Blue Guest Stars",
-      "url": "https://www.tvline.com/2347429/donnie-wahlberg-boston-blue-dream-guest-star-roster-ben-affleck-matt-damon/",
+      "title": "Mike Baxter's Last Man Standing Call Sign Is A Secret Home Improvement Nod",
+      "url": "https://www.tvline.com/2350022/mike-baxter-call-sign-last-man-standing-home-improvement/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "What To Watch This Week: 30+ Premieres, Finales, And More",
-      "url": "https://www.tvline.com/2347298/what-to-watch-week-of-december-20-2026-tv-shows-movies-streaming/",
+      "title": "Why Happy Days' Henry Winkler Called The Fonz His Alter Ego",
+      "url": "https://www.tvline.com/2347152/happy-days-henry-winkler-the-fonz-alter-ego/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Jon Hamm And Daniel Radcliffe's Forgotten Medical Drama Series Deserves More Love",
-      "url": "https://www.tvline.com/2346886/jon-hamm-daniel-radcliffe-medical-drama-series-a-young-doctors-notebook/",
+      "title": "5 Best Anime Series Of The 2000s, Ranked",
+      "url": "https://www.tvline.com/2349399/best-anime-series-2000s-ranked/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Tim Allen Had One Demand For Last Man Standing's Fox Revival",
-      "url": "https://www.tvline.com/2346960/tim-allen-one-demand-fox-revival-last-man-standing/",
+      "title": "5 Alan Tudyk Sci-Fi TV Shows That Are Criminally Underrated",
+      "url": "https://www.tvline.com/2347108/alan-tudyk-sci-fi-tv-shows-criminally-underrated/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -311,6 +311,22 @@
       ]
     },
     {
+      "title": "Riftbound Team Will Adjust Power Costs In Second Year, and There's a Current Card Example",
+      "url": "https://www.ign.com/articles/riftbound-team-will-adjust-power-costs-in-second-year-and-theres-a-current-card-example",
+      "source_count": 1,
+      "sources": [
+        "IGN Games"
+      ]
+    },
+    {
+      "title": "Yakuza Studio Head Responds After Stirring Controversy by Saying He 'Wouldn't Mind' if Female RGG Fans Left",
+      "url": "https://www.ign.com/articles/yakuza-studio-head-responds-after-stirring-controversy-by-saying-he-wouldnt-mind-if-female-rgg-fans-left",
+      "source_count": 1,
+      "sources": [
+        "IGN Games"
+      ]
+    },
+    {
       "title": "'Think About It as a Season of TV,' Matsuno On Why Lost Order is a Live Service RPG",
       "url": "https://www.ign.com/articles/final-fantasys-matsuno-yoshida-cygames-okada-lost-order-interview",
       "source_count": 1,
@@ -340,22 +356,6 @@
       "source_count": 1,
       "sources": [
         "IGN Games"
-      ]
-    },
-    {
-      "title": "BioShock Creator Ken Levine Not Involved With Remake: \"You Can't Really Be Involved at [a] Half-an-Hour Level\"",
-      "url": "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level",
-      "source_count": 1,
-      "sources": [
-        "IGN Games"
-      ]
-    },
-    {
-      "title": "Until Dawn 2: First Impressions of Sony's Choice-Driven Horror Game Sequel",
-      "url": "https://www.ign.com/articles/until-dawn-2-first-impressions-of-sonys-choice-driven-horror-game-sequel-ign-preview",
-      "source_count": 1,
-      "sources": [
-        "IGN Preview"
       ]
     },
     {
@@ -407,6 +407,22 @@
       ]
     },
     {
+      "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
+      "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
+      "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
       "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
       "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
       "source_count": 1,
@@ -439,22 +455,6 @@
       ]
     },
     {
-      "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
-      "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
-      "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
       "title": "Paper Tiger director James Gray on the future of cinema",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOHdQNW5MOGcwUTItdkJfQm55WmRpOWgxelhTNWNUNFdUNkQtaVRkd0gtUU5VOXl4b2hPcVN5Q25VQno3ZFYza1VqZ1l3WnUyOTdtbEVMS2tuQmFSV3V2NXhKTGlfLUoyb21OVks0cndFb3FHWXdLS3U5MlcxVmQtNll0bFpDbnVIZDNUbWdSaHpWOUt4V3JTcGctRWJqNXBvVnU2RWtBSXVkbW8",
       "source_count": 1,
@@ -463,19 +463,20 @@
       ]
     },
     {
-      "title": "FAA imposes ground stop at Los Angeles airport over radar outage, World News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWGo2MFFISGE4WTNabWp4MW1TOGN0U3p1MlRIS1ZKRXNJTUV5ZG9jTGRURmsyYlJBRjlUNlBXODZNb2FQTmVPa2JwTXBNQ1dRSlNUNTNvVk5XdldyQUpGMW5wM3RhTzZiRmdmRmk0dWx6cVRPazY4WHVhZFMtZi14Umd4d1hERC1kbjhlU3dqaUtkTTR2WUE",
-      "source_count": 1,
+      "title": "China cancels premiere, early screenings of Dune: Part Three over reported Dalai Lama link",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWFFwQmp3X2k2WU9UUkR6Rk5XSVF4WGpWV0UwNzNMYnpuLW4xRmNxeHQ5aEhCblZSMGR6bTlhYVpTNjZhbno0azVFMnUxZTg4RnhCYmZkMXJKWHNuQ09oLXJpMkQ0YmtWdnZoQmh3STB2UWxmUjg0bGl2X0dLS1draWwtZlBORWVxMHNvelA0alNwN1RtNGNONUU1NWRuSzNWZm1UZUhLMlVfRzRPZG1yZmw4TWRuQQ",
+      "source_count": 2,
       "sources": [
-        "AsiaOne.com"
+        "AsiaOne.com",
+        "Digg"
       ]
     },
     {
-      "title": "USMNT is announcing their next soccer coach, according to multiple sources",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUkdOcjFreXNlNjM2ckxOUXV1SS1aY0t5akpqY0VVZ1BXUUs4Q0lpTnY2MDhzVWpLbUVMNVJSM09IS0tCZkhWd0cwWVoxT0lLVlk0eDk3NVBvZVpvTnRaUHc1Wnp4RlN6YjRpUkYzaVM0WGduNkdtOHlPOG5TZFJFYkczNmQ4QQ",
+      "title": "Russian shelling kills two in Ukraine's Zaporizhzhia, governor says",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkNJLTJ0TWhfWWJEZC1SOXR0SnhIajBUOHJBZ3d5SEc2U0pRUUdjXzVJVFFGd1JmMUhTd2VTbE9Bc1BtVmEtVFV4QWFDWFprQUdHQmk0RnJzbjByMl9uQjdKSkU3aTVIaVNKMkd0SGRkZmVHcnJJakYwOHg5NWpnVnVtY2JDVHh0Tnk3QnJfb0VGaHdkZ20xT3lhNzRuamRkc0HSAacBQVVfeXFMTkpTemZqbHQ3eGZ5U1ZGN2dsLXJsUUhYM1lkU1RxeEpYVzFxOV82Q2ZfQ2x0NlZBbjM2RnRhSnZYVl9jei1HQmVNdkJ4bWNKcWtpSjJvdE5sWHZlRUNYOVZjZWFJN3NQUlNENFR0YWdnN2VkUHlJcV9GRldoVEQ2Z2JGWkh5bEk0QndsZHFNbkJ6eUhMb2R1MGQ1cFY3OXVSVC1fSFJwZ3M",
       "source_count": 1,
       "sources": [
-        "The Big Lead"
+        "ThePrint"
       ]
     },
     {
@@ -487,19 +488,11 @@
       ]
     },
     {
-      "title": "VietJet set to receive 14 new aircraft in two weeks, Bloomberg reports",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVVGtBTGdaazFpSERONERaVC1URjB2YXRwMEpBQW9tc3BLcEFJNzNMSExmU1haZzVBT0UtNkpjNEQ4Ri00TC1lTjFqX3BVclJpdXc",
+      "title": "Taiwan to investigate companies named in new US tech blacklist, Asia News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQazk0SGhSWVU5TDZHeHNBY1dFQlNaSlBnMzlhNVJReUFYNy1ZbVNJSUxwb0ZBRndYZGxWMVBmLUd0UTF3VXdLY3Vlb2RsMDJZTGxDMVlqOEpOTmM2MlZsSU9tMG1aQk12ZFlzbzA4UkJ5dTdMSUdibjZka3NVakluSEU0SU5janp5Vm1PRGtn",
       "source_count": 1,
       "sources": [
-        "Digg"
-      ]
-    },
-    {
-      "title": "Exclusive-US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbDB0X2RvYlMzU2JmMEljb1BObWZwRUg1VVEyTm9tWFRwbXh0WTB6enlBZVVQUzMzQ0hTQ2lCaGVRa04tU1BKVEFaMVFTZUNpUEVjOWxwQnRacWtPOGNIMFlmNjlVV3lIbmZwSHIyU05CcUFQcTk1MDZaaHFfR2stX3pQUlhtRm9lM1N3Ui1NSDRSUnJCTGRqaGh4UUxqVUU3dkQtWkZGTXhLdkdUNEJzNl81bGxkMWc1NFFfcHRJVDhBbm5WS3kxakNUbklZNXotREVuQUNWS2wwVHlGQXhCRHB0djdoa2gyUlNsYm130gHzAUFVX3lxTE1PM1l1dm1WenY5WkZOOGZWS1NMdXJzbzRvNExCeHM3Z2hkb1BBN0J6TVdiUHFfMDByODRGNEw1eFFYcmx4VC1hSjBKRTR4VllreU5kMVdlMVVSVWxuYVZwS0p0R2RYbUtaMVpLMnk5UUpmLVVLcTdyXzNNOVVCWE0yMEx0LWh1TWcxcHNCcXVBYmo1N0RMd3hHbEFWeDNjY0hOdF9kNG5qNXJ4a0pfQ19XNlZsREpEdjJ6c0d6RnVuRlNFTEtvVllISUZBWWtYQTNQYWtBeExqU1NFWUdEMHp5X0F5bkFQOVBmRXpRSXlZREZ3RQ",
-      "source_count": 1,
-      "sources": [
-        "ThePrint"
+        "AsiaOne.com"
       ]
     },
     {
@@ -599,6 +592,14 @@
       ]
     },
     {
+      "title": "Timothée Chalamet & Charli xcx on 'SNL': How to Watch 'Saturday Night Live's' Christmas Episode Online Free",
+      "url": "https://www.billboard.com/culture/product-recommendations/watch-snl-2026-timothee-chalamet-charli-xcx-live-online-free-1236410215/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
       "title": "Alex Isley Talks Family Legacy & Singing Mariah Carey's 'Vision of Love' at Age 3 Before Forging 'My Own Path'",
       "url": "https://www.billboard.com/music/rb-hip-hop/alex-isley-family-legacy-grammy-nomination-interview-1236410845/",
       "source_count": 1,
@@ -633,14 +634,6 @@
     {
       "title": "Axl Rose's Rep Speaks Out Following Alleged Altercation With Fan in Sydney",
       "url": "https://www.billboard.com/music/rock/axl-rose-fan-altercation-sydney-statement-1236410655/",
-      "source_count": 1,
-      "sources": [
-        "Billboard"
-      ]
-    },
-    {
-      "title": "Ring the Alarm! Beyoncé Surprises Fans With Rare Vinyls Inside Those $948 Collector's Boxes",
-      "url": "https://www.billboard.com/music/pop/beyonce-surprises-fans-rare-vinyls-collectors-boxes-1236410619/",
       "source_count": 1,
       "sources": [
         "Billboard"
@@ -695,53 +688,53 @@
       ]
     },
     {
+      "title": "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
+      "url": "https://www.polygon.com/fantasy-miniseries-that-hook-you-in-the-first-episode/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
+      "title": "10 Greatest Biographies That Read Like Page-Turning Novels",
+      "url": "https://www.polygon.com/best-biographies-page-turners/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
+      "title": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
+      "url": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
+      "title": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
+      "url": "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
+      "title": "'Avengers: Doomsday's 3 Best Fights Are Masterpieces, but the 3 Worst Are a Letdown",
+      "url": "https://www.polygon.com/avengers-doomsday-best-worst-fights/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
       "title": "Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel",
       "url": "https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
-    },
-    {
-      "title": "Megabonk Creator Finally Reveals Their Secret Identity",
-      "url": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "This is why he sounds so familiar...",
-      "url": "https://www.polygon.com/video/this-is-why-he-sounds-so-familiar/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "My Hero Academia's Next Movie Is Doing Something Very Unexpected",
-      "url": "https://www.polygon.com/my-hero-academia-new-movie-original-story/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "Picking a Game Release Date Is 'So Bad Now It Almost Doesn't Matter'",
-      "url": "https://www.polygon.com/indie-release-date-gta-6-murals/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "Naruto Officially Returns With New Manga Release In 2027",
-      "url": "https://www.polygon.com/naruto-shadow-rising-2027/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
     }
   ],
-  "summary": "Verified intelligence gathered across 92 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 91 deduplicated editorial clusters."
 }
