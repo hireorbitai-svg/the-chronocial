@@ -1,47 +1,75 @@
 {
-  "timestamp": "2026-12-20T03:47:50.325444+00:00",
-  "headline_count": 91,
+  "timestamp": "2026-12-20T09:56:08.298788+00:00",
+  "headline_count": 81,
   "headlines": [
     {
-      "title": "Denis Villeneuve Says 'Dune 3' Has 'No AI,' But He Doesn't Judge Directors Who Use It: If It's 'An Extension of Human Creativity, That's OK'",
-      "url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286/",
-      "source_count": 2,
+      "title": "Timothée Chalamet Delivers Passionate Anti-AI Speech During 'SNL' Goodnights: 'We Don't All Want to F",
+      "url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/",
+      "source_count": 3,
       "sources": [
-        "Variety",
-        "Variety"
-      ]
-    },
-    {
-      "title": "John Leguizamo Didn't Watch 'You Can See Everything' Because It's 'Journalistically Compromised' and Elizabeth Holmes Is a 'Sociopath'",
-      "url": "https://variety.com/2026/film/news/john-leguizamo-you-can-see-everything-elizabeth-holmes-sociopath-1236980017/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Here's Where to Watch Devin Haney vs. Liam Paro Welterweight Unification Title Boxing Match Live Online",
-      "url": "https://variety.com/2026/shopping/news/how-to-watch-haney-vs-paro-dazn-boxing-live-online-1236976083/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Scarlett Johansson Signed on for 'Batman 2' Because She'd 'Been Trying' to Work With Robert Pattinson 'For a Long Time' and Said: 'Maybe This Is Our Moment'",
-      "url": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/",
-      "source_count": 2,
-      "sources": [
-        "Variety",
+        "ing Die'",
+        "Deadline Hollywood",
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Justin Timberlake 'Didn't Have Final Cut' of His Documentary and Wasn't 'Happy' When He First Watched It, Says Director: 'He Definitely Wanted Some Things Out'",
-      "url": "https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/",
+      "title": "Timothée Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on 'SNL' for Variety's Actors on Actors Parody",
+      "url": "https://variety.com/2026/film/news/timothee-chalamet-pete-davidson-rap-xan-mob-snl-1236980451/",
       "source_count": 1,
       "sources": [
         "Variety"
+      ]
+    },
+    {
+      "title": "Timothée Chalamet's 'SNL' Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; 'Dune' Star Recaps Getting 'Feelings Hurt at The Oscars'",
+      "url": "https://variety.com/2026/tv/news/timothee-chalamets-snl-monologue-michael-b-jordan-tina-fey-1236980439/",
+      "source_count": 3,
+      "sources": [
+        "Variety",
+        "Deadline Hollywood",
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "Pete Davidson Returns to 'SNL' as Howard Lutnick, Mocks Trump: 'Once the Epstein Files Are Released, His Privates Will Be Public'",
+      "url": "https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/",
+      "source_count": 2,
+      "sources": [
+        "Variety",
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "'Dan Da Dan' Heads to Theaters With 'Zuma Arc' Movie in 2028, Sets July Launch for Season 3",
+      "url": "https://variety.com/2026/film/news/dan-da-dan-zuma-arc-movie-2028-season-3-july-2027-1236979000/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Denis Villeneuve Says 'Dune 3' Has 'No AI,' But He Doesn't Judge Directors Who Use It: If It's 'An Extension of Human Creativity, That's OK'",
+      "url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Michael Che Tricks Colin Jost Into Taking Shot On 'SNL's Final Weekend Update Of 2026: \"Don't Tell The FCC\"",
+      "url": "https://deadline.com/2026/12/michael-che-tricks-colin-jost-taking-shot-snl-weekend-update-1237255172/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Caleb Hearon Wants Actors To Stop Getting \"Psychotic Paychecks,\" Urges Studios To Be \"More Generous\" With Crew \"Or It Will All Die\"",
+      "url": "https://deadline.com/2026/12/caleb-hearon-actors-stop-getting-psychotic-paychecks-1237255127/",
+      "source_count": 2,
+      "sources": [
+        "Deadline Hollywood",
+        "The Hollywood Reporter"
       ]
     },
     {
@@ -50,46 +78,6 @@
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "'Donnie Darko' Writer/Director Says Sequel Book Has \"Three Movies' Worth Of Material,\" Would Bring Back \"Entire Original Cast\"",
-      "url": "https://deadline.com/2026/12/donnie-darko-sequel-book-three-movies-worth-material-1237255107/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Zendaya Felt \"Inherently Protective\" Playing Mother Of Teens In 'Dune: Part Three': \"It Wasn't Hard At All\"",
-      "url": "https://deadline.com/2026/12/zendaya-inherently-protective-mother-teens-dune-part-three-1237255102/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Willie Geist Says Goodbye To Joe & Mika In Final 'Morning Joe' Segment: \"Twenty Years Is Not A Job, It's A Life\"",
-      "url": "https://deadline.com/2026/12/willie-geist-morning-joe-final-appearance-1237255070/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "'Boston Blue' Creator Explains Casting Change As Amaury Nolasco Takes Role",
-      "url": "https://deadline.com/2026/12/boston-blue-amaury-nolasco-recast-1237255052/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "'Avengers: Doomsday' $533M Global Cume Already Ahead Of 'Force Awakens' Opening; 'Dune 3' At $92M+ WW",
-      "url": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
-      "source_count": 1,
-      "sources": [
-        "Box Office Update"
       ]
     },
     {
@@ -109,24 +97,8 @@
       ]
     },
     {
-      "title": "Caleb Hearon Urges Studios to \"Stop Paying People $25 Million\" Per Movie: Actors Can Counter High Offers by Saying \"Pay Me Less and the Crew Better\"",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/caleb-hearon-stop-paying-actors-25-million-crew-pay-better-1236780789/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
       "title": "Where to Stream Timothée Chalamet's 2026 'SNL' Christmas Episode Live Online",
       "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-timothee-chalamet-snl-christmas-episode-dec-2026-free-1236780502/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "The Perfect K-pop Songs for Your Christmas Playlist",
-      "url": "https://www.hollywoodreporter.com/lists/kpop-music-playlist-bts-aespa-exo-red-velvet/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
@@ -167,6 +139,22 @@
       ]
     },
     {
+      "title": "Quote Of The Day By Angela Lansbury: 'If I'd Had My Way, I Wouldn't...'",
+      "url": "https://www.tvline.com/2348452/quote-of-the-day-angela-lansbury-time-with-family/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
+      ]
+    },
+    {
+      "title": "What To Watch Sunday: The Gilded Age And The Institute Finales, New Hallmark Movie, And More",
+      "url": "https://www.tvline.com/2350663/what-to-watch-december-20-2026-tv-shows-movies-streaming/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
+      ]
+    },
+    {
       "title": "5 Smartest Detective Series Villains In TV History",
       "url": "https://www.tvline.com/2346406/smartest-detective-series-villains-tv-history/",
       "source_count": 1,
@@ -193,22 +181,6 @@
     {
       "title": "Why Happy Days' Henry Winkler Called The Fonz His Alter Ego",
       "url": "https://www.tvline.com/2347152/happy-days-henry-winkler-the-fonz-alter-ego/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "5 Best Anime Series Of The 2000s, Ranked",
-      "url": "https://www.tvline.com/2349399/best-anime-series-2000s-ranked/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "5 Alan Tudyk Sci-Fi TV Shows That Are Criminally Underrated",
-      "url": "https://www.tvline.com/2347108/alan-tudyk-sci-fi-tv-shows-criminally-underrated/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -463,6 +435,14 @@
       ]
     },
     {
+      "title": "Russell Brand to face civil trial in US over claims he sexually assaulted woman on set of movie Arthur",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkpBRmQwazBjSnltZnhhNXllY1M3ZGpxYmpZTXlyLU5oTzd1RFIwTEcyVmdBOElXejZJVnJSMVdUTlVvS2pUQzhnSWNTZzBVbjFlbldEMXduNF9qVzVHZFVyWjlNUnl6alozYWdKZk11MTI3RThLRHpSZVVpb252TVBQYjluZFM3UWY5U0JCUGVCVDBCRDI4UXhiWlFiZ1k",
+      "source_count": 1,
+      "sources": [
+        "The Sun"
+      ]
+    },
+    {
       "title": "China cancels premiere, early screenings of Dune: Part Three over reported Dalai Lama link",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWFFwQmp3X2k2WU9UUkR6Rk5XSVF4WGpWV0UwNzNMYnpuLW4xRmNxeHQ5aEhCblZSMGR6bTlhYVpTNjZhbno0azVFMnUxZTg4RnhCYmZkMXJKWHNuQ09oLXJpMkQ0YmtWdnZoQmh3STB2UWxmUjg0bGl2X0dLS1draWwtZlBORWVxMHNvelA0alNwN1RtNGNONUU1NWRuSzNWZm1UZUhLMlVfRzRPZG1yZmw4TWRuQQ",
       "source_count": 2,
@@ -472,19 +452,11 @@
       ]
     },
     {
-      "title": "Russian shelling kills two in Ukraine's Zaporizhzhia, governor says",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkNJLTJ0TWhfWWJEZC1SOXR0SnhIajBUOHJBZ3d5SEc2U0pRUUdjXzVJVFFGd1JmMUhTd2VTbE9Bc1BtVmEtVFV4QWFDWFprQUdHQmk0RnJzbjByMl9uQjdKSkU3aTVIaVNKMkd0SGRkZmVHcnJJakYwOHg5NWpnVnVtY2JDVHh0Tnk3QnJfb0VGaHdkZ20xT3lhNzRuamRkc0HSAacBQVVfeXFMTkpTemZqbHQ3eGZ5U1ZGN2dsLXJsUUhYM1lkU1RxeEpYVzFxOV82Q2ZfQ2x0NlZBbjM2RnRhSnZYVl9jei1HQmVNdkJ4bWNKcWtpSjJvdE5sWHZlRUNYOVZjZWFJN3NQUlNENFR0YWdnN2VkUHlJcV9GRldoVEQ2Z2JGWkh5bEk0QndsZHFNbkJ6eUhMb2R1MGQ1cFY3OXVSVC1fSFJwZ3M",
+      "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSDFqQTUyNlowb1RJN0tjbXZTU0dKSk5XaFgzUmM2T1o2bWFnSEs4alRkSG1qU2I2N3Q2ZHZjcXJYNTFLYmlMTTZwQjlVOHFGQURwNU1YdUtESjd2NTI3VmtENWJySUFqQUtpeGJRMTYwdGpIcjZ4dTJ0eEVJeXFodXlGUW85dWRfQktTc1RBb2RlaHlPRldjdDVB0gGfAUFVX3lxTE5WUDJQMkhFYzFjZmRRNGhSa1BmQVk3ZGFVMzlFbzJrRkJ4RmVIWXVkLTNkNVZhd2RIMFNSdUE4QmtCWkpFWENoa0UzWVhRWFFncXN4RjFqRHRaT3BiMU9MeFBkVzZCeGE1RVQwTEhUZWlab09vaV9SaWsxY3B2dUVWY2hsbFdocGpIQUFYcVJ6UnNjX0xBMUV4UVNIWEkzTQ",
       "source_count": 1,
       "sources": [
         "ThePrint"
-      ]
-    },
-    {
-      "title": "McKenna Grace nearly busts out of VERY low-cut see-through dress at swanky pre-Golden Globes party in Beverly Hills",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMUduUi1mSlFkeGZsaEZ0aHBQbHl3aEtsQTNra3gySTAwMHBESmQ0SkY2Zmk5algwWU1fTnFELURINi1DNGJDbWs5SlloMC1MOHYyOEtTWEZHM2RfTldNWjB1MTA1bDJXV1NIYUczLWhkRm1KUXZDT1JMTzdValM1bmZPak1jbzUzcEJ2bVZjeHZhWmNFWkE",
-      "source_count": 1,
-      "sources": [
-        "The Sun"
       ]
     },
     {
@@ -493,6 +465,14 @@
       "source_count": 1,
       "sources": [
         "AsiaOne.com"
+      ]
+    },
+    {
+      "title": "Timothée Chalamet Calls for 'Guardrails' on AI During Fiery 'SNL' Speech: 'We All Don't Want to F***ing Die'",
+      "url": "https://www.indiewire.com/news/general-news/timothee-chalamet-guardrails-ai-snl-1235238315/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
       ]
     },
     {
@@ -530,14 +510,6 @@
     {
       "title": "Luca Guadagnino on 'Bigger Splash' Director's Cut, Why AI in Filmmaking Creates 'a Missed Opportunity,' and Surviving 'After the Hunt' Reviews",
       "url": "https://www.indiewire.com/features/interviews/luca-guadagnino-ai-bigger-splash-directors-cut-artificial-1235238075/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "Box Office: 'Avengers: Doomsday' Earns Record-Breaking $75 Million in Previews",
-      "url": "https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-record-breaking-75-million-in-previews-dune-3-1235238067/",
       "source_count": 1,
       "sources": [
         "IndieWire"
@@ -592,6 +564,22 @@
       ]
     },
     {
+      "title": "Charli xcx Performs 'Camera,' 'Wall of Sound' & 'House' on 'SNL'",
+      "url": "https://www.billboard.com/music/pop/charli-xcx-snl-performance-timothee-chalamet-december-2026-1236410883/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
+      "title": "Yelawolf on '45,' Creative Freedom and the Art of Not Saying Too Much",
+      "url": "https://www.billboard.com/music/rb-hip-hop/yelawolf-45-album-interview-1236410759/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
       "title": "Timothée Chalamet & Charli xcx on 'SNL': How to Watch 'Saturday Night Live's' Christmas Episode Online Free",
       "url": "https://www.billboard.com/culture/product-recommendations/watch-snl-2026-timothee-chalamet-charli-xcx-live-online-free-1236410215/",
       "source_count": 1,
@@ -624,67 +612,19 @@
       ]
     },
     {
-      "title": "Niall Horan Cancels Five Dates on 2027 'Dinner Party' North American Tour",
-      "url": "https://www.billboard.com/music/pop/niall-horan-cancels-dinner-party-tour-dates-2027-1236410657/",
+      "title": "Review: Brandon Sanderson's New Epic Fantasy Novel Ditches LOTR for ACOTAR",
+      "url": "https://www.polygon.com/fires-of-december-brandon-sanderson-review/",
       "source_count": 1,
       "sources": [
-        "Billboard"
+        "Polygon"
       ]
     },
     {
-      "title": "Axl Rose's Rep Speaks Out Following Alleged Altercation With Fan in Sydney",
-      "url": "https://www.billboard.com/music/rock/axl-rose-fan-altercation-sydney-statement-1236410655/",
+      "title": "Jason Statham's 10/10 Action Thriller Officially Scores New Streaming Home Ahead of Sequel",
+      "url": "https://www.polygon.com/the-beekeeper-jason-statham-perfect-action-movie-free-on-tubi/",
       "source_count": 1,
       "sources": [
-        "Billboard"
-      ]
-    },
-    {
-      "title": "'Ray Gunn' Costume Designer on Channeling Humphrey Bogart and Dressing Scarlett Johansson in 22 Outfits",
-      "url": "https://www.whats-on-netflix.com/interviews/ray-gunn-costume-designer-on-channeling-humphrey-bogart-and-dressing-scarlett-johansson-in-22-outfits/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "New Releases on Netflix This Week and Top 10 Movies & Series: December 19, 2026",
-      "url": "https://www.whats-on-netflix.com/whats-new/new-movies-series-top-10s-netflix-dec-19-2026/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "'Unaccustomed Earth' Netflix Review: Freida Pinto Shines in a Soapy Jhumpa Lahiri Adaptation That Loses the Plot",
-      "url": "https://www.whats-on-netflix.com/what-to-watch/unaccustomed-earth-netflix-review-freida-pinto-shines-in-a-soapy-jhumpa-lahiri-adaptation-that-loses-the-plot/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "Prime Video's 'Goliath' Starring Billy Bob Thornton Makes Surprise Drop on Netflix",
-      "url": "https://www.whats-on-netflix.com/news/prime-videos-goliath-starring-billy-bob-thornton-makes-surprise-drop-on-netflix/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "Brad Bird on 'Ray Gunn': Why the Movie Cut a Character, and Why He Thinks We Were Cheated of the Future",
-      "url": "https://www.whats-on-netflix.com/interviews/brad-bird-ray-gunn-release-interview/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "Every Netflix Movie on the 2027 Oscar Shortlists: 'La Bola Negra' Leads 14 Mentions",
-      "url": "https://www.whats-on-netflix.com/what-to-watch/every-netflix-movie-on-the-2027-oscar-shortlists-la-bola-negra-leads-14-mentions/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
+        "Polygon"
       ]
     },
     {
@@ -718,23 +658,7 @@
       "sources": [
         "Polygon"
       ]
-    },
-    {
-      "title": "'Avengers: Doomsday's 3 Best Fights Are Masterpieces, but the 3 Worst Are a Letdown",
-      "url": "https://www.polygon.com/avengers-doomsday-best-worst-fights/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel",
-      "url": "https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
     }
   ],
-  "summary": "Verified intelligence gathered across 91 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 81 deduplicated editorial clusters."
 }
