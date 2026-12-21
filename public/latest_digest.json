@@ -1,10 +1,18 @@
 {
-  "timestamp": "2026-12-20T23:05:30.539134+00:00",
-  "headline_count": 87,
+  "timestamp": "2026-12-21T04:08:32.980532+00:00",
+  "headline_count": 84,
   "headlines": [
     {
-      "title": "'Real Housewives of Beverly Hills' Star Bozoma Saint John Hospitalized After Falling 3 Stories During Honeymoon: 'It's a Miracle I Survived'",
-      "url": "https://variety.com/2026/tv/news/real-housewives-beverly-hills-bozoma-saint-john-hospitalized-1236980784/",
+      "title": "Randeep Hooda Makes South Indian Debut With Kannada Film 'Paraak' Opposite Sriimurali (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/news/randeep-hooda-south-indian-debut-kannada-film-paraak-1236980507/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Lance Henriksen, Star of 'Aliens,' 'Millennium,' Dies at 86",
+      "url": "https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004/",
       "source_count": 3,
       "sources": [
         "Variety",
@@ -13,106 +21,70 @@
       ]
     },
     {
-      "title": "'Avengers: Doomsday' Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say 'Do One Thing,' While the Other Said, 'Don't Listen to Him'",
-      "url": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Olivia Rodrigo's 'You Seem Pretty Sad for a Girl So in Love' Becomes Longest-Running No. 1 Album of 2026",
-      "url": "https://variety.com/2026/music/news/olivia-rodrigo-you-seem-pretty-sad-longest-at-no-1-in-2026-1236980732/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "'Avengers: Doomsday' Box Office: All the Records Smashed in Opening Weekend",
-      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/",
-      "source_count": 2,
+      "title": "'The Gilded Age' Bosses on Why Oscar and Enid Wouldn't Adopt Marian's Baby, Ada's Heartbreak and Switching Showrunners for Season 5: 'The Show Has Never Been Stronger'",
+      "url": "https://variety.com/2026/tv/news/the-gilded-age-season-4-finale-julian-fellowes-1236978163/",
+      "source_count": 7,
       "sources": [
         "Variety",
-        "Deadline Hollywood"
+        "Deadline Hollywood",
+        "Deadline Hollywood",
+        "Deadline Hollywood",
+        "Deadline Hollywood",
+        "The Hollywood Reporter",
+        "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Timothée Chalamet's Anti-AI 'SNL' Speech Praised by Elizabeth Warren, Chuck Schumer and More: He Is '100% Correct'",
-      "url": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/",
-      "source_count": 2,
-      "sources": [
-        "Variety",
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "'SNL' Makes Its French Debut With Political Jabs, Poop Jokes and Plenty of Profanity",
-      "url": "https://variety.com/2026/tv/global/saturday-night-live-french-debut-political-jabs-profanity-1236980513/",
+      "title": "'Harry Potter' Actor Janet McTeer Says She's 'Deeply Supportive' of the Trans Community Ahead of the Show's Premiere: 'It's a Very Emotional Issue'",
+      "url": "https://variety.com/2026/tv/news/harry-potter-janet-mcteer-trans-community-support-1236980873/",
       "source_count": 1,
       "sources": [
         "Variety"
       ]
     },
     {
-      "title": "'Doomsday' Success: Marvel Boss Gives Shoutout To Theater Workers As \"Heroes Behind The Scenes,\" Congrats 'Dune 3'; Russo Brothers Thank Fans",
-      "url": "https://deadline.com/2026/12/doomsday-kevin-feige-russo-brothers-theater-workers-1237255355/",
+      "title": "'Young Sheldon' Workers Are 'Driving Ubers' and 'Losing Their Insurance' Because of Hollywood's Production Exodus, Says Annie Potts: 'It's Just Got to Change'",
+      "url": "https://variety.com/2026/tv/news/young-sheldon-losing-insurance-hollywoods-production-exodus-1236980801/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "'Real Housewives of Beverly Hills' Star Bozoma Saint John Hospitalized After Falling 3 Stories During Honeymoon: 'It's a Miracle I Survived'",
+      "url": "https://variety.com/2026/tv/news/real-housewives-beverly-hills-bozoma-saint-john-hospitalized-1236980784/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Kat Dennings Recalls Studio Executive Sat In On Her Fitting \"To Make Sure I Didn't Look Too Fat\"",
+      "url": "https://deadline.com/2026/12/kat-dennings-studio-executive-too-fat-1237255381/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "U.S. Box Office Crossing $10B Within Next Two Days After Record Breaking $462M+ Weekend",
-      "url": "https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Jennifer Aniston Wraps Olivia Wilde's 'Naughty', Teases \"Wild & Wacky Christmas Ride\"",
-      "url": "https://deadline.com/2026/12/jennifer-aniston-wraps-olivia-wilde-naughty-1237255325/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Why 'Marshals' Star Brecken Merrill Says It Doesn't Feel Like He's Playing Tate Dutton Anymore: \"I Just Play Myself\"",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/marshals-brecken-merrill-doesnt-feel-playing-tate-dutton-1236780997/",
+      "title": "Frankie Valli, Four Seasons Frontman With That Famed Falsetto, Dies at 92",
+      "url": "https://www.hollywoodreporter.com/music/music-news/frankie-valli-dead-four-seasons-1236781214/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Denis Villeneuve Says He Doesn't \"Judge Filmmakers\" Using AI, But Didn't Use Technology in 'Dune' Films",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-no-ai-dune-3-doesnt-judge-filmmakers-1236780988/",
+      "title": "'Avengers: Doomsday': Who Dies in the Marvel Blockbuster",
+      "url": "https://www.hollywoodreporter.com/lists/avengers-doomsday-character-deaths-who-died/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Colman Domingo Reacts to Kenan Thompson's 'SNL' Impression of Him: \"I Am Laughing\"",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/colman-domingo-reacts-kenan-thompson-snl-impression-1236780962/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "The Joys of Flying (Semi) Private",
-      "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/joys-flying-semi-private-1236777756/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "Why Is Hollywood So Hot for Tech Villains?",
-      "url": "https://www.hollywoodreporter.com/business/digital/hollywood-tech-villains-1236777612/",
+      "title": "New York Cinema Hilariously Re-Creates 'Avengers: Doomsday' Post-Credits Scene After Disney Draws Backlash From Moviegoers",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
@@ -153,48 +125,48 @@
       ]
     },
     {
-      "title": "The Andy Griffith Show's Titular Star Played A Murdering Sociopath In This Forgotten TV Movie",
-      "url": "https://www.tvline.com/2350240/the-andy-griffith-show-star-murderer-forgotten-tv-movie-savages/",
+      "title": "The Gilded Age Cast Unpacks Season 4 Finale Twists: Marian And Larry's Ending, [Spoiler]'s Firing, And More (Grade It!)",
+      "url": "https://www.tvline.com/2351552/the-gilded-age-season-4-finale-ending-explained-marian-larry-married/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "5 TV Shows To Watch If You Like Maxton Hall",
-      "url": "https://www.tvline.com/2347991/tv-shows-like-maxton-hall-the-world-between-us/",
-      "source_count": 1,
-      "sources": [
-        "The World Between Us"
-      ]
-    },
-    {
-      "title": "15 Best Animated TV Shows That Were Canceled Way Too Soon",
-      "url": "https://www.tvline.com/2351540/best-animated-tv-shows-canceled-too-soon/",
+      "title": "Elizabeth Olsen's HBO True Crime Miniseries Makes For A Compelling Weekend Binge",
+      "url": "https://www.tvline.com/2346500/elizabeth-olsen-true-crime-hbo-miniseries-love-and-death/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Happy Days Almost Got Henry Winkler Cast As Another Iconic '70s Greaser",
-      "url": "https://www.tvline.com/2350094/happy-days-henry-winkler-cast-iconic-70s-greaser-grease-danny-zuko/",
+      "title": "10 Best NBC Sci-Fi Shows Of All Time, Ranked",
+      "url": "https://www.tvline.com/2351089/best-nbc-sci-fi-shows-ranked/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "One Hogan's Heroes Star Hilariously Reprised Their Role On The Simpsons",
-      "url": "https://www.tvline.com/2347936/hogans-heroes-star-reprised-role-the-simpsons/",
+      "title": "5 Best Sitcom Moms Of The '90s, Ranked",
+      "url": "https://www.tvline.com/2350244/best-sitcom-moms-90s-ranked/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Will Trent Actor Cora Lu Tran's First Named TV Role Was On Another Hit Procedural Drama",
-      "url": "https://www.tvline.com/2347902/will-trent-cora-lu-tran-first-named-tv-role-procedural-drama-criminal-minds/",
+      "title": "Dragon Ball Filler List: Every Episode You Can Skip",
+      "url": "https://www.tvline.com/2347120/dragon-ball-filler-list-episodes-skip/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
+      ]
+    },
+    {
+      "title": "Who Voices Venom In Your Friendly Neighborhood Spider-Man Season 2?",
+      "url": "https://www.tvline.com/2350242/voice-venom-your-friendly-neighborhood-spider-man-season-2-josh-keaton/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -297,6 +269,14 @@
       ]
     },
     {
+      "title": "The Best Deals Today: Metroid Prime 4, Hyrule Warriors: Age of Imprisonment, Control Resonant, and More",
+      "url": "https://www.ign.com/articles/best-deals-for-december-20-2026",
+      "source_count": 1,
+      "sources": [
+        "IGN Games"
+      ]
+    },
+    {
       "title": "GTA 6 Has \"Given a Spark to the Whole Industry,\" Says BioShock and Judas Creator Ken Levine",
       "url": "https://www.ign.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-and-judas-creator-ken-levine",
       "source_count": 1,
@@ -331,14 +311,6 @@
     {
       "title": "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev",
       "url": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
-      "source_count": 1,
-      "sources": [
-        "IGN Games"
-      ]
-    },
-    {
-      "title": "Resident Evil Veronica Is Capcom's Chance To Turn a Flawed Favorite Into One of 2027's Best Games",
-      "url": "https://www.ign.com/articles/resident-evil-veronica-is-capcoms-chance-to-turn-a-flawed-favorite-into-one-of-2027s-best-games",
       "source_count": 1,
       "sources": [
         "IGN Games"
@@ -393,6 +365,14 @@
       ]
     },
     {
+      "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
+      "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
       "title": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'",
       "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
       "source_count": 2,
@@ -418,16 +398,8 @@
       ]
     },
     {
-      "title": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
-      "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "What's your top videogame track of 2026?",
-      "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
+      "title": "The Witcher review (2007)",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
@@ -436,18 +408,33 @@
     {
       "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93",
-      "source_count": 2,
+      "source_count": 1,
       "sources": [
-        "Reuters",
-        "The Bangladesh Today"
+        "Reuters"
       ]
     },
     {
-      "title": "AI anxiety shifts from layoff worries to existential fears",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxON29tU0tiaE41Wl8yWDFmOG1YMXpUeE1XaGFKSjBjclNiM1FnekRFYmc0TXJ3SUxWX2NzMF9kUE93ZWRTeWU3VFk4ZDVneUdEbXE0b1dZa29fWG1ZYzVGMDVHMENRbG5uRkFxYkpwS3RsYjM4bU1KWmlyY05zT3NkUUxCRU5sNEU2OVo3VHU4a09OMVp1bEFnMzd6ckVKTHhQdVVMRmI5SUY5eGVjWVhLZmk2RnhWSkZxakJSRzFldnVySDVnY2JqNHhGYXNxZndVVjZnekY2UmxmdEtINjhxZjJRcjBLdDhDR2I5WTZRYV9mWmlvVW40bTRUTl9oU0E",
+      "title": "Hollywood roared back in 2026",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pbmJTbFZHVXZLam1saTdib2p0cGZxcWtWMGNwVktIaExUNHZZMXJtdDZaMjA1d2ZIMGd5ZFZ4cVBheDVCYXFnaWZ5aFNsNTh2Y3pYanFaRFM5VExkVWRSSEYwdDBTUEtaVGpkWlFwLWpQbnpoZlZKdW1IMA",
       "source_count": 1,
       "sources": [
-        "Lee News Central"
+        "FBC News"
+      ]
+    },
+    {
+      "title": "South Korea says it held no talks with US on troop withdrawal or cuts, World News",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUSEg2QnlZZ0kydVN3cmFaMlZIMVRncU5zLWFaQUc1S0JsRHl2NEx5Y3REMHozQjRTd2JteXhvRmVNX0pSMVlTOTN4VUNLZG9MLUhhLVBEckRneWFFVzJfQVZKblNtT1V3cDVkNmRzbw",
+      "source_count": 1,
+      "sources": [
+        "AsiaOne.com"
+      ]
+    },
+    {
+      "title": "'Dunesday' movie battle sets Hollywood record",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT05FRFA1RzRRVUx2WEZNaVpTUThDREtqX0VPU1dHWkJCSkltYWVLXy01WUx3d0ZXUmNzXzBFRHRDN3ZoRWN0QlJuc01JZXpYdzRnTldWcTBmWTF3TjliVFo2dExZMFN5Q3J6Y3RuZVBOTEZYWVNTTFQzZzFFTG1zdVZWbHctUHVpcmlqcVNDSkRqUlJJS29aeDVRUQ",
+      "source_count": 1,
+      "sources": [
+        "RTE.ie"
       ]
     },
     {
@@ -459,19 +446,19 @@
       ]
     },
     {
-      "title": "Iraqi, Kurdish authorities agree to coordinate international border security",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNDlzdWZDbF9vNFlzRUlzRmNBcVRtaGhtUmRXWlRaem1EQjJVUUdJZFp1c2d4TFNJUjBUTHFOZHRNTGFGaU03c3J0NS0wSXF4NXJuU2lHcC1vWW83TGNJa3FlNms2cjRQcHdBbXRvUmhuNTQzbnlGR3dxUU90dVpQd29NQ0pQV1pEYXpvVjk5dDF3RHYwWGNwbm5OMXgyNTFkbUhRWU5adTF0MlVBM09J0gG0AUFVX3lxTE5CenVSeG4tQTZMUloybmZuRnRPVFgwMkt4cTl6ZDdQdlhfSHRXVUZBQjBDbjcxU0pPRFpXdTMxUGtOSVRNY1hpQm1XMlJKcFpoYnRHRjdMaHFNdDJzU2Y5YkFLN0tUNjZwUEtDQXFicmtMYkxRdDNpT0ptYUN3b1kxNWFpaGUtUUhrd0Fva3h1OHZsYnhqbDBnLWUxQWZxcWNNNUxlSkVzRm54VVVkWFlfVi1TaA",
+      "title": "Exclusive-Parts of South Sudan could face famine as early as this month, sources say",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWlIxYVlNWVNvRmxWRUJ6YlpzYnRsdEVpeXJuZ01IdmMwVmhBcm9Ma25YWUotTVdDRGt2a2ZLM2h3bE9Gc1o1bkNRX2FNQmhJYnUtd05oWVh6bUpBTDE0WTgwOEZvRjVUUGF5OE9VdEFVQTA3V0VXSTl5R3lYakRIbmh2c1oxTUY4VWZia0hEcXZiX0JVa1FWb3VXNk9WcGlnanFlZm96UHRJVy05M0w1MzRmYmw5QzM2d1HSAb8BQVVfeXFMTzBiVTk3WEhqc2dlcVhoQkpJcmx1WjNqbG1PTlpseWkzSTNWZWtUbkx0NkJUaHJnRmg5cTRLVDJpal9HUlA3eldDQzFLZGJjdGxqclJFRUVDN0Y1T3ZRZC1LcnU4Nlo1QW9kc3hZZ0ZOWV9UX0RVeDNfbFpWRmJ5TjdGWWk2SjI0N19wTGZ3a09qNE1aWnFTdlQ2aGVVamxfdG9nTU9QdkdzYzFvLW9QZHRCZkJXaDUwSlppaWlQZkE",
       "source_count": 1,
       "sources": [
         "ThePrint"
       ]
     },
     {
-      "title": "Paper Tiger director James Gray on the future of cinema",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOHdQNW5MOGcwUTItdkJfQm55WmRpOWgxelhTNWNUNFdUNkQtaVRkd0gtUU5VOXl4b2hPcVN5Q25VQno3ZFYza1VqZ1l3WnUyOTdtbEVMS2tuQmFSV3V2NXhKTGlfLUoyb21OVks0cndFb3FHWXdLS3U5MlcxVmQtNll0bFpDbnVIZDNUbWdSaHpWOUt4V3JTcGctRWJqNXBvVnU2RWtBSXVkbW8",
+      "title": "'The Gilded Age' Showrunners Break Down the Season 4 Finale: From George's Confrontation to Marian's Revelation",
+      "url": "https://www.indiewire.com/features/interviews/gilded-age-season-4-finale-showrunners-ending-different-1235238012/",
       "source_count": 1,
       "sources": [
-        "RTE.ie"
+        "IndieWire"
       ]
     },
     {
@@ -502,14 +489,6 @@
     {
       "title": "Do You Really Need to See 'Dune: Part Three' in IMAX 70mm?",
       "url": "https://www.indiewire.com/features/craft/dune-part-three-formats-compared-imax-70-mm-1235238282/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "How Editor Joe Walker Wrangled the Massive 'Dune: Part Three' Into Submission",
-      "url": "https://www.indiewire.com/awards/consider-this/dune-part-three-editor-joe-walker-1235238145/",
       "source_count": 1,
       "sources": [
         "IndieWire"
@@ -660,6 +639,30 @@
       ]
     },
     {
+      "title": "Who Dies in 'Avengers: Doomsday,' and Who Makes It Out Alive?",
+      "url": "https://www.polygon.com/avengers-doomsday-deaths-who-dies-who-lives/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
+      "title": "5 Best Detective TV Shows to Binge This Winter",
+      "url": "https://www.polygon.com/best-detective-shows-binge-winter/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
+      "title": "'High School Musical' Meets 'Shaun of the Dead' in This Bloody Brilliant Christmas Horror Movie",
+      "url": "https://www.polygon.com/anna-and-the-apocalyps-estreaming-free-pluto-tv-december-2026/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
       "title": "8 Perfect Games You Can Beat in One Night for People With Real-Life Schedules",
       "url": "https://www.polygon.com/short-story-games-real-life-schedules/",
       "source_count": 1,
@@ -682,31 +685,7 @@
       "sources": [
         "Polygon"
       ]
-    },
-    {
-      "title": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
-      "url": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "Avengers: Doomsday Officially Has The Highest-Grossing Domestic Box Office Opening Weekend Of All Time",
-      "url": "https://www.polygon.com/avengers-doomsday-opening-weekend-box-office/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "We Used to Be a Proper Country With Glorious Arcades",
-      "url": "https://www.polygon.com/atlas-arcadia-database-interview-1980s-arcades/",
-      "source_count": 1,
-      "sources": [
-        "Here's Proof"
-      ]
     }
   ],
-  "summary": "Verified intelligence gathered across 87 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 84 deduplicated editorial clusters."
 }
