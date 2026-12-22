@@ -1,10 +1,45 @@
 {
-  "timestamp": "2026-12-21T22:51:13.973097+00:00",
-  "headline_count": 95,
+  "timestamp": "2026-12-22T05:41:47.082798+00:00",
+  "headline_count": 90,
   "headlines": [
     {
-      "title": "Daniel Radcliffe Says 'I Don't Want to Be' Harry Potter Again: 'I Just Don't Have the Desire' to Return for 'Cursed Child'",
-      "url": "https://variety.com/2026/film/news/daniel-radcliffe-rejects-harry-potter-return-cursed-child-1236981863/",
+      "title": "Liam Neeson Says 'Taken 4' Won't Happen Because 'We've Exhausted the Storyline' - Unless It Involves His 'Grandchild' Being Kidnapped",
+      "url": "https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285/",
+      "source_count": 2,
+      "sources": [
+        "Variety",
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Jamie Dornan Says Ian McKellen Whispered 'You Are Aragorn' to Him on the First Day of 'Lord of the Rings: The Hunt for Gollum' Filming: 'He's Got a Beautiful Way About Him'",
+      "url": "https://variety.com/2026/film/news/jamie-dornan-ian-mckellen-aragorn-lord-of-the-rings-gollum-1236982248/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Jay-Z Super Bowl Halftime Performance Teased in New Trailer Narrated by Daughter Rumi Carter",
+      "url": "https://variety.com/2026/music/news/jay-z-super-bowl-performance-rumi-carter-1236982223/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Gene Jankowski, Former CBS Broadcast Group President Who Championed Hits Like 'Dallas,' Dies at 92",
+      "url": "https://variety.com/2026/tv/news/gene-jankowski-dies-dead-cbs-broadcast-group-president-1236982083/",
+      "source_count": 3,
+      "sources": [
+        "Variety",
+        "Deadline Hollywood",
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "'Avengers: Doomsday' Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity",
+      "url": "https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/",
       "source_count": 2,
       "sources": [
         "Variety",
@@ -12,139 +47,85 @@
       ]
     },
     {
-      "title": "Timothée Chalamet's Anti-AI 'SNL' Plea Suggests Hollywood's Aversion to the Tech Will Carry Into 2027",
-      "url": "https://variety.com/2026/digital/news/timothee-chalamet-anti-ai-snl-speech-hollywood-fears-1236981860/",
-      "source_count": 1,
+      "title": "Richard Portnow, 'The Sopranos' Actor, Dies at 79",
+      "url": "https://variety.com/2026/tv/people-news/richard-portnow-dead-sopranos-actor-1236982012/",
+      "source_count": 2,
       "sources": [
-        "Variety"
+        "Variety",
+        "The Hollywood Reporter"
       ]
     },
     {
-      "title": "SAG Actor Awards Predictions 2027: 'The Odyssey' and 'Widow's Bay' Lead Early Projections as Penélope Cruz Competes Against Herself",
-      "url": "https://variety.com/lists/2027-sag-actor-awards-predictions/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "'Star Wars: Knights of the Old Republic' Remake Team on Player Character Changes, 'Very Difficult 24 Hours' Amid Pre-Game Awards Leak",
-      "url": "https://variety.com/2026/gaming/news/star-wars-knights-of-the-old-republic-leak-player-details-1236981651/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Inside SAG's Oscar-Predicting Power: 2,500 Anonymous Nominators, 122,000 Eligible Voters and an Elections Firm Counting the Ballots",
-      "url": "https://variety.com/2026/film/awards/sag-actor-awards-voting-best-acting-oscar-predictor-1236981733/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Tom Holland Bashes 'Spider-Man: Brand New Day' Test Screenings for Threatening to Make the Movie 'Horrendous'",
-      "url": "https://variety.com/2026/film/news/tom-holland-spider-man-brand-new-day-test-screenings-horrendous-1236981388/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Switchboard Magazine Acquires Oscar-Shortlisted 'Water Cooler,' Emma V.F.'s Chilling Examination Of ICE Agents AT NYC Courthouse",
-      "url": "https://deadline.com/2026/12/water-cooler-documentary-switchboard-magazine-acquisition-1237256031/",
+      "title": "Apple Music Teases Jay-Z's Super Bowl LXI Halftime Show",
+      "url": "https://deadline.com/2026/12/apple-music-jay-z-super-bowl-lxi-halftime-show-teaser-1237256322/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "Alan Tudyk, 'Yellowjackets' Star Sarah Desjardins Wrap On Horror Thriller 'Taste'",
-      "url": "https://deadline.com/2026/12/alan-tudyk-sarah-desjardins-wrap-taste-horror-thriller-1237253474/",
+      "title": "David Corenswet On Why He Thinks 'Superman' Sequel Is Better & How 'Man Of Tomorrow' Will Explore \"Deeper\" Relationship With Lex Luthor",
+      "url": "https://deadline.com/2026/12/david-corenswet-superman-sequel-man-of-tomorrow-lex-luthor-1237256313/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "'Until Dawn 2' Stars Neil Newbon, Janina Gavankar & Tanner Buchanan Talk Love Triangles & Motion Capture; Creative Director Teases New Evil",
-      "url": "https://deadline.com/2026/12/until-dawn-2-interview-cast-1237255969/",
+      "title": "Tom Holland Recalls \"Horrendous\" 'Spider-Man: Brand New Day' Edit After First Audience Test Screening",
+      "url": "https://deadline.com/2026/12/tom-holland-spider-man-brand-new-day-edit-screening-1237256288/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "'Project Hail Mary': Read The Screenplay That Turned A Mission To Save Humanity Into An Intergalactic Buddy Comedy, And A Blockbuster",
-      "url": "https://deadline.com/2026/12/project-hail-mary-script-read-the-screenplay-1237255646/",
+      "title": "Great North Scribes Deal: Writers Guild Canada Reach Extension Pact With Film & TV Producers",
+      "url": "https://deadline.com/2026/12/writers-guild-canada-tentative-agreement-1237256149/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "Frankie Valli's Cause Of Death Revealed",
-      "url": "https://deadline.com/2026/12/frankie-valli-cause-of-death-1237255942/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Skydance Legal Chief Makan Delrahim Unveils Senior Leadership Team",
-      "url": "https://deadline.com/2026/12/skydance-legal-chief-makan-delrahim-unveils-senior-leadership-team-1237255893/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Wendi McLendon-Covey Still Gets Paid (Very Little) for Her Cut 'Magic Mike' Cameo",
-      "url": "https://www.hollywoodreporter.com/tv/tv-features/wendi-mclendon-covey-cut-magic-mike-scene-1236781622/",
+      "title": "The 30 Best K-pop Songs of 2026",
+      "url": "https://www.hollywoodreporter.com/lists/best-k-pop-songs-2026/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Peter Sorel, Famed Still Photographer for Motion Pictures, Dies at 88",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/peter-sorel-still-photographer-movie-sets-1236781647/",
+      "title": "New York Theater Employee Reveals Himself as the Brainchild Behind Hilarious Re-Creation of 'Avengers: Doomsday' Post-Credits Scene",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/creator-funny-avengers-doomsday-post-credits-scene-revealed-1236781870/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Writers Guild of Canada Inks Surprise Deal With Producers to Extend Labor Contract",
-      "url": "https://www.hollywoodreporter.com/business/business-news/canadian-screenwriters-producers-extend-labor-deal-1236781653/",
+      "title": "MrBeast and James Patterson Accused of Using AI in Their Bestselling Book as Pangram Debate Intensifies",
+      "url": "https://www.hollywoodreporter.com/news/general-news/mrbeast-james-patterson-ai-dangerous-games-pangram-wrote-1236781639/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Elon Musk Is Hiding Engagement Numbers on X and \"You Really Won't Like\" What He's Doing Next",
-      "url": "https://www.hollywoodreporter.com/business/digital/x-elon-musk-hiding-engagement-numbers-1236781636/",
+      "title": "Govinda to make reality show debut with Komal Rani Swarnkar in Alliance 2: Report",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/govinda-to-make-reality-show-debut-with-komal-rani-swarnkar-in-alliance-2-report/",
       "source_count": 1,
       "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "Denis Villeneuve Explains Why Robert Pattinson Was His James Bond Pick After Collaborating on 'Dune': \"He Is Willing to Take Risks\"",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-robert-pattinson-james-bond-dune-1236781578/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
+        "Bollywood Hungama"
       ]
     },
     {
       "title": "Naagin actor Raja Bherwani dies of cardiac arrest, attended Sohail Khan's party a day earlier",
       "url": "https://www.bollywoodhungama.com/news/bollywood/naagin-actor-raja-bherwani-dies-of-cardiac-arrest-attended-sohail-khans-party-a-day-earlier/",
-      "source_count": 1,
+      "source_count": 2,
       "sources": [
-        "Bollywood Hungama"
+        "Bollywood Hungama",
+        "The Indian Express Cinema"
       ]
     },
     {
@@ -180,56 +161,48 @@
       ]
     },
     {
-      "title": "Randeep Hooda to make South Indian film debut with Kannada film Paraak, co-starring Sriimurali",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/randeep-hooda-to-make-south-indian-film-debut-with-kannada-film-paraak-co-starring-sriimurali/",
+      "title": "What Convinced Keri Russell To Return To Television For Netflix's The Diplomat",
+      "url": "https://www.tvline.com/2348156/keri-russell-tv-return-netflix-the-diplomat-explained/",
       "source_count": 1,
       "sources": [
-        "Bollywood Hungama"
+        "TVLine"
+      ]
+    },
+    {
+      "title": "Will Trent's Iantha Richardson Played A Recurring Character On An Incredibly Popular TV Drama",
+      "url": "https://www.tvline.com/2348117/will-trent-iantha-richardson-recurring-character-popular-tv-drama-this-is-us/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
+      ]
+    },
+    {
+      "title": "Richard Portnow, From The Sopranos And Seinfeld, Dead At 79",
+      "url": "https://www.tvline.com/2353537/richard-portnow-dead-the-sopranos-seinfeld-obituary/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
+      ]
+    },
+    {
+      "title": "Before Cupertino, Rachel Keller Played A Forgotten Marvel Mutant",
+      "url": "https://www.tvline.com/2350248/cupertino-rachel-keller-forgotten-marvel-mutant-legion/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
+      ]
+    },
+    {
+      "title": "5 Best Lance Henriksen TV Roles, Ranked",
+      "url": "https://www.tvline.com/2353499/lance-henriksen-best-tv-roles-ranked/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
       ]
     },
     {
       "title": "Everything Coming To HBO Max In January 2027: Full List Of Movies & TV Shows",
       "url": "https://www.tvline.com/2353435/hbo-max-january-2027-movies-tv-shows-list/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "Matlock's Showrunner Wrote The First Installment Of A Long-Running TV Movie Series",
-      "url": "https://www.tvline.com/2348090/matlock-showrunner-wrote-first-tv-movie-series-perry-mason-returns/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "Save The Dates: Animation Domination Returns, Call The Midwife Holiday Special, And More",
-      "url": "https://www.tvline.com/2353156/family-guy-bobs-burgers-return-dates-fox-call-the-midwife-special/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "One Of Farrah Fawcett's First Roles Was In This Classic '60s Sitcom",
-      "url": "https://www.tvline.com/2348021/farrah-fawcett-first-role-classic-60s-sitcom-i-dream-of-jeannie/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "Lance Henriksen Voiced A Major Avengers Villain For A Hit Marvel Cartoon Show",
-      "url": "https://www.tvline.com/2352887/lance-henriksen-voice-avengers-villain-grim-reaper-marvel-cartoon-show/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "Why Jimmy Fallon Thought Donnie Wahlberg Was Mad At Him While Filming Band Of Brothers",
-      "url": "https://www.tvline.com/2350247/donnie-wahlberg-jimmy-fallon-training-band-of-brothers/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -332,6 +305,14 @@
       ]
     },
     {
+      "title": "Avengers: Doomsday Plot Is a Little Too Similar to Super Smash Bros. Brawl's Story Mode, Fans Say",
+      "url": "https://www.ign.com/articles/avengers-doomsday-plot-is-a-little-too-similar-to-super-smash-bros-brawls-story-mode-fans-say",
+      "source_count": 1,
+      "sources": [
+        "IGN Games"
+      ]
+    },
+    {
       "title": "No, the WoW Token Isn't Coming to World of Warcraft Forever",
       "url": "https://www.ign.com/articles/no-the-wow-token-isnt-coming-to-world-of-warcraft-forever-not-yet-at-least",
       "source_count": 1,
@@ -366,14 +347,6 @@
     {
       "title": "The First-Ever Nitrate Games Indie Showcase to Debut in March 2027",
       "url": "https://www.ign.com/articles/the-first-ever-nitrate-games-indie-showcase-to-debut-in-march-2027",
-      "source_count": 1,
-      "sources": [
-        "IGN Games"
-      ]
-    },
-    {
-      "title": "I Hope The Witcher 3: Songs of the Past Lets Us Say Goodbye to Geralt, and Saves Ciri For The Witcher 4",
-      "url": "https://www.ign.com/articles/i-hope-the-witcher-3-songs-of-the-past-lets-us-say-goodbye-to-geralt-and-saves-ciri-for-the-witcher-4",
       "source_count": 1,
       "sources": [
         "IGN Games"
@@ -428,6 +401,14 @@
       ]
     },
     {
+      "title": "The Half-Life 3 subreddit has gone feral",
+      "url": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
       "title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
       "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
       "source_count": 1,
@@ -468,27 +449,43 @@
       ]
     },
     {
-      "title": "'You goddamn cockroach computer': A YouTuber left their Mac Classic on a roof for two years to brave the Canadian weather",
-      "url": "https://www.pcgamer.com/hardware/you-goddamn-cockroach-computer-a-youtuber-left-their-mac-classic-on-a-roof-for-two-years-to-brave-the-canadian-weather/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "Zee Entertainment Says Enforcement Directorate Conducts Search At Zee Entertainment Registered Office",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZlBHSDJXLVI5THFLT2FyU2NQU3lab3BDVk5pcjVxcERpNnhVbE9SWllkT3BWWmR6RUZNcEV5eHJWeWlVdFBEVFBfcEFjeXBGRGVteGRMMi1wQlJQWXdWMU93YUIxV0xtcWxmVDloQkFsaWZQeDVvV25PSjcxUWxRTy1Ka3NJVDF6SVRWa2J1WE4zQjdNcFg2WS1ud1lESHZKTHM4RjlMQWd4NmJIQnZZa2QyVlRuMWNEd1p6Zy1HNjctM2V4RzBhLUg5ODNrLUF2WDlQU2NwNExlUUpmTmZfX1NLZDVLU3lFd1VMdlViX2hGNExUU0FwZHF1a0N2OG96",
+      "title": "Zee Entertainment Acquires 51% Stake In White Fox For Rs 27 Cr To Expand Live Entertainment Business",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNDd2aVowaS1jYXZjYndSM0ttYUVmX2FOUlloUHZWakI5Wkk5SUNRa3JmNHlrNnAyS0h3RlhFS3h5bGFDZHMtZVNZQ1F4TlBiRklZeFRpWlBpY2RvNlN5WkxMTy1jWENVVnU3S2hWQkVMWDdKS1JfT0tYV3VvNHNYOEMwRjhPZk53QnQ5TW5qaXZCU1RiQWN5Z204YlBBT0hwYW9wVUIydVZ3ci1CZi1oNGpKS1VrQjE2aHlwODZSN2RJQVZvSzlRTDI3cHZienB2SUlSMURsZXZEbFhjQjdWaWFicExfSC1vLW9kaA",
       "source_count": 1,
       "sources": [
         "TradingView"
       ]
     },
     {
-      "title": "Gold steadies near $3,659 ahead of US inflation data, Reuters reports",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzT3diMXNQRWlpZWt6VndhR0dWTHlSaDc2ak8ybmJfS3VaUmtkajNDc0RsU1FZWFJaU2hmaDlrdlotSDNPTzN0UzFPZUY4aUZTSWc",
+      "title": "Anthropic revises Claude Constitution to curb AI agent misuse, Money News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQejlielVabGgzX2RiaEJvNmlSYVU4UGlkXzFVUkFSSzRIOTJ0OEc1WDk1c1FMZURUVTMxR0VCN1M3a19yVEdrNHRmMGJ6SmZSUGVKYnQ5X0txZWJUejMyT2FYemNCTktLQ3FLb3VhdjA3RUhQWFlEeVVsQV9HQ3BJdXloR0ZSN1hkb2FGOUZ2VVFIdw",
+      "source_count": 1,
+      "sources": [
+        "AsiaOne.com"
+      ]
+    },
+    {
+      "title": "VietJet set to receive 14 new aircraft in two weeks, Bloomberg reports",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVVGtBTGdaazFpSERONERaVC1URjB2YXRwMEpBQW9tc3BLcEFJNzNMSExmU1haZzVBT0UtNkpjNEQ4Ri00TC1lTjFqX3BVclJpdXc",
       "source_count": 1,
       "sources": [
         "Digg"
+      ]
+    },
+    {
+      "title": "Russian strikes cause power cuts across Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZVRmTUNZMGdtYzh5cGpVZlNiREhZZHg5Z2ZOd3pMS2NsMDRxUGRaQnlvWWhYSDEteDRqbVlPUk1idWx2dHI4V3o0SlZ5LVc0SEpvZmRUamZNWjV6ZDBMLXFGWGVrYnViRW03NVluTlRJajYwZTlaa0JIeUpwMXE4WWZxRDBVa3NsWXfSAY8BQVVfeXFMUDJRdHZSQV9FNV8zZEhvamI3dW9udk5lUXpxSFpETUtCN01EX05WdTExWUpkZ0xJQWVVSWZBX01NY3Q2azdEYlpaR0k0T3NlTVdVZTJYS2xaeGY3WkQzTFphRDlWN1ZYano3WjFGdlhBNk5CWjhpNm9KZUx2TDBLNEt5V1JVcWJxYThxbkVzMFE",
+      "source_count": 1,
+      "sources": [
+        "ThePrint"
+      ]
+    },
+    {
+      "title": "NATO Allies Deploy Anti Drone Systems to Romania After Ship Attacks",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55TzUybHcyekE1TktqdjNua1BFZ3gyd0J5bFVncVBGamxRQmxUcS0xai13VFp1TU56RHlOaURvM3F5ZnBkVWIzMWlnWUs2TGQ1UXBWSGJiTDJHSldMeENTYUl3TDlMQkFs",
+      "source_count": 1,
+      "sources": [
+        "cwibc.co.id"
       ]
     },
     {
@@ -500,27 +497,11 @@
       ]
     },
     {
-      "title": "China holds lending benchmarks in December for 19th successive month, China News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNHJ4aXRzajNYNWJVWEZ0TVZXcG83NVJSN3E1NnVJR3FUWktEN3JtM3NIMC1CZmdUdmRZUm1NZmgwN01DSVNTcjRJMGE1Y0VmbUlYczhFVVlRMEhZeEItclF5aE9Nak9QWUd6VmJtZ3hFOTBKa09GQWNIX3ZibGRyZTJpNlNBWTNaRFJkbnRiTWlfSWlZa210bw",
+      "title": "The 'Dune: Part Three' Opening Battle Required the Largest LED Wall Ever Built to Bring Icelandic Beaches to a Budapest Backlot",
+      "url": "https://www.indiewire.com/features/podcast/dune-3-inside-opening-battle-1235237924/",
       "source_count": 1,
       "sources": [
-        "AsiaOne.com"
-      ]
-    },
-    {
-      "title": "Two killed in vehicle explosion near Iran's capital",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR3FoWjNxUXlfV1lORkQxWkRxMGttRy1JdE1qak44b0hEV0NLWV9sSS1DUERGMDZUc0F4Q1FaWTFGZTc5UjdUU2hMVi16QnJNU3QtenZXWFhJQ0NBMzg4eWcwTC1iLTB3NGhlUTJuaG9oWDQ4cWtRQkZLSkNoQVgxZ3Z3S2FXcmYwVkdzTzdB0gGTAUFVX3lxTE5UNV9KcGVvM01HQUt4X3BUbFN1WUxPT2JsOFVDRFJ4S25vamFRa3NlNnhseXlLeVNabVdRVmJRZDYyXzlZNW5qUVFYV2RYZTNneHJla252OVFTeHptWTlvb0tYbVllVTA1QkZhcEU4ZUVfWmFCakxZa01OUmtxQmhST3IxTklWQ1hZUlJtUzQ0WlZBbw",
-      "source_count": 1,
-      "sources": [
-        "ThePrint"
-      ]
-    },
-    {
-      "title": "'Dunesday' movie battle sets Hollywood record",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT05FRFA1RzRRVUx2WEZNaVpTUThDREtqX0VPU1dHWkJCSkltYWVLXy01WUx3d0ZXUmNzXzBFRHRDN3ZoRWN0QlJuc01JZXpYdzRnTldWcTBmWTF3TjliVFo2dExZMFN5Q3J6Y3RuZVBOTEZYWVNTTFQzZzFFTG1zdVZWbHctUHVpcmlqcVNDSkRqUlJJS29aeDVRUQ",
-      "source_count": 1,
-      "sources": [
-        "RTE.ie"
+        "IndieWire"
       ]
     },
     {
@@ -564,11 +545,43 @@
       ]
     },
     {
-      "title": "How 'Clarissa' Adapted Virginia Woolf's 'Mrs. Dalloway' for a Sublime Closing One-Take Sequence",
-      "url": "https://www.indiewire.com/features/interviews/how-clarissa-adapted-mrs-dalloway-ending-1235237840/",
+      "title": "Sreenath Bhasi in police custody over alleged drunk-driving after car rams divider in Kochi",
+      "url": "https://indianexpress.com/article/entertainment/malayalam/sreenath-bhasi-kochi-police-custody-car-crash-alleged-drunk-driving-11015826/",
       "source_count": 1,
       "sources": [
-        "IndieWire"
+        "The Indian Express Cinema"
+      ]
+    },
+    {
+      "title": "Samay Raina roasts Malaika Arora, calls Koffee with Karan more vulgar than India's Got Latent",
+      "url": "https://indianexpress.com/article/entertainment/web-series/samay-raina-says-indias-got-latent-less-vulgar-than-koffee-with-karan-watch-11015807/",
+      "source_count": 1,
+      "sources": [
+        "The Indian Express Cinema"
+      ]
+    },
+    {
+      "title": "Avengers Doomsday Collection Day 5 Live Updates: Marvel film earns Rs 451 cr in India, crosses 60 lakh ticket sales on BookMyShow",
+      "url": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-collection-day-5-live-updates-india-worldwide-11015400/",
+      "source_count": 1,
+      "sources": [
+        "The Indian Express Cinema"
+      ]
+    },
+    {
+      "title": "Rs 836 cr Jailer 2, Suriya's hat-trick, indie winners: 2026 rewrote Tamil box office rules",
+      "url": "https://indianexpress.com/article/entertainment/tamil/rs-836-cr-jailer-2-suriyas-hat-trick-indie-winners-2026-rewrote-tamil-box-office-rules-11014712/",
+      "source_count": 1,
+      "sources": [
+        "The Indian Express Cinema"
+      ]
+    },
+    {
+      "title": "Between Rs 331 cr blockbuster and Rs 53 lakh flop, Malayalam cinema learnt harsh lessons in 2026",
+      "url": "https://indianexpress.com/article/entertainment/malayalam/malayalam-cinema-2026-bethlehem-kudumba-unit-vaazha-2-drishyam-3-11014711/",
+      "source_count": 1,
+      "sources": [
+        "The Indian Express Cinema"
       ]
     },
     {
@@ -620,6 +633,38 @@
       ]
     },
     {
+      "title": "TINI & Rodrigo De Paul Wedding Photos Shared by Guests Including Lele Pons, Greeicy & More",
+      "url": "https://www.billboard.com/music/latin/tini-rodrigo-de-paul-wedding-photos-lele-pons-greeicy-1236411708/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
+      "title": "The 40 Best Last-Minute Christmas Gifts for Parents to Shop Online",
+      "url": "https://www.billboard.com/culture/product-recommendations/best-christmas-gifts-for-parents-2026-buy-shop-online-1236374289/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
+      "title": "Britney Spears Defends Justin Timberlake & Calls Out Anyone 'Trying to Make Us Go Head-to-Head' After His Docuseries",
+      "url": "https://www.billboard.com/music/pop/britney-spears-defends-justin-timberlake-memoir-regrets-1236411685/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
+      "title": "Sergio Dias of Os Mutantes Announces Retirement After Atypical Parkinsonism Diagnosis: 'Music Has Given Me a Beautiful Life'",
+      "url": "https://www.billboard.com/music/latin/sergio-dias-os-mutantes-retires-atypical-parkinsonism-1236411664/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
       "title": "The Womack Sisters Added to 'Dick Clark's New Year's Rockin' Eve' Lineup: Here's What They Will Sing",
       "url": "https://www.billboard.com/music/music-news/womack-sisters-dick-clarks-new-years-rockin-eve-2026-lineup-1236411630/",
       "source_count": 1,
@@ -636,83 +681,35 @@
       ]
     },
     {
-      "title": "Paulo Londra & Martina Quetglas Marry in an Intimate Ceremony in Argentina",
-      "url": "https://www.billboard.com/music/latin/paulo-londra-martina-quetglas-married-1236411502/",
+      "title": "Arknights: Endfield's major new update is the right amount of bonkers",
+      "url": "https://www.polygon.com/arknights-endfields-major-new-update-bonkers/",
       "source_count": 1,
       "sources": [
-        "Billboard"
+        "Polygon"
       ]
     },
     {
-      "title": "Every Woman Nick Cannon Has Had Kids With, From Mariah Carey to Alyssa Scott",
-      "url": "https://www.billboard.com/lists/nick-cannon-baby-mamas-women-he-has-kids-with/",
+      "title": "18 Years Later, One Sci-Fi Mystery Episode Is Still TV's Most Unexpected Christmas Masterpiece",
+      "url": "https://www.polygon.com/lost-the-constant-christmas-episode/",
       "source_count": 1,
       "sources": [
-        "Billboard"
+        "Polygon"
       ]
     },
     {
-      "title": "The Best Home Saunas To Turn Your Home Into a Relaxing Spa",
-      "url": "https://www.billboard.com/culture/product-recommendations/best-home-saunas-to-buy-1235610169/",
+      "title": "'Avengers: Doomsday's 5 Most Heartbreaking Deaths, Ranked",
+      "url": "https://www.polygon.com/avengers-doomsday-who-dies-most-heartbreaking-deaths/",
       "source_count": 1,
       "sources": [
-        "Billboard"
+        "Polygon"
       ]
     },
     {
-      "title": "12 Kids & Counting: A Full List of Nick Cannon's Children",
-      "url": "https://www.billboard.com/lists/nick-cannon-kids-names-moms/",
+      "title": "Avengers: Doomsday and Dune 3 Break Hollywood Record for Biggest Combined Death Toll",
+      "url": "https://www.polygon.com/avengers-doomsday-dune-3-dunesday-body-count-billions-dead/",
       "source_count": 1,
       "sources": [
-        "Billboard"
-      ]
-    },
-    {
-      "title": "The 6 Best Anime Series on Netflix in 2026: From One Piece to Fool Night",
-      "url": "https://www.whats-on-netflix.com/what-to-watch/the-best-new-anime-of-2026-on-netflix/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "Easter Eggs, Hidden Details, and Homages in Brad Bird's 'Ray Gunn' on Netflix",
-      "url": "https://www.whats-on-netflix.com/what-to-watch/ray-gunn-easter-eggs/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "Jo Nesbø's Detective Hole Season 2 Officially Confirmed at Netflix: The Redeemer Adaptation Films Summer 2027",
-      "url": "https://www.whats-on-netflix.com/news/jo-nesbos-detective-hole-season-2-officially-confirmed-at-netflix-the-redeemer-adaptation-films-summer-2027/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "What's Coming to Netflix This Week - December 21 to 27, 2026",
-      "url": "https://www.whats-on-netflix.com/coming-soon/whats-coming-to-netflix-this-week-christmas-week-dec-21-to-27-2026/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "'Wrath' Canceled at Netflix: Brazilian MMA Drama Won't Get a Season 2",
-      "url": "https://www.whats-on-netflix.com/news/wrath-netflix-canceled-season-2/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "The Walking Dead Universe Begins Hitting Netflix in 2027: Every Release Date Confirmed So Far",
-      "url": "https://www.whats-on-netflix.com/coming-soon/the-walking-dead-universe-netflix-release-dates-2027/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
+        "Polygon"
       ]
     },
     {
@@ -730,39 +727,7 @@
       "sources": [
         "Polygon"
       ]
-    },
-    {
-      "title": "All Lombank Ocean Beach safe code locations in GTA 6",
-      "url": "https://www.polygon.com/gta-6-lombank-ocean-beach-safe-code-location-all/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "'Pokémon Legends Z-A' Just Hit Its Lowest Price Ever On Nintendo Switch",
-      "url": "https://www.polygon.com/pokemon-legends-za-target-price-sale-rpg-switch/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "Dungeon Crawler Carl Officially Gets a Movie From Director Taika Waititi",
-      "url": "https://www.polygon.com/dungeon-crawler-carl-movie-taika-waititi/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "Kevin Feige Officially Admits the MCU's Biggest Curse After Avengers: Doomsday's Rough Release",
-      "url": "https://www.polygon.com/avengers-doomsday-kevin-feige-mcu-homework-curse-reset/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
     }
   ],
-  "summary": "Verified intelligence gathered across 95 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 90 deduplicated editorial clusters."
 }
