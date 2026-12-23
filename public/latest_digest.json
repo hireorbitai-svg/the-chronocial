@@ -1,121 +1,155 @@
 {
-  "timestamp": "2026-12-23T01:57:50.598579+00:00",
-  "headline_count": 92,
+  "timestamp": "2026-12-23T08:35:07.993741+00:00",
+  "headline_count": 90,
   "headlines": [
     {
-      "title": "Sweating It Out: The Best Home Saunas to Try Out The Latest Wellness Craze",
-      "url": "https://variety.com/2026/shopping/news/best-home-saunas-buy-online-1235955729/",
+      "title": "Bollywood Star Govinda Confirmed for 'Alliance' Season 2 as Prime Video Unveils First Look (EXCLUSIVE)",
+      "url": "https://variety.com/2026/tv/news/govinda-alliance-season-2-first-look-1236983512/",
       "source_count": 1,
       "sources": [
         "Variety"
       ]
     },
     {
-      "title": "Clint Eastwood, 'Dirty Harry' Star and Oscar-Winning Director, Dies at 96",
-      "url": "https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/",
-      "source_count": 3,
+      "title": "Donald Trump Pays Tribute to Clint Eastwood By Resharing His Infamous Empty Chair Speech",
+      "url": "https://variety.com/2026/film/news/donald-trump-clint-eastwood-death-1236983393/",
+      "source_count": 2,
+      "sources": [
+        "Variety",
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "Clint Eastwood Was the Last of the Hollywood Demigods",
+      "url": "https://variety.com/2026/film/columns/clint-eastwood-dead-tribute-director-hollywood-demigods-1236983446/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Charli xcx Denies Sky Ferreira's Claims Over 'Chains of Love' Song Origins: 'It's Hurtful and Destructive'",
+      "url": "https://variety.com/2026/music/news/charli-xcx-denies-sky-ferreira-claims-chains-of-love-origin-1236983367/",
+      "source_count": 2,
+      "sources": [
+        "Variety",
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "Inside 'Timberlake': How Fisher Stevens Convinced Justin Timberlake to Open Up About Britney Spears, Janet Jackson and His Most Private Experiences",
+      "url": "https://variety.com/2026/music/news/timberlake-director-justin-trust-sexual-abuse-dui-1236983147/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Clint Eastwood Dies: Tributes From Spielberg, Schwarzenegger, Hilary Swank and More Praise 'One of the Greatest Stars of All Time'",
+      "url": "https://variety.com/2026/film/news/clint-eastwood-dies-tributes-spielberg-schwarzenegger-1236983371/",
+      "source_count": 5,
       "sources": [
         "Variety",
         "Deadline Hollywood",
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "Jon Hamm Smoked So Many Fake Cigarettes on 'Mad Men' He 'Shredded' His Voice and Needed Vocal Cord Surgery",
-      "url": "https://variety.com/2026/tv/news/jon-hamm-vocal-surgery-smoking-fake-cigarettes-mad-men-1236983303/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Domestic Box Office Hits $10 Billion for First Time Since COVID",
-      "url": "https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816/",
-      "source_count": 3,
-      "sources": [
-        "Variety",
         "Deadline Hollywood",
-        "The Hollywood Reporter"
+        "The Hollywood Reporter",
+        "Nation Thailand"
       ]
     },
     {
-      "title": "'Tomb Raider: Legacy of Atlantis' Star on Reloading Croft Manor for Remake, How Lara's Origin Story Is a 'Perfect Swan Dive' Into 'Catalyst' Game",
-      "url": "https://variety.com/2026/gaming/news/tomb-raider-legacy-of-atlantis-lara-croft-manor-catalyst-1236983098/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "MCU Will 'Simplify Down to a Singular Universe' After 'Avengers: Secret Wars' Reset, Vows Marvel Boss Kevin Feige",
-      "url": "https://variety.com/2026/film/news/mcu-simplify-one-universe-avengers-secret-wars-reset-kevin-feige-1236983205/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Taylor Sheridan Says Hollywood Has A \"Corrupting, Superficial Nature\" & The Reason He Won't Attend Premieres In Los Angeles",
-      "url": "https://deadline.com/2026/12/taylor-sheridan-hollywood-corrupting-superficial-premieres-los-angeles-1237257028/",
+      "title": "Clint Eastwood Appreciation: Why His Final Film Was One Of His Best",
+      "url": "https://deadline.com/2026/12/clint-eastwood-appreciation-his-final-film-one-of-his-best-1237257133/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "Doc Talk Podcast At IDFA: Encounters With 'A Fox Under A Pink Moon' & Artistic Director Isabel Arrate Fernandez",
-      "url": "https://deadline.com/2026/12/doc-talk-podcast-idfa-fox-under-a-pink-moon-1237256955/",
+      "title": "'Avengers: Doomsday' $355M+ Promo Campaign Sets Record, Surpassing 'Spider-Man: Brand New Day'",
+      "url": "https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "Everything We Know About 'The Pitt' Season 3 So Far",
-      "url": "https://deadline.com/feature/the-pitt-season-3-news-updates-everything-we-know-1236928731/",
+      "title": "Chris Hemsworth Reflects On Playing Thor Amid 'Avengers: Doomsday's Box Office Success: \"It Has Been An Absolute Honor And A Privilege\"",
+      "url": "https://deadline.com/2026/12/chris-hemsworth-thor-avengers-doomsdays-box-office-success-1237257060/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "'Ray Gunn': Read The Screenplay For Brad Bird's Long-In-The-Works Take On Detective Noir And The Future",
-      "url": "https://deadline.com/2026/12/ray-gunn-read-the-screenplay-for-brad-birds-long-in-the-works-take-on-detective-noir-and-the-future-1237255934/",
+      "title": "Daniel Radcliffe Shuts Down 'Harry Potter' Return In 'Cursed Child': \"I Just Don't Have The Desire\"",
+      "url": "https://deadline.com/2026/12/daniel-radcliffe-harry-potter-return-cursed-child-1237257044/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "Prime Video's Digital Deals Week Drops Prices on Dozens of Streaming Subscriptions",
-      "url": "https://www.hollywoodreporter.com/lifestyle/shopping/prime-video-digital-deals-week-2026-27-streaming-discounts-1236782596/",
+      "title": "Clint Eastwood Was the Rare Hollywood Bipartisan",
+      "url": "https://www.hollywoodreporter.com/news/general-news/clint-eastwood-political-views-movies-democrat-republican-1236782999/",
+      "source_count": 1,
+      "sources": [
+        "Until He Wasn't"
+      ]
+    },
+    {
+      "title": "Clint Eastwood's 15 Most Memorable Films",
+      "url": "https://www.hollywoodreporter.com/lists/clint-eastwood-most-memorable-films/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "'The Gilded Age' Star Kelley Curran Plays Taylor Swift to Prep for Carrie Coon Scenes",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/gilded-age-kelley-curran-taylor-swift-scenes-carrie-coon-1236782522/",
+      "title": "Justin Timberlake Says He Felt \"Like a Piece of S***\" After DWI Arrest: \"I Need Help\"",
+      "url": "https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-palmer-bar-photos-dwi-arrest-docuseries-1236777945/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "With 'You Can See Everything,' 'Dune 3,' 'Tony' and More, Canadian Directors Had a Busy 2026",
-      "url": "https://www.hollywoodreporter.com/movies/movie-features/best-canadian-directed-films-2026-1236780023/",
+      "title": "BREAKING: CBFC asks makers of Jumanji: Open World to mute 'obscene' words at six places; passes Dwayne Johnson starrer with U/A 16+ certificate",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-cbfc-asks-makers-of-jumanji-open-world-to-mute-obscene-words-at-six-places-passes-dwayne-johnson-starrer-with-u-a-16-certificate/",
       "source_count": 1,
       "sources": [
-        "The Hollywood Reporter"
+        "Bollywood Hungama"
       ]
     },
     {
-      "title": "50 Cent Pardoned by New York Gov. Hochul for Drug Convictions",
-      "url": "https://www.hollywoodreporter.com/music/music-news/50-cent-pardoned-drug-convictions-1236782559/",
+      "title": "Madhuri Dixit moves Delhi High Court to protect personality rights, seeks safeguards for signature dance steps",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/madhuri-dixit-moves-delhi-high-court-to-protect-personality-rights-seeks-safeguards-for-signature-dance-steps/",
       "source_count": 1,
       "sources": [
-        "The Hollywood Reporter"
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "Silaa teaser unveils Harshvardhan Rane's intense new role alongside Sadia Khateeb, watch",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/silaa-teaser-unveils-harshvardhan-ranes-intense-new-role-alongside-sadia-khateeb-watch/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "Ahaan Panday's intense, bloodied look takes centre stage in new Beparwah poster",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/ahaan-pandays-intense-bloodied-look-takes-centre-stage-in-new-beparwah-poster/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "Nushrratt Bharuccha rents Vishal Bhardwaj's Juhu apartment for Rs 4.33 lakh monthly",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/nushrratt-bharuccha-rents-vishal-bhardwajs-juhu-apartment-for-rs-4-33-lakh-monthly/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
       ]
     },
     {
@@ -127,43 +161,27 @@
       ]
     },
     {
-      "title": "SCOOP: Shah Rukh Khan's King set to dominate Avengers: DoomsDay in showcasing battle in India; targets 15,000 plus shows",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-shah-rukh-khans-king-set-to-dominate-avengers-doomsday-in-showcasing-battle-in-india-targets-15000-plus-shows/",
+      "title": "What To Watch Wednesday: Nocturne And 12 12 12 Finales, Cliff Booth On Netflix, And More",
+      "url": "https://www.tvline.com/2350070/what-to-watch-december-23-2026-tv-shows-movies-streaming/",
       "source_count": 1,
       "sources": [
-        "Bollywood Hungama"
+        "TVLine"
       ]
     },
     {
-      "title": "Nora Fatehi to record statement virtually from Dubai consulate in Rs 200-crore Sukesh Chandrasekhar extortion case",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/nora-fatehi-to-record-statement-virtually-from-dubai-consulate-in-rs-200-crore-sukesh-chandrasekhar-extortion-case/",
+      "title": "Why Julianna Margulies Never Reprised Her Good Wife Role On The Good Fight",
+      "url": "https://www.tvline.com/2348508/why-julianna-margulies-never-reprised-good-wife-role-the-good-fight/",
       "source_count": 1,
       "sources": [
-        "Bollywood Hungama"
+        "TVLine"
       ]
     },
     {
-      "title": "BREAKING: Emraan Hashmi-starrer Rooh goes on floor today; actor set to surprise audiences with a NEVER-BEFORE-SEEN avatar",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-emraan-hashmi-starrer-rooh-goes-on-floor-today-actor-set-to-surprise-audiences-with-a-never-before-seen-avatar/",
+      "title": "Clint Eastwood, Legendary Actor And Director, Dead At 96",
+      "url": "https://www.tvline.com/2354940/clint-eastwood-dead-dirty-harry-obituary/",
       "source_count": 1,
       "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Jim Sarbh joins Varun Dhawan in Yash Raj Films' first horror film, set for March 2028 release",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/jim-sarbh-joins-varun-dhawan-in-yash-raj-films-first-horror-film-set-for-march-2028-release/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Govinda to make reality show debut with Komal Rani Swarnkar in Alliance 2: Report",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/govinda-to-make-reality-show-debut-with-komal-rani-swarnkar-in-alliance-2-report/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
+        "TVLine"
       ]
     },
     {
@@ -185,30 +203,6 @@
     {
       "title": "5 ABC Sitcoms That Helped Define The '60s",
       "url": "https://www.tvline.com/2350307/abc-sitcoms-that-helped-define-60s/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "NCIS Boss Teases What's Next This Season - Including A New Love Interest For Parker",
-      "url": "https://www.tvline.com/2354578/ncis-spoilers-season-24-parker-romance-showrunner-interview/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "Save The Dates: Lindsay Lohan's Hulu Drama Sets Premiere, Fox To Release Baywatch Early, And More",
-      "url": "https://www.tvline.com/2354520/lindsay-lohan-count-my-lies-premiere-date-hulu-baywatch-fox/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "Only Murders In The Building's David Tennant Talks Working With Tina Fey On Two Shows - Plus, Showrunner Explains Peter Capaldi Twist",
-      "url": "https://www.tvline.com/2354464/only-murders-in-the-building-season-6-episode-5-david-tennant-tina-fey-peter-capaldi/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -311,6 +305,14 @@
       ]
     },
     {
+      "title": "Obsession Star Inde Navarrette Names Outlast and the Wolf Among Us as Her Most-Wanted Video Game Movies - and Luckily, One of Them Is Already Being Made",
+      "url": "https://www.ign.com/articles/obsession-star-inde-navarrette-names-outlast-and-the-wolf-among-us-as-her-most-wanted-video-game-movies-and-luckily-one-of-them-is-already-being-made",
+      "source_count": 1,
+      "sources": [
+        "IGN Games"
+      ]
+    },
+    {
       "title": "Star Wars: Knights of the Old Republic 2 Remake Is 'Likely,' Says Saber CEO",
       "url": "https://www.ign.com/articles/star-wars-knights-of-the-old-republic-2-remake-is-likely-says-saber-ceo",
       "source_count": 1,
@@ -345,14 +347,6 @@
     {
       "title": "Saskatoon Police Seize Kratos' Blades of Chaos in Viral Drug and Firearms Raid",
       "url": "https://www.ign.com/articles/saskatoon-police-seize-kratos-blades-of-chaos-in-viral-drug-and-firearms-raid",
-      "source_count": 1,
-      "sources": [
-        "IGN Games"
-      ]
-    },
-    {
-      "title": "Cara Delevingne Loves GTA 6 So Much That She's Played 55 Hours, Even Taking Her PS5 on Flights for Work",
-      "url": "https://www.ign.com/articles/cara-delevingne-loves-gta-6-so-much-that-shes-played-55-hours-even-taking-her-ps5-on-flights-for-work",
       "source_count": 1,
       "sources": [
         "IGN Games"
@@ -407,6 +401,14 @@
       ]
     },
     {
+      "title": "My favorite game this year is a timely reminder about the importance of human connection",
+      "url": "https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
       "title": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
       "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
       "source_count": 1,
@@ -447,11 +449,11 @@
       ]
     },
     {
-      "title": "You're all being too nice in Exodus' demo",
-      "url": "https://www.pcgamer.com/games/rpg/youre-all-being-too-nice-in-exodus-demo/",
+      "title": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBBTy1pM1poaEROWTVTNDVTYVdvTDZEWmM1VDhGdlUzWW1OUXNvQ3RmZTVZQ3BGVlhvbTlWNFNhUQ",
       "source_count": 1,
       "sources": [
-        "PC Gamer"
+        "Yahoo Finance"
       ]
     },
     {
@@ -463,43 +465,43 @@
       ]
     },
     {
-      "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93",
-      "source_count": 1,
-      "sources": [
-        "Reuters"
-      ]
-    },
-    {
-      "title": "Reuters: US blacklists 47 entities, including Megaspeed Indonesia, over chip-diversion concerns",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9KTmpucEl2ZDBCWjF1NTg5TzNURWRZVnBwUU9EM3loQVJFcmhmam51cXExU2FVYmV1eUZ5Mjl5dXFmZ0VL",
-      "source_count": 1,
-      "sources": [
-        "Digg"
-      ]
-    },
-    {
-      "title": "US House approves broad chips export-control legislation, sends bill to Trump, World News",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZUVnS2JHWXVLSnI2LUkyazdhM18wVV9YVEM0OFowRG40QzhtRGVEMFgtZllzUnBGOENINWtSU0h5Z1psSGdFbzZOMWN3eE1PdlE2cHlWMjhBcWp2a2lHYWtnX3N1Tk5vOGdGTVJmSW9yQVl6d2w4cVhETkJzc3MzeTVyM244LWt3X0F5Q3gwNA",
+      "title": "Japan plans curbs on overseas access to data centre computing power, World News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZEt1WElwYjd2dU85QjBlMUtzV2pnbHpEUkNtMjJ6TVd6SFB2c3A4dWstQi1qbUdtdXlVT04xeEtJLXpIblNZWTVMUVFMemdpTzNQYjhOOE5Yd0NSVlg3YWY0UXNFb2hZcHpxVHJSc2NpYlRKbkNWbGFTRVc4XzI0TFBTdmtxMkNOd0tMWVp3ZFpuejNKN2c",
       "source_count": 1,
       "sources": [
         "AsiaOne.com"
       ]
     },
     {
-      "title": "Chinese film fans hoping Dune furore will blow over",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0J2YXhRUENOR2JoRXAwaVRESjkwSEFzejZiempZamJUTVk0Y080NDFPMWl0TDVlODNvUUxheEdaTnlSaG8wYlJwTXVhSmhWaVNRM3ZFOGJ0OHdkVUVDMmFqNDFVZDgtcW1DMlJoYWxJZFE2UXdZQkZacU9OTU1veF9PeGNRTXlDbmk4SXEya194dEM0VHZBRzJBMjVLV00ydWNTcW1R",
+      "title": "Reuters: Chinese, Indian refiners seek looser terms in 2027 Gulf oil contracts",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6VE5iYjFFZDJqZTNVdFYzUnBxc2N4VjB6MmE3eGNRdVk5RVNEbzFvMkVRRHQ2V0FsR2wwZnpTQWJoQmVGSndEZDdQWEVfLW13N2c",
       "source_count": 1,
       "sources": [
-        "RTE.ie"
+        "Digg"
       ]
     },
     {
-      "title": "Sylvester Stallone earns Golden Globes honor",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWGtBNnl3SXlZeTZLRWJjS19pQjllbkFSR001WjZhb21mRDdWdTZGeEZBUE5WUGx2V1I3aDloekVMckEzUWVNbDBmVWI2cUNZODhuNGJtVGRYRFNueHcwY3FrUGtUSC1ld19GNmRxM2Vlal9JZ2VUcjV4WmVqZ1RiWFJQak9qVGczR3VDQUM5dw",
+      "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeVBwLUxtZ19MX3BjUnJVMEt0Z2dseUdXVldBUXBoOFpxbENOeTlFd1k2Um55YVprWG5yNm93NFlabjd1Y0lvUDlzNXN0Q2F4N1BrQjY0MUltYWZ2clF2aGxUY01YZHlXa1d3WkVJbW1TbjFSZ0hqa3JweFU1dnJDYWVEM1A5ell4VURoSTJlQnQzcElFWm1NUHRDcDE4SE12U3JIMU5pZFozcFJaY0RJ0gG0AUFVX3lxTE1TeEZUNnNXNUlYelh2dVg1UmNjZkNZdlB0aXhYRjlMV2NsVEZOVk5ob1ZxamNwd1NQZ1JJVDdfMW9oZk55Ylk0VU1aRDVQaEV0Ql80SnRURmQ1aU92MGRuVlZjZGMyT25qQzFYbzk2X0ltUDNJTjB5VFBfZzVTNzk4NU9GbE1UUWJTRURvSlZMUHY0QWp5T2RwN1EydGF0ajN6ZTJsMHlEOWFZbkJxUE1mbmhscw",
       "source_count": 1,
       "sources": [
-        "FBC News"
+        "ThePrint"
+      ]
+    },
+    {
+      "title": "'Nocturne' Bosses and Stephen Graham Break Down the Season 1 Finale: From Jurek's Ultimate Fate to Jonah's Touching Reunion",
+      "url": "https://www.indiewire.com/news/general-news/nocturne-finale-stephen-graham-ending-did-jurek-die-1235238577/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
+      ]
+    },
+    {
+      "title": "Clint Eastwood Dies: Steven Spielberg, Arnold Schwarzenegger, James Gunn, and Viola Davis Honor Screen Legend",
+      "url": "https://www.indiewire.com/news/breaking-news/clint-eastwood-dies-steven-spielberg-arnold-schwarzenegger-viola-davis-reactions-1235238790/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
       ]
     },
     {
@@ -529,22 +531,6 @@
     {
       "title": "Is 'Harry Potter' Arriving Just as TV Is Getting Over Its Big-Screen Identity Crisis?",
       "url": "https://www.indiewire.com/features/commentary/harry-potter-premiere-tv-movie-crisis-mcu-rings-of-power-1235238063/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "Georgia Built Its Film Industry on Tax Credits. Can Those Same Incentives Keep AI From Taking It Apart?",
-      "url": "https://www.indiewire.com/features/interviews/georgia-film-tax-credit-protect-workers-from-ai-1235238526/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "Box Office: 'Avengers: Doomsday' Ties 'Spider-Man: Brand New Day' as Second-Fastest Film to Cross $1 Billion",
-      "url": "https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-second-fastest-film-to-cross-1-billion-1235238675/",
       "source_count": 1,
       "sources": [
         "IndieWire"
@@ -599,48 +585,48 @@
       ]
     },
     {
-      "title": "Shyne Pardoned by New York Governor 25 Years After Prison Sentence for Nightclub Shooting: 'I Am Deeply Grateful'",
-      "url": "https://www.billboard.com/music/rb-hip-hop/shyne-pardoned-new-york-governor-nightclub-shooting-1236412257/",
+      "title": "Charli XCX Hits Back at Sky Ferreira's Claims That 'Wuthering Heights' Song Lifts From Earlier Demo",
+      "url": "https://www.billboard.com/music/music-news/charli-xcx-sky-ferreira-wuthering-heights-allegations-1236412315/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "TINI & Rodrigo De Paul Share Official Photos from Their Wedding With Simple Message: 't&r'",
-      "url": "https://www.billboard.com/music/latin/tini-rodrigo-de-paul-wedding-photos-shared-1236412244/",
+      "title": "These Last-Minute Christmas Gifts for Fitness Fanatics Don't Require Shipping: Shop Here",
+      "url": "https://www.billboard.com/culture/product-recommendations/digital-gift-cards-fitness-exercise-shop-online-christmas-1236412251/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "Rick Ross Blesses Social Worker With New Buick at Christmas in the Gardens Community Event: 'The Love & Dedication Never Go Unnoticed'",
-      "url": "https://www.billboard.com/music/rb-hip-hop/rick-ross-gives-away-buick-christmas-in-the-gardens-event-1236412152/",
+      "title": "Gone But Not Forgotten: Musicians We Lost in 2026",
+      "url": "https://www.billboard.com/photos/musicians-who-died-2026-1236163186/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "Rauw Alejandro Is a Dad! See Photos With His Son & Girlfriend: 'This Love is Forever'",
-      "url": "https://www.billboard.com/music/latin/rauw-alejandro-baby-girlfriend-photos-1236412202/",
+      "title": "Inside Clint Eastwood's Low-Key, Lifelong Musical Career",
+      "url": "https://www.billboard.com/music/music-news/clint-eastwood-dead-music-history-8528875/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "Holiday Deals 2026: Here's How to Shop T-Mobile's New Apple iPhone 18 Pro 'On Us' Deals",
-      "url": "https://www.billboard.com/culture/product-recommendations/t-mobile-on-us-iphone-18-pro-best-holiday-deals-online-1236407805/",
+      "title": "Clint Eastwood, Iconic Movie Star & Oscar-Winning Director, Dies at 96",
+      "url": "https://www.billboard.com/culture/tv-film/clint-eastwood-death-1236412278/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "André 3000 Has BTS Shaking It Like a Polaroid Picture in New 'Hey Ya!'-Soundtracked TikTok",
-      "url": "https://www.billboard.com/music/pop/andre-3000-bts-hey-ya-tiktok-video-1236412154/",
+      "title": "'This Is My Last World Tour': 6 Biggest Revelations From Final Episode of 'Timberlake'",
+      "url": "https://www.billboard.com/lists/justin-timberlake-episode-4-recap-documentary-revelations/",
       "source_count": 1,
       "sources": [
         "Billboard"
@@ -743,5 +729,5 @@
       ]
     }
   ],
-  "summary": "Verified intelligence gathered across 92 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 90 deduplicated editorial clusters."
 }
