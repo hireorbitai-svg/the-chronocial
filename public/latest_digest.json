@@ -1,115 +1,182 @@
 {
-  "timestamp": "2026-12-23T08:35:07.993741+00:00",
-  "headline_count": 90,
+  "timestamp": "2026-12-23T17:01:59.411091+00:00",
+  "headline_count": 94,
   "headlines": [
     {
-      "title": "Bollywood Star Govinda Confirmed for 'Alliance' Season 2 as Prime Video Unveils First Look (EXCLUSIVE)",
-      "url": "https://variety.com/2026/tv/news/govinda-alliance-season-2-first-look-1236983512/",
+      "title": "The Best Documentaries of 2026",
+      "url": "https://variety.com/lists/best-documentaries-2026-you-can-see-everything/",
       "source_count": 1,
       "sources": [
         "Variety"
       ]
     },
     {
-      "title": "Donald Trump Pays Tribute to Clint Eastwood By Resharing His Infamous Empty Chair Speech",
-      "url": "https://variety.com/2026/film/news/donald-trump-clint-eastwood-death-1236983393/",
+      "title": "Russo Brothers Say 'Avengers: Doomsday' Director's Cut Doesn't Exist, Explain Tony Stark Variant and Tease Tom Holland in 'Secret Wars': 'It Looks Like His Suit'",
+      "url": "https://variety.com/2026/film/news/avengers-doomsday-tony-stark-tom-holland-explained-russo-bros-1236983754/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Lav Diaz, Brillante Mendoza Board Oscar-Shortlisted Filipino Short 'Agapito' as Executive Producers (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/news/lav-diaz-brillante-mendoza-oscar-shortlisted-short-agapito-1236982851/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "'Werwulf' Review: Robert Eggers Delivers a Lump of Christmas Coal With a Grainy, Grimy Gothic Nightmare",
+      "url": "https://variety.com/2026/film/reviews/werwulf-review-1236983535/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Heidi Klum Joins 'Germany's Got Talent' for Netflix Europe",
+      "url": "https://variety.com/2026/tv/global/heidi-klum-germanys-got-talent-netflix-1236983686/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Sergio Leone's Family Remembers Clint Eastwood and the Westerns That Made Him a Star: 'It Was an Incredible Encounter, the Kind That Truly Changes a Life'",
+      "url": "https://variety.com/2026/film/global/sergio-leone-family-tribute-clint-eastwood-westerns-1236983604/",
       "source_count": 2,
       "sources": [
         "Variety",
-        "The Hollywood Reporter"
+        "Deadline Hollywood"
       ]
     },
     {
-      "title": "Clint Eastwood Was the Last of the Hollywood Demigods",
-      "url": "https://variety.com/2026/film/columns/clint-eastwood-dead-tribute-director-hollywood-demigods-1236983446/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Charli xcx Denies Sky Ferreira's Claims Over 'Chains of Love' Song Origins: 'It's Hurtful and Destructive'",
-      "url": "https://variety.com/2026/music/news/charli-xcx-denies-sky-ferreira-claims-chains-of-love-origin-1236983367/",
-      "source_count": 2,
-      "sources": [
-        "Variety",
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "Inside 'Timberlake': How Fisher Stevens Convinced Justin Timberlake to Open Up About Britney Spears, Janet Jackson and His Most Private Experiences",
-      "url": "https://variety.com/2026/music/news/timberlake-director-justin-trust-sexual-abuse-dui-1236983147/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Clint Eastwood Dies: Tributes From Spielberg, Schwarzenegger, Hilary Swank and More Praise 'One of the Greatest Stars of All Time'",
-      "url": "https://variety.com/2026/film/news/clint-eastwood-dies-tributes-spielberg-schwarzenegger-1236983371/",
-      "source_count": 5,
-      "sources": [
-        "Variety",
-        "Deadline Hollywood",
-        "Deadline Hollywood",
-        "The Hollywood Reporter",
-        "Nation Thailand"
-      ]
-    },
-    {
-      "title": "Clint Eastwood Appreciation: Why His Final Film Was One Of His Best",
-      "url": "https://deadline.com/2026/12/clint-eastwood-appreciation-his-final-film-one-of-his-best-1237257133/",
+      "title": "'Nemesis': Four Cast Members Leaving Ahead Of Season 2 Of Netflix Series Amid Budget Cuts",
+      "url": "https://deadline.com/2026/12/nemesis-cast-leaving-season-2-budget-cuts-gabrielle-dennis-1237256774/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "'Avengers: Doomsday' $355M+ Promo Campaign Sets Record, Surpassing 'Spider-Man: Brand New Day'",
-      "url": "https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/",
+      "title": "Deadline's Top 10 Broadway Shows Of 2026, Along With Some Misfires & A Look Ahead",
+      "url": "https://deadline.com/2026/12/best-broadway-shows-2026-1237244584/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "Chris Hemsworth Reflects On Playing Thor Amid 'Avengers: Doomsday's Box Office Success: \"It Has Been An Absolute Honor And A Privilege\"",
-      "url": "https://deadline.com/2026/12/chris-hemsworth-thor-avengers-doomsdays-box-office-success-1237257060/",
+      "title": "Aura Entertainment Acquires U.S. Rights To Sci-Fi 'UAP' With Joel Courtney, Celeste O'Connor, Josh Macqueen, Charlie Evans & Amelie Zilber",
+      "url": "https://deadline.com/2026/12/joel-courtney-sci-fi-uap-us-release-aura-entertainment-1237257219/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "Daniel Radcliffe Shuts Down 'Harry Potter' Return In 'Cursed Child': \"I Just Don't Have The Desire\"",
-      "url": "https://deadline.com/2026/12/daniel-radcliffe-harry-potter-return-cursed-child-1237257044/",
+      "title": "'Doomsday', 'Dune 3' & 'Jumanji: Open World' Could Propel Christmas To Historic $297M+ Weekend",
+      "url": "https://deadline.com/2026/12/box-office-doomsday-dune-3-jumanji-projection-1237257257/",
+      "source_count": 1,
+      "sources": [
+        "Box Office Preview"
+      ]
+    },
+    {
+      "title": "'Chronovisor' Lands Limited Christmas VOD Release",
+      "url": "https://deadline.com/2026/12/chronovisor-christmas-vod-grasshopper-film-1237257365/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "Clint Eastwood Was the Rare Hollywood Bipartisan",
-      "url": "https://www.hollywoodreporter.com/news/general-news/clint-eastwood-political-views-movies-democrat-republican-1236782999/",
-      "source_count": 1,
-      "sources": [
-        "Until He Wasn't"
-      ]
-    },
-    {
-      "title": "Clint Eastwood's 15 Most Memorable Films",
-      "url": "https://www.hollywoodreporter.com/lists/clint-eastwood-most-memorable-films/",
+      "title": "Clint Eastwood: His Life in Pictures",
+      "url": "https://www.hollywoodreporter.com/gallery/clint-eastwood-life-career-pictures-1236783137/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Justin Timberlake Says He Felt \"Like a Piece of S***\" After DWI Arrest: \"I Need Help\"",
-      "url": "https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-palmer-bar-photos-dwi-arrest-docuseries-1236777945/",
+      "title": "Theater Employee Who Re-Created the 'Doomsday' Post-Credits Scene Reveals Backstory of Viral Video (Exclusive)",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/backstory-funny-doomsday-post-credits-scene-interview-1236782649/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "'Cliff Booth' Star JB Tadena Breaks Down the Fiery Ending and The Meaningful Moment That Was Cut",
+      "url": "https://www.hollywoodreporter.com/movies/movie-features/cliff-booth-star-jb-tadena-ending-1236780445/",
+      "source_count": 1,
+      "sources": [
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "'The Bridges of Madison County': THR's 1995 Review",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/bridges-of-madison-county-clint-eastwood-meryl-streep-1236783105/",
+      "source_count": 1,
+      "sources": [
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "'Nocturne' Showrunners Break Down Jonah's Secret Twin, Tragic Backstory and That Cliffhanger Ending",
+      "url": "https://www.hollywoodreporter.com/tv/tv-features/nocturne-finale-cliffhanger-showrunners-interview-apple-1236780943/",
+      "source_count": 1,
+      "sources": [
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "'3 Body Problem' Season 2 Official Trailer Is Full of Sci-Fi Spectacle",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/3-body-problem-season-2-official-trailer-1236783087/",
+      "source_count": 1,
+      "sources": [
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "EXCLUSIVE: Shah Rukh Khan's King to take India by storm with 18,000+ shows across 5,500 screens",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-shah-rukh-khans-king-to-take-india-by-storm-with-18000-shows-across-5500-screens/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "SCOOP: Monster to be Salman Khan's first A Rated film since Wanted; insiders promise OG Salman Khan experience",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-monster-to-be-salman-khans-first-a-rated-film-since-wanted-insiders-promise-og-salman-khan-experience/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "Aamir Khan starrer Sitaare Zameen Par to release in Japan on March 26, 2027",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/aamir-khan-starrer-sitaare-zameen-par-to-release-in-japan-on-march-26-2027/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "Balaji Telefilms Firing Case: Alleged main shooter Himanshu Goswami's brother arrested, eighth accused held",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/balaji-telefilms-firing-case-alleged-main-shooter-himanshu-goswamis-brother-arrested-eighth-accused-held/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "CONFIRMED! Govinda joins Prime Video's Alliance season 2 as first ally",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/confirmed-govinda-joins-prime-videos-alliance-season-2-as-first-ally/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
       ]
     },
     {
@@ -121,88 +188,48 @@
       ]
     },
     {
-      "title": "Madhuri Dixit moves Delhi High Court to protect personality rights, seeks safeguards for signature dance steps",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/madhuri-dixit-moves-delhi-high-court-to-protect-personality-rights-seeks-safeguards-for-signature-dance-steps/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Silaa teaser unveils Harshvardhan Rane's intense new role alongside Sadia Khateeb, watch",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/silaa-teaser-unveils-harshvardhan-ranes-intense-new-role-alongside-sadia-khateeb-watch/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Ahaan Panday's intense, bloodied look takes centre stage in new Beparwah poster",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/ahaan-pandays-intense-bloodied-look-takes-centre-stage-in-new-beparwah-poster/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Nushrratt Bharuccha rents Vishal Bhardwaj's Juhu apartment for Rs 4.33 lakh monthly",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/nushrratt-bharuccha-rents-vishal-bhardwajs-juhu-apartment-for-rs-4-33-lakh-monthly/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "SCOOP: Sajid Nadiadwala teams up with R Balki for an ambitious superhero saga; eyes Aamir Khan to play the superhero",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-sajid-nadiadwala-teams-up-with-r-balki-for-an-ambitious-superhero-saga-eyes-aamir-khan-to-play-the-superhero/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "What To Watch Wednesday: Nocturne And 12 12 12 Finales, Cliff Booth On Netflix, And More",
-      "url": "https://www.tvline.com/2350070/what-to-watch-december-23-2026-tv-shows-movies-streaming/",
+      "title": "All 4 Glee Christmas Episodes, Ranked",
+      "url": "https://www.tvline.com/2355434/glee-christmas-episodes-ranked/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Why Julianna Margulies Never Reprised Her Good Wife Role On The Good Fight",
-      "url": "https://www.tvline.com/2348508/why-julianna-margulies-never-reprised-good-wife-role-the-good-fight/",
+      "title": "Clint Eastwood Directed An Episode Of Steven Spielberg's '80s Sci-Fi Anthology Series",
+      "url": "https://www.tvline.com/2355219/clint-eastwood-director-steven-spielberg-80s-sci-fi-anthology-series-amazing-stories/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Clint Eastwood, Legendary Actor And Director, Dead At 96",
-      "url": "https://www.tvline.com/2354940/clint-eastwood-dead-dirty-harry-obituary/",
+      "title": "Are Lydia And James The Future Of Beaufort? Maxton Hall's Will Drama, Explained",
+      "url": "https://www.tvline.com/2354168/maxton-hall-will-drama-explained-lydia-james-future-beaufort/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Why John Amos Left Good Times After Three Seasons",
-      "url": "https://www.tvline.com/2348435/why-john-amos-left-good-times/",
+      "title": "Why Rubeus Hagrid From HBO's Harry Potter Looks So Familiar",
+      "url": "https://www.tvline.com/2339338/rubeus-hagrid-harry-potter-hbo-series-actor-nick-frost/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Mike Colter's CBS Drama, Cupertino, Is A Hit On A Major Streamer",
-      "url": "https://www.tvline.com/2354799/mike-colter-cbs-drama-cupertino-hit-hbo-max/",
+      "title": "Seth MacFarlane's Newest Animated Adult Sitcom Is A Massive Hit On Peacock",
+      "url": "https://www.tvline.com/2355071/seth-macfarlane-new-adult-sitcom-hit-peacock-ted-the-animated-series/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "5 ABC Sitcoms That Helped Define The '60s",
-      "url": "https://www.tvline.com/2350307/abc-sitcoms-that-helped-define-60s/",
+      "title": "Clint Eastwood: Hollywood Reacts To The Death Of Legendary Actor And Director",
+      "url": "https://www.tvline.com/2355060/clint-eastwood-death-hollywood-reactions/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -305,51 +332,60 @@
       ]
     },
     {
-      "title": "Obsession Star Inde Navarrette Names Outlast and the Wolf Among Us as Her Most-Wanted Video Game Movies - and Luckily, One of Them Is Already Being Made",
-      "url": "https://www.ign.com/articles/obsession-star-inde-navarrette-names-outlast-and-the-wolf-among-us-as-her-most-wanted-video-game-movies-and-luckily-one-of-them-is-already-being-made",
+      "title": "Metro 2039: Meet Hunter Fuhrer, the Big Bad of the Upcoming FPS Sequel",
+      "url": "https://www.ign.com/articles/metro-2039-meet-hunter-fuhrer-the-big-bad-of-the-upcoming-fps-sequel-ign-first",
+      "source_count": 1,
+      "sources": [
+        "IGN First"
+      ]
+    },
+    {
+      "title": "Streamer xQc Hits Out at Solo Dev Who Complained About AI Clone",
+      "url": "https://www.ign.com/articles/streamer-xqc-defends-ripping-off-indie-game-with-ai",
       "source_count": 1,
       "sources": [
         "IGN Games"
       ]
     },
     {
-      "title": "Star Wars: Knights of the Old Republic 2 Remake Is 'Likely,' Says Saber CEO",
-      "url": "https://www.ign.com/articles/star-wars-knights-of-the-old-republic-2-remake-is-likely-says-saber-ceo",
+      "title": "Cliff Bleszinski Compares Developers Using AI to Hollywood and Ozempic",
+      "url": "https://www.ign.com/articles/gears-of-war-creator-everyone-is-using-ai",
+      "source_count": 2,
+      "sources": [
+        "IGN Games",
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "After Major Leads Departed the Studio, PlatinumGames Boss Has 'No Regrets,' Confirms Project GG on Hold",
+      "url": "https://www.ign.com/articles/after-major-leads-departed-the-studio-platinumgames-boss-has-no-regrets-confirms-project-gg-on-hold",
       "source_count": 1,
       "sources": [
         "IGN Games"
       ]
     },
     {
-      "title": "This Is How the Warcraft TV Show Can Succeed Where the Movie Failed",
-      "url": "https://www.ign.com/articles/this-is-how-the-warcraft-tv-show-can-succeed-where-the-movie-failed",
+      "title": "GTA 6 Boobie Ike Actor Says He's Received Death Threats for the Way His Character Treats Lucia",
+      "url": "https://www.ign.com/articles/gta-6-actor-harassment-bookie-ike-mike-forbs",
       "source_count": 1,
       "sources": [
         "IGN Games"
       ]
     },
     {
-      "title": "Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story",
-      "url": "https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
+      "title": "Hollow Knight: Silksong Announces Steelslayer, a New Free DLC Built Around Assassin Sharpe",
+      "url": "https://www.ign.com/articles/hollow-knight-silksong-announces-steelslayer",
       "source_count": 1,
       "sources": [
         "IGN Games"
       ]
     },
     {
-      "title": "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working",
-      "url": "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working",
+      "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here's The Next One",
+      "url": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
       "source_count": 1,
       "sources": [
-        "IGN Games"
-      ]
-    },
-    {
-      "title": "Saskatoon Police Seize Kratos' Blades of Chaos in Viral Drug and Firearms Raid",
-      "url": "https://www.ign.com/articles/saskatoon-police-seize-kratos-blades-of-chaos-in-viral-drug-and-firearms-raid",
-      "source_count": 1,
-      "sources": [
-        "IGN Games"
+        "GameSpot"
       ]
     },
     {
@@ -393,83 +429,83 @@
       ]
     },
     {
-      "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here's The Next One",
-      "url": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
-      "source_count": 1,
-      "sources": [
-        "GameSpot"
-      ]
-    },
-    {
-      "title": "My favorite game this year is a timely reminder about the importance of human connection",
-      "url": "https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/",
+      "title": "Steam is a strip mall now",
+      "url": "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
-      "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
+      "title": "Best cheap PC controller deals",
+      "url": "https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "The 6 things we want most from GTA 6 Online",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
+      "title": "Gaming keyboard deals",
+      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "Lost Ark players, it's time to get ready for the big handover in January",
-      "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
+      "title": "The best gaming headset deals today - the biggest discounts at Amazon, Newegg, Best Buy and beyond",
+      "url": "https://www.pcgamer.com/hardware/gaming-headsets/the-best-gaming-headset-deals-today-the-biggest-discounts-at-amazon-newegg-best-buy-and-beyond/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "FTC sues Roblox over 'empty promises' about child safety",
-      "url": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
+      "title": "After Ace Combat 8, all I want is more time in the cockpit",
+      "url": "https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "xQc streams himself cloning someone else's game with AI, demonstrating why some indies no longer release demos",
-      "url": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/",
+      "title": "Reactions to the death of Hollywood great Clint Eastwood",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR1I0RzgyQ2x5amlPUFhjZmt2VzFZR3U3bGI0QTRPQjFnc1F5c0hTNmFRWnQ5UEdYOTdhaE5oeUFzWW81REpiaDctOWRtVDF2VHRHNXkwYnhLb3JOMElJck5WZzBOV0xYZ2RzVU1NUExxcUNPaWVkckVOOG5xcTVEV1dqTm9QOHZ4MlFSTVZZcWRRYWRiNk9xVFE2TlVOaENKYjBEN2hiSENMakRESDJPNnBUbGxodjJqUm5EazhhN3I5X00",
       "source_count": 1,
       "sources": [
-        "PC Gamer"
+        "Yahoo"
       ]
     },
     {
-      "title": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBBTy1pM1poaEROWTVTNDVTYVdvTDZEWmM1VDhGdlUzWW1OUXNvQ3RmZTVZQ3BGVlhvbTlWNFNhUQ",
+      "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say: Reuters exclusive",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWGNyeFE1M2t1RVlMbjYwemtfci1PS3BPZXFkb2JVSk1UOTVfRzF3VkhraW1uN2NDYnNzUG5lZ3BjU2VLcHFOUUtyeFdpNnZqdjE2MjdGb25BSGFGS01uVjNzbE9XSEYtajlJZHhUaThKakJGb2JBMy1IaDJqWDBCdWp5VjlobmJWYVBhRzVoOXJuaGh0eWhCM1ZmWHRGd1RSeXZ3ZzNQQjJHNUNYS2RiMC1ZMkRpSUVuNExBd1R2MnM0RlNsQWREWVNYN0dzTTZRWmoxMjdSU3Z2cnh5X1E",
       "source_count": 1,
       "sources": [
-        "Yahoo Finance"
+        "CTV News"
       ]
     },
     {
-      "title": "Sony defeats consumer lawsuit that sought share of Trump tariff refunds",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFRqRHdZYnFrWXg1cHNGUmY4TEZUOGtWdHh3NzZoS0FJekNxN3UtMFNxdlJJOXlnY3h3YVpBcHJHcTJqOWNDYmswTE1KUS1LNDJVRjBqSVU4dGVCLVFaTm1fVTFYLUFLTTFxX01zWHhxUVY1TU5SS1BmLWhja0NNQW1NOW1BR21iek9VT1RlTlFhRHZGejZ3OHEtZUlKWDY2TUlfZmp2b0x5cF90Ul9CcUM0RGZUdk5tWFNhaHVR",
+      "title": "Clint Eastwood, Dirty Harry star and four-time Oscar winner, dies aged 96",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lNDRha2M1Y3NmNGotS2Vwc2F3cVFVRFJjMm1XYWlwcGd6Skk2RmxiRWJONk5ORmY2YUEybU5kVUl4Nnd3VFJkUEszVXdyS2o3X2xwemFkc1Y4akg1WHE3Y2JhOHpoRS05Vmc",
       "source_count": 1,
       "sources": [
-        "Reuters"
+        "Nation Thailand"
       ]
     },
     {
-      "title": "Japan plans curbs on overseas access to data centre computing power, World News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZEt1WElwYjd2dU85QjBlMUtzV2pnbHpEUkNtMjJ6TVd6SFB2c3A4dWstQi1qbUdtdXlVT04xeEtJLXpIblNZWTVMUVFMemdpTzNQYjhOOE5Yd0NSVlg3YWY0UXNFb2hZcHpxVHJSc2NpYlRKbkNWbGFTRVc4XzI0TFBTdmtxMkNOd0tMWVp3ZFpuejNKN2c",
+      "title": "Asia fuel oil faces downside risk in early 2027 as supplies improve, Money News",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByb01ncFM5UUlIRllQdU9YanBHeGh0alg1SG9aYnNzQ2NlcGMzTE9Ba1VIU0p6bHRtTjQzS3BjR3Fnb0pzcW1jcTJLRnVoVHpjOTBWWXJxdUdVMjg4RHpmNkRRcDBhUW9DTjZ1Ymh2Q3U2dw",
       "source_count": 1,
       "sources": [
         "AsiaOne.com"
+      ]
+    },
+    {
+      "title": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZEFxOUEyVjVyR08tVDJXSmxmTGFLa0hHRmN3OUV2UXBMOGU1WXpGY2pEMnRtVFY3WU5hVW1wODFoY0JralI2VFppMXVRRy15cThycVJjLXNMeUZnbHhrekdteTZnMjhtZUxDeUlGTm4wbDR4VWhCRXA3emM0VVByQkctUjE0YlUtSVZPX2tsdVBTa1JkMFRQNlowck84ZWc3QXJaMXpsY9IBrAFBVV95cUxQeTVnejZUN0RwaDliUDJ5WTQ4LXBjNTV6ZGlLaGFmZUY2RXdEZGtjaWhpdHUwU1MyUVVxX1NQaXZnb3dpQ3ZKcHFNWmo1OXBEYlB2R0pLMmlBcFo1OGZtWVhjeEFlVWN5aTRtQWNQYm1lS2xJbjN2OWQxWUJvODRBd0I3c3k5NzBUcjZwaDQwWTROVUNnMkdLRE5uYVNrazY5WGlxbkdfSGU5eEFM",
+      "source_count": 1,
+      "sources": [
+        "ThePrint"
       ]
     },
     {
@@ -481,56 +517,48 @@
       ]
     },
     {
-      "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeVBwLUxtZ19MX3BjUnJVMEt0Z2dseUdXVldBUXBoOFpxbENOeTlFd1k2Um55YVprWG5yNm93NFlabjd1Y0lvUDlzNXN0Q2F4N1BrQjY0MUltYWZ2clF2aGxUY01YZHlXa1d3WkVJbW1TbjFSZ0hqa3JweFU1dnJDYWVEM1A5ell4VURoSTJlQnQzcElFWm1NUHRDcDE4SE12U3JIMU5pZFozcFJaY0RJ0gG0AUFVX3lxTE1TeEZUNnNXNUlYelh2dVg1UmNjZkNZdlB0aXhYRjlMV2NsVEZOVk5ob1ZxamNwd1NQZ1JJVDdfMW9oZk55Ylk0VU1aRDVQaEV0Ql80SnRURmQ1aU92MGRuVlZjZGMyT25qQzFYbzk2X0ltUDNJTjB5VFBfZzVTNzk4NU9GbE1UUWJTRURvSlZMUHY0QWp5T2RwN1EydGF0ajN6ZTJsMHlEOWFZbkJxUE1mbmhscw",
-      "source_count": 1,
-      "sources": [
-        "ThePrint"
-      ]
-    },
-    {
-      "title": "'Nocturne' Bosses and Stephen Graham Break Down the Season 1 Finale: From Jurek's Ultimate Fate to Jonah's Touching Reunion",
-      "url": "https://www.indiewire.com/news/general-news/nocturne-finale-stephen-graham-ending-did-jurek-die-1235238577/",
+      "title": "The Most Important Details in 'Cliff Booth' Are the Ones You Can't See",
+      "url": "https://www.indiewire.com/features/craft/cliff-booth-set-decorator-jan-pascale-interview-1235236811/",
       "source_count": 1,
       "sources": [
         "IndieWire"
       ]
     },
     {
-      "title": "Clint Eastwood Dies: Steven Spielberg, Arnold Schwarzenegger, James Gunn, and Viola Davis Honor Screen Legend",
-      "url": "https://www.indiewire.com/news/breaking-news/clint-eastwood-dies-steven-spielberg-arnold-schwarzenegger-viola-davis-reactions-1235238790/",
+      "title": "'Werwulf' Review: Robert Eggers' Outrageously Powerful, Repulsive, Merciless, and Brilliant Horror Folk Tale Is the Darkest Studio Movie in Years",
+      "url": "https://www.indiewire.com/criticism/movies/werwulf-review-robert-eggers-1235238320/",
       "source_count": 1,
       "sources": [
         "IndieWire"
       ]
     },
     {
-      "title": "Clint Eastwood, Acting Icon and Oscar-Winning Director, Dead at 96",
-      "url": "https://www.indiewire.com/features/general/clint-eastwood-dead-1202230895/",
+      "title": "'Chronovisor' Comes Home for Christmas: One of the Year's Best Movies Is Releasing on VOD for One Week Only",
+      "url": "https://www.indiewire.com/news/general-news/chronovisor-vod-streaming-release-date-1235238763/",
       "source_count": 1,
       "sources": [
         "IndieWire"
       ]
     },
     {
-      "title": "Movies Are Back: Domestic Box Office Tops $10 Billion for First Time Since COVID",
-      "url": "https://www.indiewire.com/news/box-office/domestic-box-office-surpasses-10-billion-since-2019-1235236396/",
+      "title": "'Anything but Ghosts' Trailer: Curry Barker's 'Obsession' Horror-Comedy Follow-Up Is Finally Revealed",
+      "url": "https://www.indiewire.com/news/trailers/anything-but-ghosts-trailer-curry-barker-obsession-1235238469/",
       "source_count": 1,
       "sources": [
         "IndieWire"
       ]
     },
     {
-      "title": "'Artificial' Screenwriter Simon Rich on AI: 'We Can't Stop the Storm. The Storm's Already Here'",
-      "url": "https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/",
+      "title": "With 'Avengers: Doomsday' and 'Secret Wars,' Marvel Studios Is Testing the Limits of Adapting Comic Books into Live-Action Cinema",
+      "url": "https://www.indiewire.com/news/analysis/avengers-doomsday-secret-wars-marvel-comic-book-problem-mcu-1235238837/",
       "source_count": 1,
       "sources": [
         "IndieWire"
       ]
     },
     {
-      "title": "Is 'Harry Potter' Arriving Just as TV Is Getting Over Its Big-Screen Identity Crisis?",
-      "url": "https://www.indiewire.com/features/commentary/harry-potter-premiere-tv-movie-crisis-mcu-rings-of-power-1235238063/",
+      "title": "Clint Eastwood: A Maverick Who Leveraged Stardom to Forge an Uncompromising Path as a Filmmaker",
+      "url": "https://www.indiewire.com/news/obituary/clint-eastwood-appreciation-icon-forged-uncompromising-path-1235238825/",
       "source_count": 1,
       "sources": [
         "IndieWire"
@@ -585,149 +613,149 @@
       ]
     },
     {
-      "title": "Charli XCX Hits Back at Sky Ferreira's Claims That 'Wuthering Heights' Song Lifts From Earlier Demo",
-      "url": "https://www.billboard.com/music/music-news/charli-xcx-sky-ferreira-wuthering-heights-allegations-1236412315/",
+      "title": "Bobby Helms' 'Jingle Bell Rock' Tops Streaming Songs Chart for the First Time",
+      "url": "https://www.billboard.com/pro/bobby-helms-jingle-bell-rock-number-1-streaming-songs/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "These Last-Minute Christmas Gifts for Fitness Fanatics Don't Require Shipping: Shop Here",
-      "url": "https://www.billboard.com/culture/product-recommendations/digital-gift-cards-fitness-exercise-shop-online-christmas-1236412251/",
+      "title": "Chxrry Performs 'U, Me & My Ego' for Billboard & Maybelline: Maybe We're Next",
+      "url": "https://www.billboard.com/video/chxrry-u-me-and-my-ego-billboard-maybelline-performance/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "Gone But Not Forgotten: Musicians We Lost in 2026",
-      "url": "https://www.billboard.com/photos/musicians-who-died-2026-1236163186/",
+      "title": "iShowSpeed Reunites With BTS in Singapore and Impresses Them With His Precision 'Hooligan' Dance Moves: Watch",
+      "url": "https://www.billboard.com/music/pop/ishowspeed-reunites-bts-singapore-hooligan-dance-watch-1236412438/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "Inside Clint Eastwood's Low-Key, Lifelong Musical Career",
-      "url": "https://www.billboard.com/music/music-news/clint-eastwood-dead-music-history-8528875/",
+      "title": "Forever No. 1: The Four Seasons, 'Walk Like a Man'",
+      "url": "https://www.billboard.com/music/chart-beat/four-seasons-walk-like-a-man-frankie-valli-forever-number-1-1236412469/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "Clint Eastwood, Iconic Movie Star & Oscar-Winning Director, Dies at 96",
-      "url": "https://www.billboard.com/culture/tv-film/clint-eastwood-death-1236412278/",
+      "title": "How Emmanuel Cortes, a 'Lover Boy' From Arkansas, Won Over the Charts With His Norteño-Cumbia Hit 'Amor'",
+      "url": "https://www.billboard.com/music/latin/emmanuel-cortes-amor-latin-artist-on-the-rise-interview-1236412441/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "'This Is My Last World Tour': 6 Biggest Revelations From Final Episode of 'Timberlake'",
-      "url": "https://www.billboard.com/lists/justin-timberlake-episode-4-recap-documentary-revelations/",
+      "title": "How Management Firm Good World Guided Ariana Grande, Charli xcx, Adéla & More Through Huge Years: 'It Really Does Feel Like a Club'",
+      "url": "https://www.billboard.com/pro/ariana-grande-charli-xcx-adela-good-world-management-interview/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "'Untold: One Giant Upset' Review: Netflix's Giants Super Bowl Doc Is a Fumble",
-      "url": "https://www.whats-on-netflix.com/what-to-watch/untold-one-giant-upset-netflix-review/",
+      "title": "Guillermo del Toro's 'The Boy in the Iron Box' Netflix Horror Eyes Spring 2027 Release as It Lands Bloody R Rating",
+      "url": "https://www.whats-on-netflix.com/news/the-boy-in-the-iron-box-netflix-release-date/",
       "source_count": 1,
       "sources": [
         "What's on Netflix"
       ]
     },
     {
-      "title": "Netflix Top 10s: JonBenét Ramsey Hits No. 1, 'Give Me Some Sugah' Surprises, 'Unaccustomed Earth' Misses",
-      "url": "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10s-jonbenet-ramsey-hits-no-1-give-me-some-sugah-surprises-unaccustomed-earth-misses/",
+      "title": "3 Body Problem Season 2 Trailer Reveals a Huge Time Jump as the San-Ti Endgame Begins",
+      "url": "https://www.whats-on-netflix.com/news/3-body-problem-season-2-trailer-time-jump-new-images/",
       "source_count": 1,
       "sources": [
         "What's on Netflix"
       ]
     },
     {
-      "title": "'Grifters' Renewed for Season 2 at Netflix After No. 1 Debut",
-      "url": "https://www.whats-on-netflix.com/news/grifters-renewed-for-season-2-at-netflix-after-no-1-debut/",
+      "title": "'Ray Gunn' Cinematographer Reveals the Classic Noir Tricks Behind Netflix's Brad Bird Movie",
+      "url": "https://www.whats-on-netflix.com/interviews/ray-gunn-cinematographer-reveals-the-classic-noir-tricks-behind-netflixs-brad-bird-movie/",
       "source_count": 1,
       "sources": [
         "What's on Netflix"
       ]
     },
     {
-      "title": "The 7 Best New Netflix Comedy Series of 2026",
-      "url": "https://www.whats-on-netflix.com/what-to-watch/the-7-best-new-netflix-comedy-series-of-2026/",
+      "title": "The Best Netflix Movies of 2026, According to Letterboxd",
+      "url": "https://www.whats-on-netflix.com/what-to-watch/best-netflix-movies-2026-ranked-letterboxd/",
       "source_count": 1,
       "sources": [
         "What's on Netflix"
       ]
     },
     {
-      "title": "Netflix Retitles Live-Action 'Eloise' Movie to 'Eloise at the Plaza': Plot, Cast, Rating and Release Date Updates",
-      "url": "https://www.whats-on-netflix.com/news/eloise-at-the-plaza-netflix-release-date-news/",
+      "title": "The Walking Dead Universe Begins Hitting Netflix in 2027: Every Release Date Confirmed So Far",
+      "url": "https://www.whats-on-netflix.com/coming-soon/the-walking-dead-universe-netflix-release-dates-2027/",
       "source_count": 1,
       "sources": [
         "What's on Netflix"
       ]
     },
     {
-      "title": "'Emily in Paris' Season 6 Episode Titles Tease an Adventure-Filled, 'Mamma Mia!' Inspired Final Season",
-      "url": "https://www.whats-on-netflix.com/news/emily-in-paris-season-6-episode-titles-tease-an-adventure-filled-mamma-mia-inspired-final-season/",
+      "title": "Netflix's 'Cliff Booth' Quietly Changes the Infamous AI Backwards Wagon Shot",
+      "url": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ai-shot-edited/",
       "source_count": 1,
       "sources": [
         "What's on Netflix"
       ]
     },
     {
-      "title": "5 Most Pointless Marvel Character Deaths in 'Avengers: Doomsday,' Ranked From Bad to Worst",
-      "url": "https://www.polygon.com/avengers-doomsday-who-dies-most-pointless-marvel-deaths/",
+      "title": "13 Biggest Canceled Live-Service Games in 2026",
+      "url": "https://www.polygon.com/live-service-games-canceled-in-2026/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "6 Game Awards Reveals We're Still Obsessed With 2 Weeks Later",
-      "url": "https://www.polygon.com/wishlister-dec-22/",
+      "title": "Avengers: Doomsday Directors Officially Address Rumors of Director's Cut",
+      "url": "https://www.polygon.com/avengers-doomdsay-directors-cut-russo-brothers-marvel/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Where to find the ghost cats and pet cemetary in GTA 6",
-      "url": "https://www.polygon.com/gta-6-ghost-cat-pet-sematery-cemetary-easter-egg/",
+      "title": "How to breed flowers in Petit Planet",
+      "url": "https://www.polygon.com/petit-planet-flower-layout-crossbreeding-combinations/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Avengers: Doomsday Officially Spearheads the MCU's Biggest Gaming Push Ever",
-      "url": "https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go/",
+      "title": "What free games are on Epic Games Store today (Dec. 23)?",
+      "url": "https://www.polygon.com/epic-games-store-free-games-december-2026-download/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "The 11 Best Video Game Hidden Gems of 2026",
-      "url": "https://www.polygon.com/best-gaming-hidden-gems-2026/",
+      "title": "Final Fantasy Producer Says Modern Action RPGs Have an Accessibility Problem",
+      "url": "https://www.polygon.com/final-fantasy-resonance-action-rpg-accessibility/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Crusader Kings 3 Fans in Open Revolt as Studio Embraces AI",
-      "url": "https://www.polygon.com/crusader-kings-3-ai-use-dlc-fan-outcry/",
+      "title": "Obsession's Breakout Star Officially Names Her Dream Video Game Adaptations",
+      "url": "https://www.polygon.com/obsession-mcu-x-men-inde-navarrete-outlast-wolf-among-us-film/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     }
   ],
-  "summary": "Verified intelligence gathered across 90 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 94 deduplicated editorial clusters."
 }
