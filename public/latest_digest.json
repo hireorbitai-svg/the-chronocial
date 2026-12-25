@@ -1,13 +1,48 @@
 {
-  "timestamp": "2026-12-25T13:07:34.274116+00:00",
-  "headline_count": 93,
+  "timestamp": "2026-12-25T19:34:23.604319+00:00",
+  "headline_count": 88,
   "headlines": [
     {
-      "title": "'Bridgerton' Season 5 First Look: Francesca and Michaela's Love Story Gets May Release Date, All Episodes Dropping at Once",
-      "url": "https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/",
+      "title": "Christmas Eve Box Office: 'Avengers: Doomsday' Leads With Sizable $24 Million, 'Jumanji 3' Scores $5.6 Million in Previews",
+      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/",
+      "source_count": 2,
+      "sources": [
+        "Variety",
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Trump Tells Troops He Prefers 'Home Alone 2' to the Original Because 'I'm in It'",
+      "url": "https://variety.com/2026/film/news/trump-favorite-christmas-movie-home-alone-2-1236984431/",
       "source_count": 1,
       "sources": [
         "Variety"
+      ]
+    },
+    {
+      "title": "'Harry Potter' Review: HBO Delivers a Whimsical, Magical Reentry Into the Wizarding World",
+      "url": "https://variety.com/2026/tv/reviews/harry-potter-review-hbo-1236983071/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Scott Eastwood Thanks Fans for 'Love and Support' Following Dad Clint's Death: 'Our Family Can Feel It'",
+      "url": "https://variety.com/2026/film/news/clint-eastwood-son-scott-eastwood-tribute-1236983427/",
+      "source_count": 2,
+      "sources": [
+        "Variety",
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "'Bridgerton' Season 5 First Look: Francesca and Michaela's Love Story Gets May Release Date, All Episodes Dropping at Once",
+      "url": "https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/",
+      "source_count": 2,
+      "sources": [
+        "Variety",
+        "The Hollywood Reporter"
       ]
     },
     {
@@ -19,128 +54,58 @@
       ]
     },
     {
-      "title": "'One-Punch Man' Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)",
-      "url": "https://variety.com/2026/tv/news/one-punch-man-season-3-part-2-streaming-homes-outside-japan-1236984228/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "'Frieren' Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki's 'Otaku Vampire's Love Bite' (EXCLUSIVE)",
-      "url": "https://variety.com/2026/tv/news/frieren-star-ichinose-kana-otaku-vampires-love-bite-anime-1236981188/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Au Revoir, 'Emily in Paris': Why Netflix's Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time",
-      "url": "https://variety.com/2026/tv/columns/emily-in-paris-series-finale-review-netflix-1236983207/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "'Harry Potter' Takes Over the HBO Max App With New Features (EXCLUSIVE)",
-      "url": "https://variety.com/2026/tv/global/harry-potter-hbo-max-app-features-profiles-1236984298/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "'Bridgerton' Season 5 Sets Premiere Date On Netflix",
-      "url": "https://deadline.com/2026/12/bridgerton-season-5-release-date-netflix-1237257502/",
+      "title": "'Emily In Paris' Star Lily Collins Breaks Down \"More Mature\" New Love Interest In Season 6: \"They Couldn't Help Their Feelings\"",
+      "url": "https://deadline.com/2026/12/emily-in-paris-season-6-new-love-interest-lily-collins-1237258528/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "Scott Eastwood Thanks Fans For Outpouring Of Love Following Dad Clint's Death",
-      "url": "https://deadline.com/2026/12/scott-eastwood-reaction-clint-death-thanks-1237258526/",
+      "title": "Jeff Headlee Dies: 'Mountain Monsters' Cast Member Was 69",
+      "url": "https://deadline.com/2026/12/jeff-headlee-dead-mountain-monsters-1237258611/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "Brittany Snow On Why She Prefers Filming Intimate Scenes With Women: \"You Feel Protected\"",
-      "url": "https://deadline.com/2026/12/brittany-snow-prefers-filming-intimate-scenes-women-1237258460/",
-      "source_count": 1,
+      "title": "'Harry Potter': What The Critics Are Saying About HBO's Big-Budget TV Adaptation Of J. K. Rowling's Book Series",
+      "url": "https://deadline.com/2026/12/harry-potter-reviews-hbo-j-k-rowling-1237257396/",
+      "source_count": 3,
       "sources": [
+        "Deadline Hollywood",
+        "Deadline Hollywood",
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "'Artificial's Ike Barinholtz Explains His Elon Musk Portrayal Is Not \"A Straight Impression\"",
-      "url": "https://deadline.com/2026/12/artificial-ike-barinholtz-elon-musk-portrayal-not-impression-1237258457/",
+      "title": "Green and Mean 60 Years On: How Dr. Seuss' Animated Grinch Special Stole a Holiday and Hearts",
+      "url": "https://www.hollywoodreporter.com/tv/tv-features/how-the-grinch-stole-christmas-tv-special-60th-anniversary-1236781434/",
       "source_count": 1,
       "sources": [
-        "Deadline Hollywood"
+        "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Five Anime TV Series & Movies Poised To Take Off In 2027",
-      "url": "https://deadline.com/2026/12/anime-movies-tv-series-to-watch-2027-1237255529/",
+      "title": "Where to Stream NBA Christmas Day Games Online",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-nba-christmas-games-2026-basketball-streaming-free-1236783879/",
       "source_count": 1,
       "sources": [
-        "Deadline Hollywood"
+        "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Film & TV-Themed Yule Logs: Where To Watch & How To Stream Them",
-      "url": "https://deadline.com/2026/12/yule-logs-film-tv-themed-1237258413/",
+      "title": "NBA on Christmas Day: Celebrities Courtside Throughout the Years",
+      "url": "https://www.hollywoodreporter.com/lists/nba-christmas-day-celebrities-courtside/",
       "source_count": 1,
       "sources": [
-        "Deadline Hollywood"
+        "The Hollywood Reporter"
       ]
     },
     {
       "title": "What Happened When Jalen Brunson Met Quinta Brunson",
       "url": "https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "When and Where to Watch 'Harry Potter and the Philosopher's Stone' TV Reboot",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "Please Stop Messing With 'Fairytale of New York'",
-      "url": "https://www.hollywoodreporter.com/music/music-news/fairytale-of-new-york-best-christmas-holiday-song-pogues-1236783842/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "Rick Du Brow, Longtime Hollywood Writer and Columnist, Dies at 94",
-      "url": "https://www.hollywoodreporter.com/news/general-news/rick-du-brow-dead-los-angeles-herald-examiner-times-upi-1236783803/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "'Jumanji: Open World' to Lead New Christmas Box Office Options as 'Doomsday' Eyes Repeat Win",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "U2 Releasing New Version of 'Bono & The Edge: A Sort of Christmas Homecoming, With David Letterman' on Christmas Eve",
-      "url": "https://www.hollywoodreporter.com/music/music-news/u2-bono-the-edge-christmas-homecoming-david-letterman-new-1236783699/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
@@ -195,44 +160,51 @@
       ]
     },
     {
-      "title": "The Fresh Prince Of Bel-Air Exists In The Same Universe As Several Hit '70s Sitcoms",
-      "url": "https://www.tvline.com/2350559/fresh-prince-of-bel-air-same-universe-hit-70s-sitcoms/",
+      "title": "This Forgotten Hanna-Barbera '70s Sci-Fi Cartoon Show Starred The Three Stooges",
+      "url": "https://www.tvline.com/2352254/hanna-barbera-forgotten-70s-sci-fi-cartoon-show-three-stooges/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "The Origin Of Einstein's Quote In Netflix's Dark Is Heartbreaking",
-      "url": "https://www.tvline.com/2350439/dark-netflix-series-einstein-quote-origin-explained/",
+      "title": "5 Best Sitcom Moms Of The 2000s, Ranked",
+      "url": "https://www.tvline.com/2352250/best-2000s-sitcom-moms-ranked/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Henry Winkler Had Strong Feelings About Ron Howard Leaving Happy Days",
-      "url": "https://www.tvline.com/2350385/henry-winkler-praise-happy-days-co-star-ron-howard/",
+      "title": "Andy Griffith Show Star Ron Howard's Father Appeared On Several Episodes",
+      "url": "https://www.tvline.com/2352235/andy-griffith-show-ron-howard-father-appear-four-episodes/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "5 CBS Sitcoms That Helped Define The '60s",
-      "url": "https://www.tvline.com/2350329/cbs-sitcoms-that-helped-define-60s/",
+      "title": "Kids Recognized Ernest Borgnine From This Offbeat Cartoon Show",
+      "url": "https://www.tvline.com/2352232/ernest-borgnine-kids-recognized-cartoon-show-role-mermaid-man-spongebob-squarepants/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Harry Potter And The Philosopher's Stone Review: Like It Or Not, HBO's Series Adaptation Is Off To A Magical Start",
-      "url": "https://www.tvline.com/2356267/harry-potter-hbo-tv-series-season-1-review/",
-      "source_count": 2,
+      "title": "Ming-Na Wen Is Interested In Reviving Her Agents Of S.H.I.E.L.D. Hero For Marvel's New Spy Show",
+      "url": "https://www.tvline.com/2352231/ming-na-wen-revive-agents-of-shield-melinda-may-marvel-spy-show-zodiac/",
+      "source_count": 1,
       "sources": [
-        "TVLine",
-        "Read Recap"
+        "TVLine"
+      ]
+    },
+    {
+      "title": "Every Sonic The Hedgehog Cartoon Show Theme Song, Ranked",
+      "url": "https://www.tvline.com/2352229/every-sonic-the-hedgehog-cartoon-show-theme-song-ranked/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
       ]
     },
     {
@@ -428,59 +400,51 @@
       ]
     },
     {
-      "title": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
-      "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
+      "title": "Genuine question: does anyone really care about DLSS 5 now?",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
-      "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
+      "title": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
+      "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
-      "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
+      "title": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
+      "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
-      "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+      "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
+      "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "Fortnite players get another $48 million in refunds from the US government",
-      "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+      "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
+      "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
-      "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
+      "title": "The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games could be more than just games'",
+      "url": "https://www.pcgamer.com/gaming-industry/the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share-their-fondest-pc-gaming-christmas-memories-i-think-thats-when-i-realized-games-could-be-more-than-just-games/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
-      ]
-    },
-    {
-      "title": "Savannah Guthrie makes gutwrenching Christmas Eve plea about missing mom Nancy",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQjQ2anhrdnNjeU1DVDZrSGlfTXpONkpwQXVRV0hPRFFvVDFFajdiV3Q0RF95X0IySzBUN2U2UkdDTHV6MXRYWndwMmgzU2pUYU40Qndwai1pTG83LTNBblJLSFdybGxHeTlWREpBODhpVFJITEtIbkJwaS1GX01fc244VXBLVnJvMW5CYjZyZFRzS2ZfNXpqYkVqd0Y2VlNsbWJJ",
-      "source_count": 1,
-      "sources": [
-        "The Sun"
       ]
     },
     {
@@ -492,28 +456,67 @@
       ]
     },
     {
-      "title": "Former BP chief Auchincloss set to chair trading house Mercuria, sources say",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZW1jU1U5Y2ZOWDlWNHd4TWpVMkkzSzlSSm96WGVOYnowNVdvY1ZQMERQWDk0X2Y1REp2UVVFVmU2cThrSTBsMzhSLVdMOVJoN09Kcm1LRko2TVd4dFdueDFGX09IR3hYRDdoWEcyNHJMd3ctNXQ2WXVwTFNKV1VWWQ",
+      "title": "Savannah Guthrie makes gutwrenching Christmas Eve plea about missing mom Nancy",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQjQ2anhrdnNjeU1DVDZrSGlfTXpONkpwQXVRV0hPRFFvVDFFajdiV3Q0RF95X0IySzBUN2U2UkdDTHV6MXRYWndwMmgzU2pUYU40Qndwai1pTG83LTNBblJLSFdybGxHeTlWREpBODhpVFJITEtIbkJwaS1GX01fc244VXBLVnJvMW5CYjZyZFRzS2ZfNXpqYkVqd0Y2VlNsbWJJ",
+      "source_count": 1,
+      "sources": [
+        "The Sun"
+      ]
+    },
+    {
+      "title": "Exclusive-Sports streamer DAZN explores sale, other options, sources say",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTWRmdUNDTmlFUUY2c0lORnE1bGNUeUxGemd5aTF4MXJTWEtnQ3NtRFAxMGFOWnE1RHpMOTVtUHM3Z0FhbGxCLVVGcGhRc1dUeGV1WXp2Wm1wSVZEdmFxNnRsTVhHM1lBaDBGZm1fVG92M0hZbmlaVEs3dnNORmJENXVpSXV6TTdYc1Nr",
       "source_count": 1,
       "sources": [
         "AOL.com"
       ]
     },
     {
-      "title": "Turkey set to transfer Russian S-400 missile systems to Indonesia, sources say",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd2JTOXBZNUtvTE15U1JzMW9Ua05UMVd4N0ZNemhZQk45c3pKdTU4Z29oRXoyb0s3c3ZYSlROQWpubENGRXpCZXpqeWtTcTR0R21xVEUzcFg4RFB5cE55VVdLdHc4dFoxMzQxNTBYM2EwZkVXWUZ5WVRtZmpHSjJhVlhoTkhUb05RTmNUTDgtR05qSGlPd0VWODRnRUM4N0szU0ZHVWFmSHFsWnZDZno4N25B0gG3AUFVX3lxTE90ZUFScjZMaHBtR2RnYTd6UGREZTkySkVvLXpkUkhiYmFnMXJjVmdlY2FETzkxeGdGT1lQWWxGalRLVU1aVkhFLVl3OE5iTXZ4Z0g4c1plbU5HT2FtWF9DNzBTRUpBZGNGdHhWVzNvOTlBUTJadzdSODlpc1N5YVlydlltM1R3dUdtZzMxOFdYV3QzZEhMRXhCUGxvV1ZpTW1rV2RZZWRfc2dodDBDQjdEaFducE5rdw",
-      "source_count": 2,
+      "title": "Here's what's in the China chip curbs bill Trump will sign, World News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVEVkTmNBX1A3YklvaTI1Y1dweTZwbjZMeDRkN2tyRW0xenU1MTBjallKYTdJNnQ4ckpfT3BFTkc1QkVUOTVvM1I0bldWdDY0dXU1cVkteWVFVlBQM1Q5RnltRFVYSXdtNVMyNUEwZGtfQUNMSF81YTVoaWpJakpWZm53",
+      "source_count": 1,
       "sources": [
-        "ThePrint",
         "AsiaOne.com"
       ]
     },
     {
-      "title": "Bayer's $7.25 billion Roundup settlement faces appeals, Reuters reports",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhdzlVLWZ6WDJtSlc1YlZsempmd2tRZ2tpblBlSW1vblVsckwtdGdBTXhVRzNMNWM0Uk9NV3ZkVkRZVTF0M0FiRU1MQVJjOUJaM1E",
+      "title": "Turkey set to transfer Russian S-400 missile systems to Indonesia, sources say",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd2JTOXBZNUtvTE15U1JzMW9Ua05UMVd4N0ZNemhZQk45c3pKdTU4Z29oRXoyb0s3c3ZYSlROQWpubENGRXpCZXpqeWtTcTR0R21xVEUzcFg4RFB5cE55VVdLdHc4dFoxMzQxNTBYM2EwZkVXWUZ5WVRtZmpHSjJhVlhoTkhUb05RTmNUTDgtR05qSGlPd0VWODRnRUM4N0szU0ZHVWFmSHFsWnZDZno4N25B0gG3AUFVX3lxTE90ZUFScjZMaHBtR2RnYTd6UGREZTkySkVvLXpkUkhiYmFnMXJjVmdlY2FETzkxeGdGT1lQWWxGalRLVU1aVkhFLVl3OE5iTXZ4Z0g4c1plbU5HT2FtWF9DNzBTRUpBZGNGdHhWVzNvOTlBUTJadzdSODlpc1N5YVlydlltM1R3dUdtZzMxOFdYV3QzZEhMRXhCUGxvV1ZpTW1rV2RZZWRfc2dodDBDQjdEaFducE5rdw",
       "source_count": 1,
       "sources": [
-        "Digg"
+        "ThePrint"
+      ]
+    },
+    {
+      "title": "Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcE5kVmV5NWc3MU15d2VuVGVBOUJHN09FVGN1Q1RtUW5VMGNXUk9oWXpwRzNlTFpuaVFDeUtFUXBWVGItN2QwcDd0VGVNWnpGZzBzc3R4T0hXN3BPVjNZVXMzSlNrNzZzRHFiMEI5TXJNb25VY3dpTkt2Y0JMTVFDWDktV0VmcEZ5RV94OVE0SEhOY2JFdlAzRnE1YzBPeGRHNElCVkFNUTUxT0o0UGpFbHZTRGNIb0VOS1kxcUlJT2V3V2UtOHc",
+      "source_count": 1,
+      "sources": [
+        "CNA"
+      ]
+    },
+    {
+      "title": "'Artificial' Review: Luca Guadagnino's Dark and Campy Tech Comedy Shows Just How Stupid the Road to Smarter AI Has Already Been",
+      "url": "https://www.indiewire.com/criticism/movies/artificial-movie-review-andrew-garfield-1235220348/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
+      ]
+    },
+    {
+      "title": "Box Office: 'Jumanji: Open World' Earns $5.6 Million in Previews, Robert Eggers' 'Werwulf' Grosses $2.3 Million",
+      "url": "https://www.indiewire.com/news/box-office/box-office-jumanji-open-world-previews-robert-eggers-werwulf-1235239430/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
+      ]
+    },
+    {
+      "title": "'Coward' Review: Lukas Dhont's Study of the Gay Yearning Between Beautiful WWI Soldiers Is His Best Film Yet",
+      "url": "https://www.indiewire.com/criticism/movies/coward-review-lukas-dhont-1235195618/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
       ]
     },
     {
@@ -525,7 +528,7 @@
       ]
     },
     {
-      "title": "'Clarissa' Directors Arie and Chuko Esiri Discuss Marrying Modern Day Nigeria With 'Mrs. Dalloway'",
+      "title": "'Clarissa' Directors Arie and Chuko Esiri Discuss Marrying Modern Day Nigeria with 'Mrs. Dalloway'",
       "url": "https://www.indiewire.com/awards/consider-this/clarissa-interview-arie-chuko-esiri-nigeria-mrs-dalloway-1235239402/",
       "source_count": 1,
       "sources": [
@@ -535,30 +538,6 @@
     {
       "title": "Robert Eggers on 'Werwulf,' 'Romeo and Juliet,' and Why Focus Was 'Very Courageous to Greenlight' His Brutal New Movie",
       "url": "https://www.indiewire.com/features/interviews/robert-eggers-werwulf-romeo-and-juliet-cast-nudity-1235239047/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "Not Sold on HBO's 'Harry Potter' Reboot? 'Percy Jackson and the Olympians' Is the Wizarding Alternative You're Looking for",
-      "url": "https://www.indiewire.com/features/commentary/percy-jackson-olympians-harry-potter-alternative-1235235655/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "'Tender Loving Care' Star Kate O'Flynn Is Having the Best Year Ever, but She Hasn't Kicked Her Imposter Syndrome Just Yet",
-      "url": "https://www.indiewire.com/awards/consider-this/tender-loving-care-kate-oflynn-best-year-ever-1235234245/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "'Bouffons,' Short Film From Shy Ranje and Arun Jaxon George, Begins Production",
-      "url": "https://www.indiewire.com/news/general-news/bouffons-short-film-shy-ranje-arun-jaxon-george-1235239088/",
       "source_count": 1,
       "sources": [
         "IndieWire"
@@ -597,6 +576,14 @@
       ]
     },
     {
+      "title": "Only the Real Survive",
+      "url": "https://www.rollingstone.com/culture/culture-commentary/only-the-real-survive-era-of-ai-best-of-2026-tribute-1235674428/",
+      "source_count": 1,
+      "sources": [
+        "Rolling Stone Culture"
+      ]
+    },
+    {
       "title": "Alysa Liu Found Success on Her Own Terms - And Became a Hero to All of Us",
       "url": "https://www.rollingstone.com/culture/culture-features/alysa-liu-best-of-2026-1235674616/",
       "source_count": 1,
@@ -605,59 +592,45 @@
       ]
     },
     {
-      "title": "Jalen Brunson Reminded Us What Leadership Looks Like",
-      "url": "https://www.rollingstone.com/culture/culture-features/jalen-brunson-best-of-2026-1235674524/",
-      "source_count": 1,
-      "sources": [
-        "Rolling Stone Culture"
-      ]
-    },
-    {
-      "title": "Disney Parks Magical Christmas Day Parade 2026: Here's Where to Watch Online for Free",
-      "url": "https://www.billboard.com/culture/product-recommendations/disney-parks-magical-christmas-day-parade-2026-watch-free-1236413003/",
+      "title": "Forever No. 1: Frankie Valli, 'Grease'",
+      "url": "https://www.billboard.com/music/chart-beat/frankie-valli-grease-forever-number-one-1236413446/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "How to Watch HBO Max's New 'Harry Potter' Series for Free Online",
-      "url": "https://www.billboard.com/culture/product-recommendations/how-to-watch-harry-potter-tv-series-for-free-online-stream-1236413107/",
+      "title": "Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music",
+      "url": "https://www.billboard.com/music/latin/fuerza-regida-toy-giveaway-uplifting-moments-1236412632/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "Norbert Putnam, Acclaimed Nashville Session Bassist and Producer, Dies at 84",
-      "url": "https://www.billboard.com/music/music-news/norbert-putnam-death-producer-bassist-dies-obituary-1236413512/",
+      "title": "'Dunk the Halls' 2026: Here's Where to Watch Spurs vs. Knicks Disney Animated Broadcast Online Free",
+      "url": "https://www.billboard.com/culture/product-recommendations/nba-dunk-the-halls-christmas-spurs-knicks-watch-online-free-1236412423/",
+      "source_count": 3,
+      "sources": [
+        "Billboard",
+        "Billboard",
+        "Billboard"
+      ]
+    },
+    {
+      "title": "Was Mariah Carey's 1996 the End of the First Part of Her Career? (Greatest Pop Stars Podcast)",
+      "url": "https://www.billboard.com/music/pop/mariah-carey-1996-greatest-pop-stars-podcast-1236413520/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "From Movie Tie-In to 'Unprecedented' Blockbuster: How Bing Crosby's 'White Christmas' Conquered the Holidays",
-      "url": "https://www.billboard.com/music/music-news/bing-crosby-white-christmas-history-1236131166/",
+      "title": "Netflix Teases 20 Returning Shows for 2027 in New NFL Christmas Gameday Spot",
+      "url": "https://www.whats-on-netflix.com/news/netflix-teases-20-returning-shows-for-2027-in-new-nfl-christmas-gameday-spot/",
       "source_count": 1,
       "sources": [
-        "Billboard"
-      ]
-    },
-    {
-      "title": "JISOO Announces Debut Solo Album Title and Release Date: 'Before It All Comes Into Focus'",
-      "url": "https://www.billboard.com/music/pop/jisoo-blur-debut-solo-album-release-date-1236413508/",
-      "source_count": 1,
-      "sources": [
-        "Billboard"
-      ]
-    },
-    {
-      "title": "Noah Kahan's 'Live From the Great Divide' Makes Chart-Topping Debut",
-      "url": "https://www.billboard.com/music/chart-beat/noah-kahan-live-from-the-great-divide-no-1-billboard-chart-1236413441/",
-      "source_count": 1,
-      "sources": [
-        "Billboard"
+        "What's on Netflix"
       ]
     },
     {
@@ -694,61 +667,53 @@
       ]
     },
     {
-      "title": "'Ray Gunn' Production Designer Paul Felix on Building Metropia, Hidden Names, and Brad Bird's Noir Utopia",
-      "url": "https://www.whats-on-netflix.com/interviews/ray-gunn-production-designer-paul-felix-on-building-metropia-hidden-names-and-brad-birds-noir-utopia/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "Forget HBO's 'Harry Potter' Series, the Original Movie's Most Moving Christmas Scene Will Never Be Topped",
-      "url": "https://www.polygon.com/hbo-harry-potter-reboot-already-has-an-impossible-christmas-scene-to-beat/",
+      "title": "The 7 Best James Bond Games of All Time, Ranked Once and For All",
+      "url": "https://www.polygon.com/best-james-bond-games-ranked/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Star Trek: Picard Showrunner Officially Admits Star Trek: Legacy May Have Missed Its Window",
-      "url": "https://www.polygon.com/star-trek-picard-terry-matalas-interview-patrcick-stewart-legacy-hbo/",
+      "title": "Even 2026's Gentlest Video Game Had to Kill Its Darlings",
+      "url": "https://www.polygon.com/toem-2-fourth-region/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "13 Best Video Game Remakes and Remasters of 2026",
-      "url": "https://www.polygon.com/best-video-game-remakes-remasters-2026/",
+      "title": "Stephen Chow's Martial Arts Masterpiece Is About to Disappear From Streaming",
+      "url": "https://www.polygon.com/kung-fu-hustle-leaving-tubi-december-2026/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "10 'Avengers: Doomsday' Characters Who Already Have Perfect Magic Cards",
-      "url": "https://www.polygon.com/mtg-avengers-doomsday-best-magic-the-gathering-cards/",
+      "title": "Paramount's Brutal Survival Thriller Just Delivered One of Its Most Powerful Episodes Yet",
+      "url": "https://www.polygon.com/yellowjackets-season-4-episode-6-queer-tai-van/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "3 Elite Shows To Watch on Netflix This Weekend",
-      "url": "https://www.polygon.com/best-shows-on-netflix-right-now/",
+      "title": "What free games are on Epic Games Store today (Dec. 23)?",
+      "url": "https://www.polygon.com/epic-games-store-free-games-december-2026-download/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Twilight might be the most underrated X-Men movies",
-      "url": "https://www.polygon.com/defense-of-twilight-x-men-vampires/",
+      "title": "Everything We Know About Avengers: Secret Wars",
+      "url": "https://www.polygon.com/avengers-secret-wars-release-date-cast-story/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     }
   ],
-  "summary": "Verified intelligence gathered across 93 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 88 deduplicated editorial clusters."
 }
