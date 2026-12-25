@@ -1,7 +1,31 @@
 {
-  "timestamp": "2026-12-25T04:47:52.772207+00:00",
-  "headline_count": 94,
+  "timestamp": "2026-12-25T13:07:34.274116+00:00",
+  "headline_count": 93,
   "headlines": [
+    {
+      "title": "'Bridgerton' Season 5 First Look: Francesca and Michaela's Love Story Gets May Release Date, All Episodes Dropping at Once",
+      "url": "https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "'Harry Potter' Premiere Adds Flashback to Voldemort Killing Harry's Parents, Ron and Hermione's Home Lives and More New Scenes",
+      "url": "https://variety.com/2026/tv/news/harry-potter-premiere-voldemort-flashback-hermione-parents-1236983042/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "'One-Punch Man' Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)",
+      "url": "https://variety.com/2026/tv/news/one-punch-man-season-3-part-2-streaming-homes-outside-japan-1236984228/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
     {
       "title": "'Frieren' Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki's 'Otaku Vampire's Love Bite' (EXCLUSIVE)",
       "url": "https://variety.com/2026/tv/news/frieren-star-ichinose-kana-otaku-vampires-love-bite-anime-1236981188/",
@@ -27,27 +51,19 @@
       ]
     },
     {
-      "title": "Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files",
-      "url": "https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346/",
+      "title": "'Bridgerton' Season 5 Sets Premiere Date On Netflix",
+      "url": "https://deadline.com/2026/12/bridgerton-season-5-release-date-netflix-1237257502/",
       "source_count": 1,
       "sources": [
-        "Variety"
+        "Deadline Hollywood"
       ]
     },
     {
-      "title": "Peacock's 'The Traitors' Season Premiere and Ariana Grande Concert Film to Get Special Airings on NBC",
-      "url": "https://variety.com/2026/tv/news/ariana-grande-concert-film-traitors-premiere-peacock-nbc-1236984135/",
+      "title": "Scott Eastwood Thanks Fans For Outpouring Of Love Following Dad Clint's Death",
+      "url": "https://deadline.com/2026/12/scott-eastwood-reaction-clint-death-thanks-1237258526/",
       "source_count": 1,
       "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "'Werwulf' Director Robert Eggers on the Movie's Disturbing Transformation Scene and Why It's a Great Christmas Film",
-      "url": "https://variety.com/2026/film/features/werwulf-robert-eggers-transformation-christmas-release-date-1236976810/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
+        "Deadline Hollywood"
       ]
     },
     {
@@ -83,19 +99,10 @@
       ]
     },
     {
-      "title": "'Artificial' Gets Real In Buzzy Limited Opening",
-      "url": "https://deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246/",
+      "title": "What Happened When Jalen Brunson Met Quinta Brunson",
+      "url": "https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416/",
       "source_count": 1,
       "sources": [
-        "Specialty Preview"
-      ]
-    },
-    {
-      "title": "'Emily In Paris' Stars Lily Collins & Ashley Park Discuss \"Delicious\" Cameos In Show's Final Season: \"It Felt Like A Breath Of Fresh Air\"",
-      "url": "https://deadline.com/2026/12/emily-in-paris-season-6-cameos-wallace-shawn-ken-jeong-1237257695/",
-      "source_count": 2,
-      "sources": [
-        "Deadline Hollywood",
         "The Hollywood Reporter"
       ]
     },
@@ -140,6 +147,38 @@
       ]
     },
     {
+      "title": "Shah Rukh Khan leads Indian actors in TV advertising visibility, ahead of Ranbir Kapoor and Amitabh Bachchan",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-leads-indian-actors-in-tv-advertising-visibility-ahead-of-ranbir-kapoor-and-amitabh-bachchan/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "EXCLUSIVE: King faces showcasing correction despite Christmas holiday; show count comes down by nearly 10% on Day 2",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-king-faces-showcasing-correction-despite-christmas-holiday-show-count-comes-down-by-nearly-10-on-day-2/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "Naseeruddin Shah BREAKS SILENCE on Dhurandhar backlash, stands by his \"kick the guy out of my house\" statement: \"I hereby offer a two-finger salute to those demanding an apology\"",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/naseeruddin-shah-breaks-silence-on-dhurandhar-backlash-stands-by-his-kick-the-guy-out-of-my-house-statement-i-hereby-offer-a-two-finger-salute-to-those-demanding-an-apolog/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "Anupam Kher BREAKS SILENCE on acting school vandalism after Rahul Gandhi remarks: \"I will not be scared\"",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/anupam-kher-breaks-silence-on-acting-school-vandalism-after-rahul-gandhi-remarks-i-will-not-be-scared/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
+      ]
+    },
+    {
       "title": "Namit Malhotra's Ramayana to release in Japan on January 29, 2027; makers unveil new Japanese promo",
       "url": "https://www.bollywoodhungama.com/news/bollywood/namit-malhotras-ramayana-to-release-in-japan-on-january-29-2027-makers-unveil-new-japanese-promo/",
       "source_count": 1,
@@ -156,83 +195,44 @@
       ]
     },
     {
-      "title": "Janhvi Kapoor and Nitanshi Goel come together for Rahi Anil Barve's horror film? Here's what we know!",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/janhvi-kapoor-and-nitanshi-goel-come-together-for-rahi-anil-barves-horror-film-heres-what-we-know/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Bright Outdoor Media Limited wins Economic Times Edge Best Brand Award 2026",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/bright-outdoor-media-limited-wins-economic-times-edge-best-brand-award-2026/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "BREAKING: Genelia Deshmukh has a cute special appearance in Adhure Hum Adhure Tum",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-genelia-deshmukh-has-a-cute-special-appearance-in-adhure-hum-adhure-tum/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Sangram Singh to play Indian strongman Kodi Ramamurthy Naidu in upcoming biopic: \"A dream debut for me\"",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/sangram-singh-to-play-indian-strongman-kodi-ramamurthy-naidu-in-upcoming-biopic-a-dream-debut-for-me/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "This Forgotten Western TV Show Was The First To Cast A Black Star",
-      "url": "https://www.tvline.com/2350862/forgotten-western-tv-show-first-cast-black-star-the-outcasts/",
+      "title": "The Fresh Prince Of Bel-Air Exists In The Same Universe As Several Hit '70s Sitcoms",
+      "url": "https://www.tvline.com/2350559/fresh-prince-of-bel-air-same-universe-hit-70s-sitcoms/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "How Andy Griffith Show Star Elinor Donahue Was Tricked Into Singing For The Sitcom",
-      "url": "https://www.tvline.com/2350577/elinor-donahue-tricked-to-sing-on-andy-griffith-show/",
+      "title": "The Origin Of Einstein's Quote In Netflix's Dark Is Heartbreaking",
+      "url": "https://www.tvline.com/2350439/dark-netflix-series-einstein-quote-origin-explained/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Citadel Canceled At Prime Video After 2 Seasons",
-      "url": "https://www.tvline.com/2356368/citadel-canceled-prime-video-season-3/",
+      "title": "Henry Winkler Had Strong Feelings About Ron Howard Leaving Happy Days",
+      "url": "https://www.tvline.com/2350385/henry-winkler-praise-happy-days-co-star-ron-howard/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "The Miniature Wife Canceled At Peacock After 1 Season",
-      "url": "https://www.tvline.com/2356365/the-miniature-wife-canceled-peacock-elizabeth-banks/",
+      "title": "5 CBS Sitcoms That Helped Define The '60s",
+      "url": "https://www.tvline.com/2350329/cbs-sitcoms-that-helped-define-60s/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Netflix Officially Cancels XO, Kitty After 3 Seasons - Which Other Series Isn't Returning?",
-      "url": "https://www.tvline.com/2356344/xo-kitty-canceled-netflix-man-on-fire-not-returning/",
-      "source_count": 1,
+      "title": "Harry Potter And The Philosopher's Stone Review: Like It Or Not, HBO's Series Adaptation Is Off To A Magical Start",
+      "url": "https://www.tvline.com/2356267/harry-potter-hbo-tv-series-season-1-review/",
+      "source_count": 2,
       "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "Star City, Sugar Among 4 TV Shows Canceled At Apple TV (Report)",
-      "url": "https://www.tvline.com/2356337/star-city-sugar-canceled-apple-tv-brothers-dark-matter/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
+        "TVLine",
+        "Read Recap"
       ]
     },
     {
@@ -428,6 +428,14 @@
       ]
     },
     {
+      "title": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
+      "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
       "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
       "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
       "source_count": 1,
@@ -468,35 +476,11 @@
       ]
     },
     {
-      "title": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb",
-      "url": "https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "Reuters Entertainment News Summary",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM01IWTlqZ3ZmdDdQNHctVkljeTdMWHNRTU85Nkp4V3ZYUGlGLWt4eDdRdUx2UHJKZkp6eUJ3WlFnM1NrRnJtVHZ6d0xjaXcyanV3T2tqc2llY1RYNUF0ZzU2S2pHdFNheW9IWVFjMU90amJvWUpKaVRKVy1od0ZtWkpVYS10QkF6ZWtwNm9GeFVqTWNrS19oVdIBngFBVV95cUxPRV92TlRLWE1FOGhqUmtyQ0tEMTRka0hBOWU5TkRQR1Z3UTRJaGEzSm0yQXhUM1ctVDJJaHhOU19XNHJoc1RpRGVjMmdUQzlqTFBjQWNzZHM0OGs4Y0k1TXJWUWZ6YjZhX3JyVTFodExtcjdfdHZmaXgzaDJNd2tnNm5RVmFqV2RVb25aaGRUVmF4OVk4NTFkbExURTN6UQ",
-      "source_count": 1,
-      "sources": [
-        "Devdiscourse"
-      ]
-    },
-    {
       "title": "Savannah Guthrie makes gutwrenching Christmas Eve plea about missing mom Nancy",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQjQ2anhrdnNjeU1DVDZrSGlfTXpONkpwQXVRV0hPRFFvVDFFajdiV3Q0RF95X0IySzBUN2U2UkdDTHV6MXRYWndwMmgzU2pUYU40Qndwai1pTG83LTNBblJLSFdybGxHeTlWREpBODhpVFJITEtIbkJwaS1GX01fc244VXBLVnJvMW5CYjZyZFRzS2ZfNXpqYkVqd0Y2VlNsbWJJ",
       "source_count": 1,
       "sources": [
         "The Sun"
-      ]
-    },
-    {
-      "title": "Former BP chief Auchincloss set to chair trading house Mercuria, sources say",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZW1jU1U5Y2ZOWDlWNHd4TWpVMkkzSzlSSm96WGVOYnowNVdvY1ZQMERQWDk0X2Y1REp2UVVFVmU2cThrSTBsMzhSLVdMOVJoN09Kcm1LRko2TVd4dFdueDFGX09IR3hYRDdoWEcyNHJMd3ctNXQ2WXVwTFNKV1VWWQ",
-      "source_count": 1,
-      "sources": [
-        "AOL.com"
       ]
     },
     {
@@ -508,19 +492,36 @@
       ]
     },
     {
-      "title": "Turkey set to transfer Russian S-400 missile systems to Indonesia, sources say",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd2JTOXBZNUtvTE15U1JzMW9Ua05UMVd4N0ZNemhZQk45c3pKdTU4Z29oRXoyb0s3c3ZYSlROQWpubENGRXpCZXpqeWtTcTR0R21xVEUzcFg4RFB5cE55VVdLdHc4dFoxMzQxNTBYM2EwZkVXWUZ5WVRtZmpHSjJhVlhoTkhUb05RTmNUTDgtR05qSGlPd0VWODRnRUM4N0szU0ZHVWFmSHFsWnZDZno4N25B0gG3AUFVX3lxTE90ZUFScjZMaHBtR2RnYTd6UGREZTkySkVvLXpkUkhiYmFnMXJjVmdlY2FETzkxeGdGT1lQWWxGalRLVU1aVkhFLVl3OE5iTXZ4Z0g4c1plbU5HT2FtWF9DNzBTRUpBZGNGdHhWVzNvOTlBUTJadzdSODlpc1N5YVlydlltM1R3dUdtZzMxOFdYV3QzZEhMRXhCUGxvV1ZpTW1rV2RZZWRfc2dodDBDQjdEaFducE5rdw",
+      "title": "Former BP chief Auchincloss set to chair trading house Mercuria, sources say",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZW1jU1U5Y2ZOWDlWNHd4TWpVMkkzSzlSSm96WGVOYnowNVdvY1ZQMERQWDk0X2Y1REp2UVVFVmU2cThrSTBsMzhSLVdMOVJoN09Kcm1LRko2TVd4dFdueDFGX09IR3hYRDdoWEcyNHJMd3ctNXQ2WXVwTFNKV1VWWQ",
       "source_count": 1,
       "sources": [
-        "ThePrint"
+        "AOL.com"
       ]
     },
     {
-      "title": "Indian authorities summon Samsung executives over alleged tax evasion involving TV components: Report",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRExpeTlwN0JnRFF0WWFjNWpDV3Z4aUhfbWU5aWtyd2dBY3R2Q0ZFSF9JREdvaHl4ZGgyQUw5TGJGRGpHNXJpSXd1Vi1KM2NoZjktaXZsWl9yQW5Yak44RzhmSWJONjJIQmYtVlRTXzd4V01tRTQwY3RwQkRadWJtX0RCZmY4Z2JxOXpqTFQzaTYyS3pVOEVvT09BN2pZRDVVYWEwNGNDZWZ0eHNnQzJtd1lkeUo1RThvUzFoMEFIOG5nWnBBZmMtTnNRLXhWMHY2aU5NQ3FjQ2lVQUtkdFh3TUFybldiNlE",
+      "title": "Turkey set to transfer Russian S-400 missile systems to Indonesia, sources say",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd2JTOXBZNUtvTE15U1JzMW9Ua05UMVd4N0ZNemhZQk45c3pKdTU4Z29oRXoyb0s3c3ZYSlROQWpubENGRXpCZXpqeWtTcTR0R21xVEUzcFg4RFB5cE55VVdLdHc4dFoxMzQxNTBYM2EwZkVXWUZ5WVRtZmpHSjJhVlhoTkhUb05RTmNUTDgtR05qSGlPd0VWODRnRUM4N0szU0ZHVWFmSHFsWnZDZno4N25B0gG3AUFVX3lxTE90ZUFScjZMaHBtR2RnYTd6UGREZTkySkVvLXpkUkhiYmFnMXJjVmdlY2FETzkxeGdGT1lQWWxGalRLVU1aVkhFLVl3OE5iTXZ4Z0g4c1plbU5HT2FtWF9DNzBTRUpBZGNGdHhWVzNvOTlBUTJadzdSODlpc1N5YVlydlltM1R3dUdtZzMxOFdYV3QzZEhMRXhCUGxvV1ZpTW1rV2RZZWRfc2dodDBDQjdEaFducE5rdw",
+      "source_count": 2,
+      "sources": [
+        "ThePrint",
+        "AsiaOne.com"
+      ]
+    },
+    {
+      "title": "Bayer's $7.25 billion Roundup settlement faces appeals, Reuters reports",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhdzlVLWZ6WDJtSlc1YlZsempmd2tRZ2tpblBlSW1vblVsckwtdGdBTXhVRzNMNWM0Uk9NV3ZkVkRZVTF0M0FiRU1MQVJjOUJaM1E",
       "source_count": 1,
       "sources": [
-        "ANI News"
+        "Digg"
+      ]
+    },
+    {
+      "title": "'The Other Bennet Sister' Christmas Special Review: A True Treat, Just in Time for the Holidays",
+      "url": "https://www.indiewire.com/criticism/shows/the-other-bennet-sister-christmas-special-review-3-episodes-1235237834/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
       ]
     },
     {
@@ -564,14 +565,6 @@
       ]
     },
     {
-      "title": "The Most Important Details in 'Cliff Booth' Are the Ones You Can't See",
-      "url": "https://www.indiewire.com/features/craft/cliff-booth-set-decorator-jan-pascale-interview-1235236811/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
-      ]
-    },
-    {
       "title": "The Top 'Rolling Stone' Reads of 2026",
       "url": "https://www.rollingstone.com/culture/culture-lists/most-read-popular-stories-2026-1235679094/",
       "source_count": 1,
@@ -604,19 +597,27 @@
       ]
     },
     {
-      "title": "Only the Real Survive",
-      "url": "https://www.rollingstone.com/culture/culture-commentary/only-the-real-survive-era-of-ai-best-of-2026-tribute-1235674428/",
+      "title": "Alysa Liu Found Success on Her Own Terms - And Became a Hero to All of Us",
+      "url": "https://www.rollingstone.com/culture/culture-features/alysa-liu-best-of-2026-1235674616/",
       "source_count": 1,
       "sources": [
         "Rolling Stone Culture"
       ]
     },
     {
-      "title": "Alysa Liu Found Success on Her Own Terms - And Became a Hero to All of Us",
-      "url": "https://www.rollingstone.com/culture/culture-features/alysa-liu-best-of-2026-1235674616/",
+      "title": "Jalen Brunson Reminded Us What Leadership Looks Like",
+      "url": "https://www.rollingstone.com/culture/culture-features/jalen-brunson-best-of-2026-1235674524/",
       "source_count": 1,
       "sources": [
         "Rolling Stone Culture"
+      ]
+    },
+    {
+      "title": "Disney Parks Magical Christmas Day Parade 2026: Here's Where to Watch Online for Free",
+      "url": "https://www.billboard.com/culture/product-recommendations/disney-parks-magical-christmas-day-parade-2026-watch-free-1236413003/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
       ]
     },
     {
@@ -660,11 +661,11 @@
       ]
     },
     {
-      "title": "Brooks & Dunn Share Details About New Album: 'It's a Real Challenge to Figure Out What That Music's Going to Be'",
-      "url": "https://www.billboard.com/music/country/brooks-dunn-new-album-details-interview-new-years-eve-1236413359/",
+      "title": "Bridgerton Season 5 Sets Netflix Release Date & First Looks; Moving Back to Binge Model",
+      "url": "https://www.whats-on-netflix.com/news/bridgerton-season-5-netflix-release-date-binge-model/",
       "source_count": 1,
       "sources": [
-        "Billboard"
+        "What's on Netflix"
       ]
     },
     {
@@ -701,61 +702,53 @@
       ]
     },
     {
-      "title": "The 8 Best New Netflix Animated Movies and Series of 2026",
-      "url": "https://www.whats-on-netflix.com/what-to-watch/the-8-best-new-netflix-animated-movies-and-series-of-2026/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "Al Pacino's 10/10 '80s Gangster Thriller Is Leaving Streaming",
-      "url": "https://www.polygon.com/scarface-streaming-leaving-netflix-december-2026/",
+      "title": "Forget HBO's 'Harry Potter' Series, the Original Movie's Most Moving Christmas Scene Will Never Be Topped",
+      "url": "https://www.polygon.com/hbo-harry-potter-reboot-already-has-an-impossible-christmas-scene-to-beat/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month",
-      "url": "https://www.polygon.com/prison-of-husks-fyi/",
+      "title": "Star Trek: Picard Showrunner Officially Admits Star Trek: Legacy May Have Missed Its Window",
+      "url": "https://www.polygon.com/star-trek-picard-terry-matalas-interview-patrcick-stewart-legacy-hbo/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "6 Magical Fantasy Masterpieces That Put 'Harry Potter' to Shame",
-      "url": "https://www.polygon.com/best-fantasy-books-like-harry-potter-magical-schools/",
+      "title": "13 Best Video Game Remakes and Remasters of 2026",
+      "url": "https://www.polygon.com/best-video-game-remakes-remasters-2026/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore",
-      "url": "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/",
+      "title": "10 'Avengers: Doomsday' Characters Who Already Have Perfect Magic Cards",
+      "url": "https://www.polygon.com/mtg-avengers-doomsday-best-magic-the-gathering-cards/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Marvel Showrunner Wants to Give Death Note the Prestige TV Treatment",
-      "url": "https://www.polygon.com/terry-matalas-death-note-prestige-tv-adaptation/",
+      "title": "3 Elite Shows To Watch on Netflix This Weekend",
+      "url": "https://www.polygon.com/best-shows-on-netflix-right-now/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "How to get the cursed knife from the ghost ship Easter egg in GTA 6",
-      "url": "https://www.polygon.com/gta-6-ghost-ship-cursed-knife-location-easter-egg/",
+      "title": "Twilight might be the most underrated X-Men movies",
+      "url": "https://www.polygon.com/defense-of-twilight-x-men-vampires/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     }
   ],
-  "summary": "Verified intelligence gathered across 94 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 93 deduplicated editorial clusters."
 }
