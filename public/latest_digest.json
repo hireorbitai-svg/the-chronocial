@@ -1,7 +1,15 @@
 {
-  "timestamp": "2026-12-26T04:44:26.299987+00:00",
-  "headline_count": 89,
+  "timestamp": "2026-12-26T12:30:07.598669+00:00",
+  "headline_count": 87,
   "headlines": [
+    {
+      "title": "Shah Rukh Khan's 'King' to Lose Sequence Following Legal Notice, Runtime Also Reduced as Indian Politician Attacks Film",
+      "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
     {
       "title": "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: 'A Hole in Our Hearts That Will Never Be Filled'",
       "url": "https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/",
@@ -15,10 +23,11 @@
     {
       "title": "J.K. Rowling Says Her Family Gave HBO's 'New Harry Potter' Series a 10/10: 'This Time, We Did It Right'",
       "url": "https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474/",
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
         "Variety",
-        "Deadline Hollywood"
+        "Deadline Hollywood",
+        "The Hollywood Reporter"
       ]
     },
     {
@@ -47,11 +56,11 @@
       ]
     },
     {
-      "title": "Trump Tells Troops He Prefers 'Home Alone 2' to the Original Because 'I'm in It'",
-      "url": "https://variety.com/2026/film/news/trump-favorite-christmas-movie-home-alone-2-1236984431/",
+      "title": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
+      "url": "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/",
       "source_count": 1,
       "sources": [
-        "Variety"
+        "Deadline Hollywood"
       ]
     },
     {
@@ -87,14 +96,6 @@
       ]
     },
     {
-      "title": "'Emily In Paris' Star Lily Collins Breaks Down \"More Mature\" New Love Interest In Season 6: \"They Couldn't Help Their Feelings\"",
-      "url": "https://deadline.com/2026/12/emily-in-paris-season-6-new-love-interest-lily-collins-1237258528/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
       "title": "Bozoma Saint John Returns to Los Angeles After Three-Story Fall: \"I'm Not the Same as When I Left\"",
       "url": "https://www.hollywoodreporter.com/news/general-news/bozoma-saint-john-update-three-story-fall-honeymoon-1236783989/",
       "source_count": 1,
@@ -119,59 +120,76 @@
       ]
     },
     {
-      "title": "Netflix Drops Christmas Day Look at 'Bridgerton' Season 5, Announces Premiere Date",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/netflix-bridgerton-first-look-season-five-1236783922/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "Shah Rukh Khan leads Indian actors in TV advertising visibility, ahead of Ranbir Kapoor and Amitabh Bachchan",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-leads-indian-actors-in-tv-advertising-visibility-ahead-of-ranbir-kapoor-and-amitabh-bachchan/",
+      "title": "Birthday Special: Salman Khan's SVC63 to unveil its title glimpse on December 27, makers also set to announce release date",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/birthday-special-salman-khans-svc63-to-unveil-its-title-glimpse-on-december-27-makers-also-set-to-announce-release-date/",
       "source_count": 1,
       "sources": [
         "Bollywood Hungama"
       ]
     },
     {
-      "title": "EXCLUSIVE: King faces showcasing correction despite Christmas holiday; show count comes down by nearly 10% on Day 2",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-king-faces-showcasing-correction-despite-christmas-holiday-show-count-comes-down-by-nearly-10-on-day-2/",
+      "title": "EXCLUSIVE: King revised version - Shah Rukh Khan-Deepika Padukone deathbed scene cut, Suhana Khan fight shortened, 2.55-minute Durga Puja sequence DELETED; complete list of cuts REVEALED",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-king-revised-version-shah-rukh-khan-deepika-padukone-deathbed-scene-cut-suhana-khan-fight-shortened-2-55-minute-durga-puja-sequence-deleted-complete-list-of-cuts-revealed/",
+      "source_count": 2,
+      "sources": [
+        "Bollywood Hungama",
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "Salman Khan's Monster is 85% complete; actor has just 10 days of shoot left, film to wrap by January-end 2027",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/salman-khans-monster-is-85-complete-actor-has-just-10-days-of-shoot-left-film-to-wrap-by-january-end-2027/",
       "source_count": 1,
       "sources": [
         "Bollywood Hungama"
       ]
     },
     {
-      "title": "Naseeruddin Shah BREAKS SILENCE on Dhurandhar backlash, stands by his \"kick the guy out of my house\" statement: \"I hereby offer a two-finger salute to those demanding an apology\"",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/naseeruddin-shah-breaks-silence-on-dhurandhar-backlash-stands-by-his-kick-the-guy-out-of-my-house-statement-i-hereby-offer-a-two-finger-salute-to-those-demanding-an-apolog/",
+      "title": "Salman Khan's Monster to clash with Akshay Kumar's Samuk at the box office",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/salman-khans-monster-to-clash-with-akshay-kumars-samuk-at-the-box-office/",
       "source_count": 1,
       "sources": [
         "Bollywood Hungama"
       ]
     },
     {
-      "title": "Anupam Kher BREAKS SILENCE on acting school vandalism after Rahul Gandhi remarks: \"I will not be scared\"",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/anupam-kher-breaks-silence-on-acting-school-vandalism-after-rahul-gandhi-remarks-i-will-not-be-scared/",
+      "title": "SCOOP: Monster locks a May 27, 2027 release; Salman Khan returns to Post IPL slot after Ready",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-monster-locks-a-may-27-2027-release-salman-khan-returns-to-post-ipl-slot-after-ready/",
       "source_count": 1,
       "sources": [
         "Bollywood Hungama"
       ]
     },
     {
-      "title": "Namit Malhotra's Ramayana to release in Japan on January 29, 2027; makers unveil new Japanese promo",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/namit-malhotras-ramayana-to-release-in-japan-on-january-29-2027-makers-unveil-new-japanese-promo/",
+      "title": "Paul Reiser's First Leading Role On TV Was In This Forgotten '80s Sitcom",
+      "url": "https://www.tvline.com/2353026/paul-reiser-first-leading-role-tv-80s-sitcom-my-two-dads/",
       "source_count": 1,
       "sources": [
-        "Bollywood Hungama"
+        "TVLine"
       ]
     },
     {
-      "title": "MEGA EXCLUSIVE: Siddharth Anand gears up for a \"New King Experience; decides to edit Shah Rukh Khan starrer by 15 minutes",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/mega-exclusive-siddharth-anand-gears-up-for-a-new-king-experience-decides-to-edit-shah-rukh-khan-starrer-by-15-minutes/",
+      "title": "Josh Hutcherson's Irreverent Sci-Fi Series Is A Perfect Binge For Dungeon Crawler Carl Fans",
+      "url": "https://www.tvline.com/2352836/josh-hutcherson-sci-fi-series-binge-dungeon-crawler-carl-fans-future-man/",
       "source_count": 1,
       "sources": [
-        "Bollywood Hungama"
+        "TVLine"
+      ]
+    },
+    {
+      "title": "Quote Of The Day By Ted Danson: 'I Thought, I'm Incapable Of Being...'",
+      "url": "https://www.tvline.com/2354421/quote-of-the-day-ted-danson-self-improvement/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
+      ]
+    },
+    {
+      "title": "What To Watch Saturday: Weeds Vet's Lifetime Movie, Family Film & TV Awards, And More",
+      "url": "https://www.tvline.com/2354202/what-to-watch-december-26-2026-tv-shows-movies-streaming/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
       ]
     },
     {
@@ -185,38 +203,6 @@
     {
       "title": "Trinity Star Kirk Acevedo Played One Of The Arrowverse's Most Divisive DC Villains",
       "url": "https://www.tvline.com/2352571/trinity-kirk-acevedo-divisive-dc-villain-arrowverse-ricardo-diaz/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "5 Best Cozy Anime Series To Watch During The Winter Season",
-      "url": "https://www.tvline.com/2356329/5-best-cozy-anime-series-winter-season/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "5 Classic Disney Channel Sitcoms Perfect For A Modern Reboot",
-      "url": "https://www.tvline.com/2352273/classic-disney-channel-sitcoms-modern-reboot/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "Guillermo Del Toro's Underrated 4-Season FX Horror Series Is Worth Revisiting",
-      "url": "https://www.tvline.com/2354905/guillermo-del-toro-underrated-fx-horror-series-worth-revisiting-the-strain/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "5 Star Trek: The Next Generation Character Deaths That Shouldn't Have Happened",
-      "url": "https://www.tvline.com/2353018/star-trek-the-next-generation-character-deaths-should-never-happen/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -415,6 +401,22 @@
       ]
     },
     {
+      "title": "Best deals on gaming laptops",
+      "url": "https://www.pcgamer.com/gaming-laptop-deals/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "PC Gamer Hardware Awards: The best gaming handheld of 2026 is... the Acer Predator Atlas 8",
+      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
       "title": "Boxing Day PC gaming deals 2026",
       "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
       "source_count": 1,
@@ -447,27 +449,11 @@
       ]
     },
     {
-      "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
-      "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
+      "title": "Avalanche, falling boulder kill 7 in Indian Kashmir after heavy snowfall, Asia News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa2h4MG1IZlN4WFFDWjRvVFBQNXo1Vms5X1pwYWNZblhVRzFxMDJfTXZnY2JDRWQ2ZmpmM3ZyZEVEZHc0c1lkZHlJV3V2NmF6REdyWjRDd1dCdGNCM2Z5cHAtN1lHYUppVjFsTHdSeG90ckVSUndfa1dJUWZGeUliSm5iQkJmOHphOHVFN1ZDQVR4aFFRQzg1cmQxMnh4UQ",
       "source_count": 1,
       "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
-      "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "Vessel struck at Yemen's Ras Isa port, military sources say",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUHpnRnowMFdzdmxiMmNLSkx2emhXbkV6bE9pS0tadllpN2tMQ2hsQ0ktdFFGMFZlY01GZmhkYjRrSVBtdi0zc0dfOXdxamF4TEM0OGMwdFd6aHNnRzc2WTRoWEMySnljOW81c0p4TG9yOEtsaEFma2ppZFQ5R3NMWExVUF9tSXczTWsyZks5Ui1wcTJjcF9n0gGcAUFVX3lxTE9VanU4YVM2dy1FbzdHQjliOXFHOHN5eTMzMWJBZFQ0TUR5M2RqbUptYVlTRmlqVWQyZmdkcG1FX3FZd3QwYzgwbmhhRXJLdWFPeDlNMzJPbDRybTl2R0c4aUE0OVF4MU5TT3JUWDNZTVRKbll5WHRWQ2wxVjRGZUtkZXkwb1ZmYjhPTGNoVlBqZWxLOWN1T01SYXo3Qw",
-      "source_count": 1,
-      "sources": [
-        "ThePrint"
+        "AsiaOne.com"
       ]
     },
     {
@@ -479,27 +465,27 @@
       ]
     },
     {
-      "title": "Exclusive-Sports streamer DAZN explores sale, other options, sources say",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTWRmdUNDTmlFUUY2c0lORnE1bGNUeUxGemd5aTF4MXJTWEtnQ3NtRFAxMGFOWnE1RHpMOTVtUHM3Z0FhbGxCLVVGcGhRc1dUeGV1WXp2Wm1wSVZEdmFxNnRsTVhHM1lBaDBGZm1fVG92M0hZbmlaVEs3dnNORmJENXVpSXV6TTdYc1Nr",
+      "title": "Mayor says missiles struck Kyiv after Christmas ceasefire",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTE5YSEYyb0NwWmFJMTdfMFhfclZCQ1I5WEhxM0JYZ1hHM05vN3c4LXZKaERDeFFrMjhuUTNydlRpQ0dpTjdjMmxkQnNRMXF4NmhqSTluZmZ0QkkxRlo2UXl0WFVJM1drNkRGekxqNGpFT0dSVlFaWEUybExvRGtUVmhFbTM5RTJYeTg1YVBGSkFhU24wRHNF0gGcAUFVX3lxTE1IX0xNdERHdXpUTFg2X0QxQm9HcG5nWE1JeXlpNmZ2azVyal9lVjlFXzdMT3ZqeklFYTVOZkVoR0pPWmZsc01iRTk3cC1FTGlla1NzaGY2eWwwWEVDMlRLRkc4MVlPXzlvU3RnZUtGUnZacFBCUlFXN015Ql9KRGg0MUZTRnRGZDdRaHFNTVZtZnNuUTlwcmtNWWhVQQ",
+      "source_count": 1,
+      "sources": [
+        "ThePrint"
+      ]
+    },
+    {
+      "title": "Former BP chief Auchincloss set to chair trading house Mercuria, sources say",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZW1jU1U5Y2ZOWDlWNHd4TWpVMkkzSzlSSm96WGVOYnowNVdvY1ZQMERQWDk0X2Y1REp2UVVFVmU2cThrSTBsMzhSLVdMOVJoN09Kcm1LRko2TVd4dFdueDFGX09IR3hYRDdoWEcyNHJMd3ctNXQ2WXVwTFNKV1VWWQ",
       "source_count": 1,
       "sources": [
         "AOL.com"
       ]
     },
     {
-      "title": "Here's what's in the China chip curbs bill Trump will sign, World News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVEVkTmNBX1A3YklvaTI1Y1dweTZwbjZMeDRkN2tyRW0xenU1MTBjallKYTdJNnQ4ckpfT3BFTkc1QkVUOTVvM1I0bldWdDY0dXU1cVkteWVFVlBQM1Q5RnltRFVYSXdtNVMyNUEwZGtfQUNMSF81YTVoaWpJakpWZm53",
+      "title": "Indonesia denies planning to buy S-400 air defence from Turkey, Asia News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2pEckdvdUxfalU4SFhYdVktQXVlM0l0anYyYUVZdHpyTHg1Z3pmdFpEU29hZzFHYk5yVnozbEU0RkdnQU1EZEpMNlF6MjVLdzUyMVpmSG5TOHZvYnBfeU1yVVppR0FpNTBVY3MtQzk0eWd6WktyRm52ME9JLWhXZ1Q2bjd1dVhEY3A0",
       "source_count": 1,
       "sources": [
         "AsiaOne.com"
-      ]
-    },
-    {
-      "title": "Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcE5kVmV5NWc3MU15d2VuVGVBOUJHN09FVGN1Q1RtUW5VMGNXUk9oWXpwRzNlTFpuaVFDeUtFUXBWVGItN2QwcDd0VGVNWnpGZzBzc3R4T0hXN3BPVjNZVXMzSlNrNzZzRHFiMEI5TXJNb25VY3dpTkt2Y0JMTVFDWDktV0VmcEZ5RV94OVE0SEhOY2JFdlAzRnE1YzBPeGRHNElCVkFNUTUxT0o0UGpFbHZTRGNIb0VOS1kxcUlJT2V3V2UtOHc",
-      "source_count": 1,
-      "sources": [
-        "CNA"
       ]
     },
     {
@@ -674,6 +660,38 @@
       ]
     },
     {
+      "title": "20 Years Later, 'Doctor Who' Director Explains What the Show's Scariest Monster Really Represents",
+      "url": "https://www.polygon.com/doctor-who-satan-pit-beast-james-strong-interview/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
+      "title": "10 Classic Books That Are Page-Turners From Start to Finish",
+      "url": "https://www.polygon.com/classic-books-page-turners-start-to-finish/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
+      "title": "Brandon Sanderson's 10 Best Books, Ranked",
+      "url": "https://www.polygon.com/brandon-sanderson-best-books-ranked-goodreads/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
+      "title": "'Avengers: Doomsday' Could Set the Stage for Rune King Thor in 'Secret Wars'",
+      "url": "https://www.polygon.com/avengers-doomsday-rune-king-thor-marvel/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
       "title": "Bruce Willis' Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming",
       "url": "https://www.polygon.com/the-fifth-element-leaving-tubi-december-2026/",
       "source_count": 1,
@@ -688,39 +706,7 @@
       "sources": [
         "Polygon"
       ]
-    },
-    {
-      "title": "6 Upcoming Steam Games to Wishlist After Christmas",
-      "url": "https://www.polygon.com/wishlister-dec-25/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "The 25 Best Switch 2 Games",
-      "url": "https://www.polygon.com/best-switch-2-games-december-2026/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "Keanu Reeves Sets Official Return to John Wick Franchise for New Movie",
-      "url": "https://www.polygon.com/john-wick-animated-movie-keanu-reeves/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "4 Fantasy RPGs Out in 2027 That Are Better Than Waiting For a New Dragon Age",
-      "url": "https://www.polygon.com/dragon-age-alternatives-2027-rpgs/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
     }
   ],
-  "summary": "Verified intelligence gathered across 89 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 87 deduplicated editorial clusters."
 }
