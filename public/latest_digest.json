@@ -1,9 +1,36 @@
 {
-  "timestamp": "2026-12-26T12:30:07.598669+00:00",
-  "headline_count": 87,
+  "timestamp": "2026-12-26T18:38:43.899365+00:00",
+  "headline_count": 88,
   "headlines": [
     {
-      "title": "Shah Rukh Khan's 'King' to Lose Sequence Following Legal Notice, Runtime Also Reduced as Indian Politician Attacks Film",
+      "title": "Aaron Taylor-Johnson Spent 4 Hours Putting on His 'Werwulf' Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie",
+      "url": "https://variety.com/2026/film/news/aaron-taylor-johnson-werwulf-prosthetic-makeup-team-1236978828/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "'Harry Potter' Star Bel Powley on Aunt Petunia's Relationship With Lily, Wearing Emma Corrin's Princess Diana Wig and That Episode 1 F-Bomb",
+      "url": "https://variety.com/2026/tv/global/harry-potter-bel-powley-aunt-petunia-lily-1236982749/",
+      "source_count": 2,
+      "sources": [
+        "Variety",
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "Christmas Box Office: 'Avengers: Doomsday' Remains No. 1 as 'Jumanji 3' Powers to $25.8 Million Opening Day",
+      "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/",
+      "source_count": 3,
+      "sources": [
+        "Variety",
+        "Saturday AM Box Office",
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "Shah Rukh Khan Speaks Out as 'King' Loses Sequence Amid Protests, Legal Notices and Indian Politicians' Attacks",
       "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/",
       "source_count": 1,
       "sources": [
@@ -13,42 +40,15 @@
     {
       "title": "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: 'A Hole in Our Hearts That Will Never Be Filled'",
       "url": "https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473/",
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
         "Variety",
-        "The Hollywood Reporter",
         "The Sun"
       ]
     },
     {
       "title": "J.K. Rowling Says Her Family Gave HBO's 'New Harry Potter' Series a 10/10: 'This Time, We Did It Right'",
       "url": "https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474/",
-      "source_count": 3,
-      "sources": [
-        "Variety",
-        "Deadline Hollywood",
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94",
-      "url": "https://variety.com/2026/tv/news/rick-du-brow-dead-tv-columnist-upi-la-times-herald-examiner-1236984437/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "'Harry Potter' Star Nick Frost on Reimagining Hagrid, His 7'5\" Body Double and Finding the Right 'You're a Wizard, Harry' Delivery",
-      "url": "https://variety.com/2026/tv/news/nick-frost-harry-potter-hagrid-body-double-youre-a-wizard-1236981679/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Christmas Eve Box Office: 'Avengers: Doomsday' Leads With Sizable $24 Million, 'Jumanji 3' Scores $5.6 Million in Previews",
-      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/",
       "source_count": 2,
       "sources": [
         "Variety",
@@ -56,11 +56,28 @@
       ]
     },
     {
-      "title": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
-      "url": "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/",
+      "title": "'Harry Potter' Conjures Up Biggest UK Audience For An HBO Series Since 'Game Of Thrones' Finale",
+      "url": "https://deadline.com/2026/12/harry-potter-uk-rating-hbo-biggest-game-of-thrones-finale-1237258849/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "The Biggest Stories Set To Dominate The International Film & TV Biz In 2027",
+      "url": "https://deadline.com/2026/12/biggest-international-media-stories-2027-predictions-1237250583/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
+      "url": "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/",
+      "source_count": 2,
+      "sources": [
+        "Deadline Hollywood",
+        "The Hollywood Reporter"
       ]
     },
     {
@@ -74,22 +91,6 @@
     {
       "title": "Jamie Lee Curtis Shares Holiday Message Inspired By Her Troubled Character on 'The Bear': \"Try To Stay Clear Of The Chaos\"",
       "url": "https://deadline.com/2026/12/jamie-lee-curtis-shares-holiday-message-the-bear-donna-1237258693/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Robert Downey Jr. Shares Doctor Doom's Christmas List, Which May Hint At Superheroes Set To Join 'Secret Wars'",
-      "url": "https://deadline.com/2026/12/robert-downey-jr-list-secret-wars-characters-1237258677/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Ted Grossman Dies: Stuntman, Actor In 'Jaws,' Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95",
-      "url": "https://deadline.com/2026/12/ted-grossman-dead-stuntman-jaws-spielberg-1237258667/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
@@ -112,11 +113,20 @@
       ]
     },
     {
-      "title": "Trump Touts 'Home Alone 2' Cameo as Macaulay Culkin Reveals What Happened On Set",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/donald-trump-home-alone-2-cameo-macaulay-culkin-on-set-1236783968/",
+      "title": "Shah Rukh Khan BREAKS SILENCE on controversial Durga Puja scene in King: \"If any part of it has hurt anyone, that matters to us more than anything else\"",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-breaks-silence-on-controversial-durga-puja-scene-in-king-if-any-part-of-it-has-hurt-anyone-that-matters-to-us-more-than-anything-else/",
+      "source_count": 2,
+      "sources": [
+        "Bollywood Hungama",
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "Salman Khan looks FRESH and FIERCE in SVC63 teaser; Vamshi Paidipally presents him in an avatar fans will LOVE",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/salman-khan-looks-fresh-and-fierce-in-svc63-teaser-vamshi-paidipally-presents-him-in-an-avatar-fans-will-love/",
       "source_count": 1,
       "sources": [
-        "The Hollywood Reporter"
+        "Bollywood Hungama"
       ]
     },
     {
@@ -124,15 +134,6 @@
       "url": "https://www.bollywoodhungama.com/news/bollywood/birthday-special-salman-khans-svc63-to-unveil-its-title-glimpse-on-december-27-makers-also-set-to-announce-release-date/",
       "source_count": 1,
       "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "EXCLUSIVE: King revised version - Shah Rukh Khan-Deepika Padukone deathbed scene cut, Suhana Khan fight shortened, 2.55-minute Durga Puja sequence DELETED; complete list of cuts REVEALED",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-king-revised-version-shah-rukh-khan-deepika-padukone-deathbed-scene-cut-suhana-khan-fight-shortened-2-55-minute-durga-puja-sequence-deleted-complete-list-of-cuts-revealed/",
-      "source_count": 2,
-      "sources": [
-        "Bollywood Hungama",
         "Bollywood Hungama"
       ]
     },
@@ -153,56 +154,48 @@
       ]
     },
     {
-      "title": "SCOOP: Monster locks a May 27, 2027 release; Salman Khan returns to Post IPL slot after Ready",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-monster-locks-a-may-27-2027-release-salman-khan-returns-to-post-ipl-slot-after-ready/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Paul Reiser's First Leading Role On TV Was In This Forgotten '80s Sitcom",
-      "url": "https://www.tvline.com/2353026/paul-reiser-first-leading-role-tv-80s-sitcom-my-two-dads/",
+      "title": "Is Nathan Fillion's The Rookie Based On A Real Person?",
+      "url": "https://www.tvline.com/2353531/is-nathan-fillion-the-rookie-based-on-real-person/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Josh Hutcherson's Irreverent Sci-Fi Series Is A Perfect Binge For Dungeon Crawler Carl Fans",
-      "url": "https://www.tvline.com/2352836/josh-hutcherson-sci-fi-series-binge-dungeon-crawler-carl-fans-future-man/",
+      "title": "15 Best TV Shows Like Tales From The Crypt",
+      "url": "https://www.tvline.com/2354733/best-tv-shows-like-tales-from-the-crypt/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Quote Of The Day By Ted Danson: 'I Thought, I'm Incapable Of Being...'",
-      "url": "https://www.tvline.com/2354421/quote-of-the-day-ted-danson-self-improvement/",
+      "title": "HBO Canceled Ted Danson's Brilliant Detective Comedy Series Way Too Soon",
+      "url": "https://www.tvline.com/2353764/ted-danson-canceled-hbo-detective-comedy-series-bored-to-death/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "What To Watch Saturday: Weeds Vet's Lifetime Movie, Family Film & TV Awards, And More",
-      "url": "https://www.tvline.com/2354202/what-to-watch-december-26-2026-tv-shows-movies-streaming/",
+      "title": "NBC Almost Gave This Star Trek Side Character Their Own Spin-Off Series",
+      "url": "https://www.tvline.com/2353494/nbc-star-trek-character-spin-off-series-harry-mudd/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "5 TV Shows To Watch If You Like Rod Serling's Night Gallery",
-      "url": "https://www.tvline.com/2356586/tv-shows-like-rod-serling-night-gallery/",
+      "title": "HBO's Harry Potter Series Is Making Me Care About (Yeesh) The Dursleys",
+      "url": "https://www.tvline.com/2356641/harry-potter-hbo-tv-series-care-dursley-family/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Trinity Star Kirk Acevedo Played One Of The Arrowverse's Most Divisive DC Villains",
-      "url": "https://www.tvline.com/2352571/trinity-kirk-acevedo-divisive-dc-villain-arrowverse-ricardo-diaz/",
+      "title": "Selena Gomez Got Her Acting Start On A Kids Show Every Millennial Remembers",
+      "url": "https://www.tvline.com/2353763/selena-gomez-acting-debut-kids-show-millennials-barney-and-friends/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -305,6 +298,14 @@
       ]
     },
     {
+      "title": "What to Expect From Nintendo in 2027",
+      "url": "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027",
+      "source_count": 1,
+      "sources": [
+        "IGN Games"
+      ]
+    },
+    {
       "title": "Fable Makes Divorce So Expensive That You Probably Won't Be Able To Marry Every NPC You Come Across",
       "url": "https://www.ign.com/articles/fable-cant-marry-every-npc-divorce",
       "source_count": 1,
@@ -339,14 +340,6 @@
     {
       "title": "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn't)",
       "url": "https://www.ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt",
-      "source_count": 1,
-      "sources": [
-        "IGN Games"
-      ]
-    },
-    {
-      "title": "For the Next WoW Raid, Team Liquid Raid Leader Describes How He's Using AI to Prepare for the Race to World First",
-      "url": "https://www.ign.com/articles/five-time-race-to-world-first-champion-details-how-hes-using-ai-for-wow-raiding",
       "source_count": 1,
       "sources": [
         "IGN Games"
@@ -401,56 +394,64 @@
       ]
     },
     {
-      "title": "Best deals on gaming laptops",
-      "url": "https://www.pcgamer.com/gaming-laptop-deals/",
+      "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+      "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "PC Gamer Hardware Awards: The best gaming handheld of 2026 is... the Acer Predator Atlas 8",
-      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the-acer-predator-atlas-8/",
+      "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
+      "url": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "Boxing Day PC gaming deals 2026",
-      "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
+      "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
+      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "Genuine question: does anyone really care about DLSS 5 now?",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
+      "title": "PC Gamer FPS expert Morgan Park's top 10 games of the year",
+      "url": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
-      "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
+      "title": "The Razer Wolverine V4 Pro is the best thing I've tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot",
+      "url": "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
-      "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
+      "title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
+      "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "Avalanche, falling boulder kill 7 in Indian Kashmir after heavy snowfall, Asia News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa2h4MG1IZlN4WFFDWjRvVFBQNXo1Vms5X1pwYWNZblhVRzFxMDJfTXZnY2JDRWQ2ZmpmM3ZyZEVEZHc0c1lkZHlJV3V2NmF6REdyWjRDd1dCdGNCM2Z5cHAtN1lHYUppVjFsTHdSeG90ckVSUndfa1dJUWZGeUliSm5iQkJmOHphOHVFN1ZDQVR4aFFRQzg1cmQxMnh4UQ",
+      "title": "Kyiv hit by missiles after Christmas ceasefire, one person killed",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcmQ1UkhrS0JjcmZPT1BYNlJlS2k5QmhucVppMTgweDc3MTVxclFWWDRaV1JpdWZTZ21ycjFhZFBRZnBxUUtJVWlYUFRCOVF3X3IzelozYk9TR1FaY2t2TDhGLW9aZ0liTW1pczhnNDZiMmNlcE4yaGpCbFVxUnJkUnYwR1RmMHl5V2ZxYTJGeVRfWFVhN0YwSGlCX2NlWXBw0gGmAUFVX3lxTE5UOGRZckJZd3hfRWZQaEZTTmFrZmprOFZmeTFCdzFZbldMNER1ZVNWTkFYbThqYVZhZ3AtcFJzNFJtZDNnS0F3WjFCNjNJdXc5d1JYNEZ1cS1CU09ieG1mSGNLd2duakRFM2dUVVNCSFU1emgycWRZX1dfTkRjeTVxZXNTaHRYeGVCYVJWZmhtcFRuTFRmUW5BUGYxUWZNX1UySmNRNXc",
+      "source_count": 1,
+      "sources": [
+        "ThePrint"
+      ]
+    },
+    {
+      "title": "US warship spotted off Cuba as fears of military strike mount, World News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRWJKMlNrN1RrMnZDRDJUQWktdGZYdndRT0RXSW56RUpzN3JVTnhrcFpLdktUaWdZUE5Yb3ZxNkxYallNNmRQYm9EV3dKUjZDVjFjdkVKSWU3NUpQVHFmaEpraFZWOXNVd2ZkUER3dV9QdU56eDJWNlNtRDBILW1XT2FaNzE5LXZi",
       "source_count": 1,
       "sources": [
         "AsiaOne.com"
@@ -465,19 +466,11 @@
       ]
     },
     {
-      "title": "Mayor says missiles struck Kyiv after Christmas ceasefire",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTE5YSEYyb0NwWmFJMTdfMFhfclZCQ1I5WEhxM0JYZ1hHM05vN3c4LXZKaERDeFFrMjhuUTNydlRpQ0dpTjdjMmxkQnNRMXF4NmhqSTluZmZ0QkkxRlo2UXl0WFVJM1drNkRGekxqNGpFT0dSVlFaWEUybExvRGtUVmhFbTM5RTJYeTg1YVBGSkFhU24wRHNF0gGcAUFVX3lxTE1IX0xNdERHdXpUTFg2X0QxQm9HcG5nWE1JeXlpNmZ2azVyal9lVjlFXzdMT3ZqeklFYTVOZkVoR0pPWmZsc01iRTk3cC1FTGlla1NzaGY2eWwwWEVDMlRLRkc4MVlPXzlvU3RnZUtGUnZacFBCUlFXN015Ql9KRGg0MUZTRnRGZDdRaHFNTVZtZnNuUTlwcmtNWWhVQQ",
+      "title": "Reuters: IMF approves about $1.6 billion for Ukraine but warns further debt restructuring is needed",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLcGVxZWM1Sm8xc3FpaTB6X2JJTnZVeWVWRVFWYVhsRmpBREkwYkRGVWpsTkNNQk1FYkZyVXQzaFc5WWJhdm5pQ0RpN3JKdmYyOGc",
       "source_count": 1,
       "sources": [
-        "ThePrint"
-      ]
-    },
-    {
-      "title": "Former BP chief Auchincloss set to chair trading house Mercuria, sources say",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZW1jU1U5Y2ZOWDlWNHd4TWpVMkkzSzlSSm96WGVOYnowNVdvY1ZQMERQWDk0X2Y1REp2UVVFVmU2cThrSTBsMzhSLVdMOVJoN09Kcm1LRko2TVd4dFdueDFGX09IR3hYRDdoWEcyNHJMd3ctNXQ2WXVwTFNKV1VWWQ",
-      "source_count": 1,
-      "sources": [
-        "AOL.com"
+        "Digg"
       ]
     },
     {
@@ -486,6 +479,22 @@
       "source_count": 1,
       "sources": [
         "AsiaOne.com"
+      ]
+    },
+    {
+      "title": "'Werwulf' Isn't Black-and-White - Robert Eggers Explains Why It Almost Looks That Way",
+      "url": "https://www.indiewire.com/features/podcast/werwulf-cinematography-black-and-white-explained-1235239381/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
+      ]
+    },
+    {
+      "title": "'The Other Bennet Sister' Christmas Costumes Marry 'Bridgerton' and (the Best) 'Pride and Prejudice'",
+      "url": "https://www.indiewire.com/features/craft/the-other-bennet-sister-christmas-special-costume-interview-1235237043/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
       ]
     },
     {
@@ -521,19 +530,11 @@
       ]
     },
     {
-      "title": "'Artificial' Review: Luca Guadagnino's Dark and Campy Tech Comedy Shows Just How Stupid the Road to Smarter AI Has Already Been",
-      "url": "https://www.indiewire.com/criticism/movies/artificial-movie-review-andrew-garfield-1235220348/",
+      "title": "10 Best New Podcasts of 2026",
+      "url": "https://www.rollingstone.com/culture/culture-lists/best-new-podcasts-2026-1235680902/",
       "source_count": 1,
       "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "Box Office: 'Jumanji: Open World' Earns $5.6 Million in Previews, Robert Eggers' 'Werwulf' Grosses $2.3 Million",
-      "url": "https://www.indiewire.com/news/box-office/box-office-jumanji-open-world-previews-robert-eggers-werwulf-1235239430/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
+        "Rolling Stone Culture"
       ]
     },
     {
@@ -577,19 +578,18 @@
       ]
     },
     {
-      "title": "Only the Real Survive",
-      "url": "https://www.rollingstone.com/culture/culture-commentary/only-the-real-survive-era-of-ai-best-of-2026-tribute-1235674428/",
+      "title": "Wham!'s 'Last Christmas' is U.K.'s Christmas No. 1 Single for Record Third Time",
+      "url": "https://www.billboard.com/music/chart-beat/wham-uk-christmas-number-one-last-christmas-chart-1236413537/",
       "source_count": 1,
       "sources": [
-        "Rolling Stone Culture"
+        "Billboard"
       ]
     },
     {
       "title": "Los Angeles Rams vs. Seattle Seahawks: Here's Where to Watch NFL on Christmas Day Game Live Online Free",
       "url": "https://www.billboard.com/culture/product-recommendations/la-rams-seattle-seahawks-watch-nfl-christmas-live-online-free-1236412972/",
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
-        "Billboard",
         "Billboard",
         "Billboard"
       ]
@@ -616,6 +616,14 @@
       "source_count": 1,
       "sources": [
         "Billboard"
+      ]
+    },
+    {
+      "title": "New Releases on Netflix This Week and Top 10 Movies & Series: December 26, 2026",
+      "url": "https://www.whats-on-netflix.com/whats-new/new-releases-on-netflix-this-week-and-top-10-movies-series-december-26-2026/",
+      "source_count": 1,
+      "sources": [
+        "What's on Netflix"
       ]
     },
     {
@@ -653,60 +661,59 @@
     {
       "title": "'Man on Fire' Canceled at Netflix; Won't Return for Season 2",
       "url": "https://www.whats-on-netflix.com/news/man-on-fire-season-2-canceled-netflix/",
-      "source_count": 2,
+      "source_count": 1,
       "sources": [
-        "What's on Netflix",
         "What's on Netflix"
       ]
     },
     {
-      "title": "20 Years Later, 'Doctor Who' Director Explains What the Show's Scariest Monster Really Represents",
-      "url": "https://www.polygon.com/doctor-who-satan-pit-beast-james-strong-interview/",
+      "title": "Heath Ledger's 132-Minute Medieval Adventure Is Officially Back on Netflix",
+      "url": "https://www.polygon.com/a-knights-tale-heath-ledger-netflix/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "10 Classic Books That Are Page-Turners From Start to Finish",
-      "url": "https://www.polygon.com/classic-books-page-turners-start-to-finish/",
+      "title": "'Avengers: Doomsday' Dominates Christmas Box Office as Holiday Ticket Sales Surge",
+      "url": "https://www.polygon.com/avengers-doomsday-wins-christmas-box-office/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Brandon Sanderson's 10 Best Books, Ranked",
-      "url": "https://www.polygon.com/brandon-sanderson-best-books-ranked-goodreads/",
+      "title": "8 Must-Play JRPGs For People With Real-Life Schedules",
+      "url": "https://www.polygon.com/low-commitment-jrpgs/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "'Avengers: Doomsday' Could Set the Stage for Rune King Thor in 'Secret Wars'",
-      "url": "https://www.polygon.com/avengers-doomsday-rune-king-thor-marvel/",
+      "title": "007 First Light Underwent A Major Late-Development Overhaul After Disappointing Feedback",
+      "url": "https://www.polygon.com/007-first-light-development-overhaul/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Bruce Willis' Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming",
-      "url": "https://www.polygon.com/the-fifth-element-leaving-tubi-december-2026/",
+      "title": "7 Marvel Universes That Could Make 'Avengers: Secret Wars' the MCU's Wildest Movie Yet",
+      "url": "https://www.polygon.com/avengers-secret-wars-battleworld-domains-map/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "8 Must-Play Open-World RPGs for People With Real-Life Schedules",
-      "url": "https://www.polygon.com/low-commitment-open-world-rpgs/",
+      "title": "Did Robert Downey Jr. Just Tease A Bunch Avengers: Secret Wars Cameos?",
+      "url": "https://www.polygon.com/avengers-secret-wars-cameos-christmas-2026-tease/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     }
   ],
-  "summary": "Verified intelligence gathered across 87 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 88 deduplicated editorial clusters."
 }
