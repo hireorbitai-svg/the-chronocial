@@ -1,13 +1,48 @@
 {
-  "timestamp": "2026-12-27T18:43:13.238499+00:00",
-  "headline_count": 91,
+  "timestamp": "2026-12-27T23:30:28.618838+00:00",
+  "headline_count": 88,
   "headlines": [
     {
-      "title": "Emma Watson Earns Master's Degree From Oxford as 'Harry Potter' TV Series Premieres: This Experience 'Was a Dream for Me'",
-      "url": "https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/",
+      "title": "David Krumholtz Says He Didn't Plan to 'Just Run Away' and 'Stop Acting' After Announcing He'd Put His Career on Hold: 'I Want Something New For My Life'",
+      "url": "https://variety.com/2026/film/news/david-krumholtz-stop-acting-clarifiy-career-on-hold-1236984831/",
+      "source_count": 2,
+      "sources": [
+        "Variety",
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Norbert Putnam, Bassist for Elvis Presley and Producer of Career-Making Jimmy Buffett and Dan Fogelberg Hits, Dies at 84",
+      "url": "https://variety.com/2026/music/obituaries-people-news/norbert-putnam-dead-producer-elvis-presley-jimmy-buffett-1236984552/",
       "source_count": 1,
       "sources": [
         "Variety"
+      ]
+    },
+    {
+      "title": "Jack Black Says Inde Navarrette Should Win the Best Actress Oscar for Her 'Terrifying' 'Obsession' Performance: 'She Is the Engine of That Movie'",
+      "url": "https://variety.com/2026/film/news/jack-black-inde-navarrates-obsession-best-actress-oscar-1236984803/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Denosh Bennett, 'Making the Band' Contestant and Backup Dancer, Dies at 50",
+      "url": "https://variety.com/2026/music/people-news/denosh-bennett-dead-making-the-band-contestant-1236984787/",
+      "source_count": 2,
+      "sources": [
+        "Variety",
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Emma Watson Earns Master's Degree From Oxford as 'Harry Potter' TV Series Premieres: This Experience 'Was a Dream for Me'",
+      "url": "https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/",
+      "source_count": 2,
+      "sources": [
+        "Variety",
+        "Deadline Hollywood"
       ]
     },
     {
@@ -19,69 +54,51 @@
       ]
     },
     {
-      "title": "Carrie Fisher Remembered by Daughter Billie Lourd in Emotional Tribute 10 Years After Her Death: 'There Is No Time Limit on Grief'",
-      "url": "https://variety.com/2026/film/news/carrie-fisher-tribute-billie-lourd-10-years-after-death-1236984762/",
-      "source_count": 2,
+      "title": "Horror Movies' Next Wave: What's Coming In 2027, From Auteur Nightmares To Indie Breakouts",
+      "url": "https://deadline.com/2026/12/horror-movies-2027-release-dates-1236690410/",
+      "source_count": 1,
       "sources": [
-        "Variety",
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "Box Office: 'Avengers: Doomsday' Dominates With $118 Million Over Christmas Weekend, 'Jumanji: Open World' Launches to $56 Million",
-      "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/",
-      "source_count": 2,
+      "title": "Michael Johnston \"Felt Crazy\" Working With Brendan Fraser As Fan Of 'The Mummy', Forgot His Lines",
+      "url": "https://deadline.com/2026/12/michael-johnston-forgot-lines-brendan-fraser-the-mummy-1237259017/",
+      "source_count": 1,
       "sources": [
-        "Variety",
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "'Doomsday' Rises To $1.5B; 'Dune 3' Worms Way To Near $400M; 'Jumanji: Open World' $114M Bow",
+      "url": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/",
+      "source_count": 1,
+      "sources": [
         "Global Box Office"
       ]
     },
     {
-      "title": "Frank Ocean Surprise-Drops His First New Song in Nearly Seven Years",
-      "url": "https://variety.com/2026/music/news/frank-ocean-surprise-drop-new-song-1236981690/",
+      "title": "Savannah Guthrie's Sister Opens Up About \"Relentless\" Harassment Since Mother Nancy Guthrie Went Missing",
+      "url": "https://www.hollywoodreporter.com/news/general-news/savannah-guthrie-sister-tommaso-cioni-nancy-guthrie-interview-1236786153/",
       "source_count": 1,
       "sources": [
-        "Variety"
+        "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Shah Rukh Khan's 'King' Cuts Durga Puja Fight Scene After Religious Backlash, but Protests Continue",
-      "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/",
+      "title": "Disney Becomes First Studio to Cross $6B at 2026 Global Box Office",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/disney-grosses-6-billion-2026-global-box-office-doomsday-1236786123/",
       "source_count": 1,
       "sources": [
-        "Variety"
+        "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Denosh Bennett Dies: 'Making the Band' & 'Hairspray Live!' Performer Was 50",
-      "url": "https://deadline.com/2026/12/denosh-bennett-dies-making-the-band-1237259043/",
+      "title": "Billie Lourd Reflects on Complicated Relationship With Grief on 10-Year Anniversary of Mom Carrie Fisher's Death",
+      "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/billie-lourd-carrie-fisher-10-year-anniversary-death-1236786125/",
       "source_count": 1,
       "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "'Artificial' Models A Top Limited Opening, Sold-Out Screenings; 'The Debut' Sings In Wide Release",
-      "url": "https://deadline.com/2026/12/indie-film-box-office-strong-with-artificial-the-debut-1237258979/",
-      "source_count": 1,
-      "sources": [
-        "Specialty Box Office"
-      ]
-    },
-    {
-      "title": "Deadline's Top 10 Broadway Breakout Performances Of 2026",
-      "url": "https://deadline.com/2026/12/broadway-breakout-performances-2026-1237253659/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "'Terrifier's David Howard Thornton Reacts To Robert Eggers' Criticism With Scathing 'Werwulf' Dig",
-      "url": "https://deadline.com/2026/12/terrifier-david-howard-thornton-reacts-robert-eggers-criticism-1237258994/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
+        "The Hollywood Reporter"
       ]
     },
     {
@@ -103,30 +120,6 @@
     {
       "title": "Where to Watch the 2026 Kennedy Center Honors Ceremony Streaming Online for Free",
       "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-kennedy-center-honors-2026-ceremony-stream-online-free-1236781575/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "Italian Filmmaker Pier Paolo Pasolini's Brutal Murder Is Being Investigated Again, 51 Years Later",
-      "url": "https://www.hollywoodreporter.com/news/general-news/pier-paolo-pasolinis-murder-investigated-51-years-later-1236784076/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "'Harry Potter' HBO Series Reviews: What Critics Are Saying About the New Adaptation",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-hbo-series-reviews-roundup-critics-1236784074/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "J.K. Rowling's Family Gives HBO's 'Harry Potter' Series a 10/10: \"This Time, We Did It Right,\" Calls Snape Actor Paapa Essiedu \"Phenomenal\"",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/j-k-rowling-rates-hbo-harry-potter-series-praises-snape-1236784044/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
@@ -167,48 +160,48 @@
       ]
     },
     {
-      "title": "The Body's Father Franklin Actor Had A Previous Career In The Spotlight",
-      "url": "https://www.tvline.com/2354247/the-body-father-franklin-actor-nnamdi-asomugha-previous-career-nfl/",
+      "title": "Jessica Biel's Gruesome Crime Drama Is Based On A Popular Book",
+      "url": "https://www.tvline.com/2353964/jessica-biel-crime-drama-based-on-a-popular-book-the-sinner/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "15 Best Friends Guest Stars, Ranked",
-      "url": "https://www.tvline.com/2356762/best-friends-guest-stars-ranked/",
+      "title": "Rizzoli And Isles' Angie Harmon Voiced Barbara Gordon In A Fan-Favorite Batman Series",
+      "url": "https://www.tvline.com/2354093/angie-harmon-voiced-barbara-gordon-batman-beyond/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Yep, You Did Hear Hedwig's Theme In Harry Potter's Premiere Episodes",
-      "url": "https://www.tvline.com/2356989/harry-potter-hbo-tv-series-hedwig-theme-explained-director/",
-      "source_count": 1,
-      "sources": [
-        "Here's Why"
-      ]
-    },
-    {
-      "title": "Beloved '60s Sitcom Mister Ed Was Part Of A Bigger Television Universe",
-      "url": "https://www.tvline.com/2354189/beloved-60s-sitcom-mister-ed-part-television-universe-the-beverly-hillbillies/",
+      "title": "10 Best Sitcom Crossovers Of All Time, Ranked",
+      "url": "https://www.tvline.com/2356763/best-sitcom-crossovers-ranked/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Marshals Villain Brett Cullen Starred In A Forgotten Civil War Era Drama Series",
-      "url": "https://www.tvline.com/2354076/marshals-brett-cullen-star-forgotten-civil-war-era-drama-series-legacy/",
+      "title": "Werner Klemperer Had One Condition To Star On Hogan's Heroes",
+      "url": "https://www.tvline.com/2355568/werner-klemperer-hogans-heroes-one-condition-star/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Why Petunia Dursley From HBO's Harry Potter Looks So Familiar",
-      "url": "https://www.tvline.com/2339140/petunia-dursley-harry-potter-hbo-series-actor-bel-powley/",
+      "title": "Lance Henriksen's Best TV Show Is A Sci-Fi Classic That's Impossible To Stream",
+      "url": "https://www.tvline.com/2355610/lance-henriksen-best-show-sci-fi-classic-impossible-stream-millennium/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
+      ]
+    },
+    {
+      "title": "5 TV Shows To Watch If You Like Band Of Brothers",
+      "url": "https://www.tvline.com/2355433/tv-shows-like-band-of-brothers/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -311,16 +304,26 @@
       ]
     },
     {
-      "title": "The Best Deals Today: Metroid Ravenous, Dragon Quest XI S, The Art of Splatoon 3, and More",
-      "url": "https://www.ign.com/articles/best-deals-for-december-26-2026",
-      "source_count": 1,
+      "title": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
+      "url": "https://www.ign.com/articles/doja-cat-apologizes-to-square-enix-after-unleashing-string-of-posts-calling-studio-pathetic",
+      "source_count": 2,
       "sources": [
+        "IGN Games",
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "What to Expect From Xbox in 2027",
+      "url": "https://www.ign.com/articles/what-to-expect-from-xbox-in-2027",
+      "source_count": 2,
+      "sources": [
+        "IGN Games",
         "IGN Games"
       ]
     },
     {
-      "title": "What to Expect From Nintendo in 2027",
-      "url": "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027",
+      "title": "The Best Deals Today: Metroid Ravenous, Dragon Quest XI S, The Art of Splatoon 3, and More",
+      "url": "https://www.ign.com/articles/best-deals-for-december-26-2026",
       "source_count": 1,
       "sources": [
         "IGN Games"
@@ -337,22 +340,6 @@
     {
       "title": "Pokémon Winds and Waves Could Completely Revitalize the Franchise in 2027",
       "url": "https://www.ign.com/articles/pokemon-winds-and-waves-could-completely-revitalize-the-franchise-in-2027",
-      "source_count": 1,
-      "sources": [
-        "IGN Games"
-      ]
-    },
-    {
-      "title": "27 Years Since its Launch, LEGO Racers Just Got New Tracks",
-      "url": "https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks",
-      "source_count": 1,
-      "sources": [
-        "IGN Games"
-      ]
-    },
-    {
-      "title": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?",
-      "url": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
       "source_count": 1,
       "sources": [
         "IGN Games"
@@ -407,14 +394,6 @@
       ]
     },
     {
-      "title": "Doja Cat has spoken: 'Square Enix your website is so garbage'",
-      "url": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
       "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
       "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
       "source_count": 1,
@@ -439,14 +418,6 @@
       ]
     },
     {
-      "title": "Games are better when they don't worry whether you'll see everything",
-      "url": "https://www.pcgamer.com/games/games-are-better-when-they-dont-worry-whether-youll-see-everything/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
       "title": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
       "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
       "source_count": 1,
@@ -455,20 +426,43 @@
       ]
     },
     {
-      "title": "Vessel was struck at Yemen's port, military sources say",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdkVmLUVYSC1tXzE2N0lNdGVBbXlKbW9JQlJEcUxnRm0wUVYzTGYxSXltMlNaUEg1Mnh3UUtFVTA2X2w1NlBzX0xiN19jdUJ3Ym5NaXRPY2JyUjZfS3B5NTBtQXp6SktURFpPWkNOVjNUejNPTTZmRkhRZllEbnczcTBrUWkzMUJBNTM4SUo0T29jZ1JwQW9XS2pwV3VTQkRjclA3UUhn",
-      "source_count": 2,
+      "title": "Games are better when they don't worry whether you'll see everything",
+      "url": "https://www.pcgamer.com/games/games-are-better-when-they-dont-worry-whether-youll-see-everything/",
+      "source_count": 1,
       "sources": [
-        "Denver Gazette",
-        "ThePrint"
+        "PC Gamer"
       ]
     },
     {
-      "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers' access",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTWx1WjB2RV9RV3E2LVRvS2VmLVpOVEVKc3lxTy1TUE5FT1QtX21oVzF5elNxWFoyZ0d4UEdiYVFnOVc1QkphRlJCZVdhMGN4d29GZ0JIMkxhdk9Ib2N6VGtyTzFSNTVSOE0yczFWMUJ4TW1jdGZmLTh6aWUxcDVnVzF4RjNZbVJ5ZGZsVjVoMA",
+      "title": "Vessel was struck at Yemen's port, military sources say",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdkVmLUVYSC1tXzE2N0lNdGVBbXlKbW9JQlJEcUxnRm0wUVYzTGYxSXltMlNaUEg1Mnh3UUtFVTA2X2w1NlBzX0xiN19jdUJ3Ym5NaXRPY2JyUjZfS3B5NTBtQXp6SktURFpPWkNOVjNUejNPTTZmRkhRZllEbnczcTBrUWkzMUJBNTM4SUo0T29jZ1JwQW9XS2pwV3VTQkRjclA3UUhn",
+      "source_count": 1,
+      "sources": [
+        "Denver Gazette"
+      ]
+    },
+    {
+      "title": "VietJet set to receive 14 new aircraft in two weeks, Bloomberg reports",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVVGtBTGdaazFpSERONERaVC1URjB2YXRwMEpBQW9tc3BLcEFJNzNMSExmU1haZzVBT0UtNkpjNEQ4Ri00TC1lTjFqX3BVclJpdXc",
+      "source_count": 1,
+      "sources": [
+        "Digg"
+      ]
+    },
+    {
+      "title": "AI-powered hack hits over 50 Chinese payment firms: Report",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcDh3RVh4UFBFSWlmaHBxS2g4SEh5M3lVZGw1YkVQd0MyMTdfWHNyM3B1ZnBsX0JVdXdOdXJIaHJEVDluakFGWE1OZWRLSjRZSWI2VmdDeEgtc0hJelpISmdLT1BKekwxSzZFQklPR2hwV3pmUl82bVVGM0dHa0xuM21wTVZMeDJfNFE",
       "source_count": 1,
       "sources": [
         "CNA"
+      ]
+    },
+    {
+      "title": "Kyiv hit by missiles after Christmas ceasefire, one person killed",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcmQ1UkhrS0JjcmZPT1BYNlJlS2k5QmhucVppMTgweDc3MTVxclFWWDRaV1JpdWZTZ21ycjFhZFBRZnBxUUtJVWlYUFRCOVF3X3IzelozYk9TR1FaY2t2TDhGLW9aZ0liTW1pczhnNDZiMmNlcE4yaGpCbFVxUnJkUnYwR1RmMHl5V2ZxYTJGeVRfWFVhN0YwSGlCX2NlWXBw0gGmAUFVX3lxTE5UOGRZckJZd3hfRWZQaEZTTmFrZmprOFZmeTFCdzFZbldMNER1ZVNWTkFYbThqYVZhZ3AtcFJzNFJtZDNnS0F3WjFCNjNJdXc5d1JYNEZ1cS1CU09ieG1mSGNLd2duakRFM2dUVVNCSFU1emgycWRZX1dfTkRjeTVxZXNTaHRYeGVCYVJWZmhtcFRuTFRmUW5BUGYxUWZNX1UySmNRNXc",
+      "source_count": 1,
+      "sources": [
+        "ThePrint"
       ]
     },
     {
@@ -480,19 +474,11 @@
       ]
     },
     {
-      "title": "Nasscom wants Trump's offshoring review to count the gains, too",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YZE9ObFpyaXgzZFNPSDFoeVhrXzZOeGZ2cUdHU2YyQzFmNFBrMzV3UFhMUE5QTW1wWnkzaHRNT2hBWkFmRDVNUnhPWG1xamxWRkE",
+      "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers' access",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTWx1WjB2RV9RV3E2LVRvS2VmLVpOVEVKc3lxTy1TUE5FT1QtX21oVzF5elNxWFoyZ0d4UEdiYVFnOVc1QkphRlJCZVdhMGN4d29GZ0JIMkxhdk9Ib2N6VGtyTzFSNTVSOE0yczFWMUJ4TW1jdGZmLTh6aWUxcDVnVzF4RjNZbVJ5ZGZsVjVoMA",
       "source_count": 1,
       "sources": [
-        "Digg"
-      ]
-    },
-    {
-      "title": "Kyiv hit by missiles after Christmas ceasefire, one person killed",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcmQ1UkhrS0JjcmZPT1BYNlJlS2k5QmhucVppMTgweDc3MTVxclFWWDRaV1JpdWZTZ21ycjFhZFBRZnBxUUtJVWlYUFRCOVF3X3IzelozYk9TR1FaY2t2TDhGLW9aZ0liTW1pczhnNDZiMmNlcE4yaGpCbFVxUnJkUnYwR1RmMHl5V2ZxYTJGeVRfWFVhN0YwSGlCX2NlWXBw0gGmAUFVX3lxTE5UOGRZckJZd3hfRWZQaEZTTmFrZmprOFZmeTFCdzFZbldMNER1ZVNWTkFYbThqYVZhZ3AtcFJzNFJtZDNnS0F3WjFCNjNJdXc5d1JYNEZ1cS1CU09ieG1mSGNLd2duakRFM2dUVVNCSFU1emgycWRZX1dfTkRjeTVxZXNTaHRYeGVCYVJWZmhtcFRuTFRmUW5BUGYxUWZNX1UySmNRNXc",
-      "source_count": 1,
-      "sources": [
-        "ThePrint"
+        "CNA"
       ]
     },
     {
@@ -592,6 +578,46 @@
       ]
     },
     {
+      "title": "Ariana Grande & Ricky Alvarez Cozy Up in Sweet Slideshow of New Photos",
+      "url": "https://www.billboard.com/music/music-news/ariana-grande-ricky-alvarez-photo-slideshow-christmas-2026-1236413656/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
+      "title": "Here's Where to Watch 2026 Kennedy Center Honors Online for Free",
+      "url": "https://www.billboard.com/culture/product-recommendations/kennedy-center-honors-2026-watch-cbs-online-free-1236412904/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
+      "title": "Ye Unveils Cinematic Video From Wedding Ceremony With Bianca Censori",
+      "url": "https://www.billboard.com/music/music-news/kanye-west-wedding-video-bianca-censori-1236413642/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
+      "title": "'A Charlie Brown Christmas' and More Soundtracks With the Most Weeks at No. 1 on Billboard's Soundtracks Chart: Full List",
+      "url": "https://www.billboard.com/lists/billboard-top-soundtracks-chart-most-weeks-no-1-full-list/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
+      "title": "Bing Crosby Hits No. 1 on Billboard 200 for First Time Since 1958 With 'Ultimate Christmas'",
+      "url": "https://www.billboard.com/lists/bing-crosby-first-number-one-album-since-1958-billboard-200/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
       "title": "Deadly Stampede Ahead of Tiakola Concert in Cameroon Kills at Least 21",
       "url": "https://www.billboard.com/music/music-news/tiakola-concert-cameroon-stampede-deaths-1236413599/",
       "source_count": 1,
@@ -600,43 +626,12 @@
       ]
     },
     {
-      "title": "Frank Ocean Returns With New Christmas Song, Introduced by Taylor Russell",
-      "url": "https://www.billboard.com/music/rb-hip-hop/frank-ocean-christmas-song-taylor-russell-1236413590/",
-      "source_count": 1,
+      "title": "Is Binge Is Back at Netflix? Bridgerton and Wednesday Follow Retreat From Split Seasons",
+      "url": "https://www.whats-on-netflix.com/news/is-binge-is-back-at-netflix-bridgerton-and-wednesday-follow-retreat-from-split-seasons/",
+      "source_count": 2,
       "sources": [
-        "Billboard"
-      ]
-    },
-    {
-      "title": "Meek Mill Releases DJ Akademiks Diss Track 'AK47'",
-      "url": "https://www.billboard.com/music/rb-hip-hop/meek-mill-dj-akademiks-ak47-diss-track-1236413583/",
-      "source_count": 1,
-      "sources": [
-        "Billboard"
-      ]
-    },
-    {
-      "title": "Lana Del Rey Teases New Ballad, Says There's More to Come on New Year's Eve",
-      "url": "https://www.billboard.com/music/music-news/lana-del-rey-new-song-teaser-christmas-new-years-eve-2026-1236413568/",
-      "source_count": 1,
-      "sources": [
-        "Billboard"
-      ]
-    },
-    {
-      "title": "Ye Teases 'Wedding Film' With Bianca Censori After Star-Studded Celebration",
-      "url": "https://www.billboard.com/music/music-news/kanye-west-wedding-film-bianca-censori-1236413562/",
-      "source_count": 1,
-      "sources": [
-        "Billboard"
-      ]
-    },
-    {
-      "title": "Doja Cat Drops Surprise 'GIRLJUNK MIXTAPE' With Unreleased Songs: Stream it Here",
-      "url": "https://www.billboard.com/music/rb-hip-hop/doja-cat-girljunk-mixtape-stream-1236413557/",
-      "source_count": 1,
-      "sources": [
-        "Billboard"
+        "What's on Netflix",
+        "What's on Netflix"
       ]
     },
     {
@@ -650,14 +645,6 @@
     {
       "title": "Netflix Teases 20 Returning Shows for 2027 in New NFL Christmas Gameday Spot",
       "url": "https://www.whats-on-netflix.com/news/netflix-teases-20-returning-shows-for-2027-in-new-nfl-christmas-gameday-spot/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "Bridgerton Season 5 Sets Netflix Release Date & First Looks; Moving Back to Binge Model",
-      "url": "https://www.whats-on-netflix.com/news/bridgerton-season-5-netflix-release-date-binge-model/",
       "source_count": 1,
       "sources": [
         "What's on Netflix"
@@ -680,61 +667,53 @@
       ]
     },
     {
-      "title": "'Man on Fire' Canceled at Netflix; Won't Return for Season 2",
-      "url": "https://www.whats-on-netflix.com/news/man-on-fire-season-2-canceled-netflix/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "5 Essential 'X-Files' Episodes to Watch Before the Sci-Fi Classic Leaves Pluto TV",
-      "url": "https://www.polygon.com/best-x-files-episodes-leaving-pluto-tv/",
+      "title": "Sylvester Stallone's Rocky Biopic Just Vanished From Most Theaters - Here's Where to Watch It At Home",
+      "url": "https://www.polygon.com/sylvester-stallones-rocky-biopic-just-vanished-from-most-theaters-heres-where-to-watch-it-at-home/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "2026's Big Hidden Gem RPG Stole From a Legendary Unreleased Game",
-      "url": "https://www.polygon.com/earthbound-mother-like-rpg-hermit-pig/",
+      "title": "A24's R-Rated Florida Crime Thriller Is Basically GTA 6, and It's Free to Stream",
+      "url": "https://www.polygon.com/spring-breakers-gta-6-a24-free-pluto-tv/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Jumanji And Angry Birds Can't Dethrone Avengers: Doomsday At The Christmas Weekend Box Office",
-      "url": "https://www.polygon.com/avengers-doomsday-jumanji-angry-birds-christmas-box-office/",
+      "title": "'Avengers: Doomsday' Is Marvel's Most Devastating Movie if You're a Parent",
+      "url": "https://www.polygon.com/avengers-doomsday-sad-dad-cinema/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Batgirl's Canceled Movie Villain Is Getting a Second Chance - And It's Not Where You'd Expect",
-      "url": "https://www.polygon.com/batgirl-firefly-comic-return/",
+      "title": "Turns Out People Really Did Want a Sexier Wuthering Heights - It's Officially One of the Biggest Movies of 2026",
+      "url": "https://www.polygon.com/wuthering-heights-margot-robbie-jacob-elordi-imdb-most-popular-movies-2026/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "5 Animated Sci-Fi Thrillers That Are 10/10 Masterpieces",
-      "url": "https://www.polygon.com/best-animated-sci-fi-thrillers-anime-masterpieces/",
+      "title": "Fortnite's Final Fantasy 7 Remake Collab Is Packed with Skins, Insider Says",
+      "url": "https://www.polygon.com/fortnite-final-fantasy-7-ff7-remake-collab-january-2027/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "8 Most Entertaining Sci-Fi Books of the 21st Century That Are Impossible to Put Down",
-      "url": "https://www.polygon.com/most-fun-best-sci-fi-books-21st-century-so-far/",
+      "title": "The 8 Best Cozy Games for People with Real-Life Schedules",
+      "url": "https://www.polygon.com/best-cozy-games-real-life-schedules/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     }
   ],
-  "summary": "Verified intelligence gathered across 91 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 88 deduplicated editorial clusters."
 }
