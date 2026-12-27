@@ -1,9 +1,51 @@
 {
-  "timestamp": "2026-12-27T12:43:08.326252+00:00",
+  "timestamp": "2026-12-27T18:43:13.238499+00:00",
   "headline_count": 91,
   "headlines": [
     {
-      "title": "Shah Rukh Khan Speaks Out as 'King' Loses Sequence Amid Protests, Legal Notices and Indian Politicians' Attacks",
+      "title": "Emma Watson Earns Master's Degree From Oxford as 'Harry Potter' TV Series Premieres: This Experience 'Was a Dream for Me'",
+      "url": "https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Uncle Nearest Criminal Charges Shock Entertainment Industry Investors and Associates of Couple at Center of Whiskey Brand Scandal",
+      "url": "https://variety.com/2026/biz/news/uncle-nearest-fawn-keith-weaver-charges-fraud-shock-1236984661/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Carrie Fisher Remembered by Daughter Billie Lourd in Emotional Tribute 10 Years After Her Death: 'There Is No Time Limit on Grief'",
+      "url": "https://variety.com/2026/film/news/carrie-fisher-tribute-billie-lourd-10-years-after-death-1236984762/",
+      "source_count": 2,
+      "sources": [
+        "Variety",
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Box Office: 'Avengers: Doomsday' Dominates With $118 Million Over Christmas Weekend, 'Jumanji: Open World' Launches to $56 Million",
+      "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/",
+      "source_count": 2,
+      "sources": [
+        "Variety",
+        "Global Box Office"
+      ]
+    },
+    {
+      "title": "Frank Ocean Surprise-Drops His First New Song in Nearly Seven Years",
+      "url": "https://variety.com/2026/music/news/frank-ocean-surprise-drop-new-song-1236981690/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Shah Rukh Khan's 'King' Cuts Durga Puja Fight Scene After Religious Backlash, but Protests Continue",
       "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/",
       "source_count": 1,
       "sources": [
@@ -11,93 +53,51 @@
       ]
     },
     {
-      "title": "'Mobile Suit Gundam RG Xarx-Zero' Unveils New Cast in Second Trailer as Franchise Convention Plans English-Interpreted Livestreams",
-      "url": "https://variety.com/2026/tv/news/gundam-rg-xarx-zero-trailer-adds-cast-con-stages-stream-live-1236984719/",
+      "title": "Denosh Bennett Dies: 'Making the Band' & 'Hairspray Live!' Performer Was 50",
+      "url": "https://deadline.com/2026/12/denosh-bennett-dies-making-the-band-1237259043/",
       "source_count": 1,
       "sources": [
-        "Variety"
+        "Deadline Hollywood"
       ]
     },
     {
-      "title": "'Harry Potter' Divides Critics: HBO's Series Is Both a Reboot 'Worth Embracing' and an 'Emotionally, Artistically Empty Void' That 'Never Once Justifies Its Existence'",
-      "url": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/",
-      "source_count": 3,
+      "title": "'Artificial' Models A Top Limited Opening, Sold-Out Screenings; 'The Debut' Sings In Wide Release",
+      "url": "https://deadline.com/2026/12/indie-film-box-office-strong-with-artificial-the-debut-1237258979/",
+      "source_count": 1,
       "sources": [
-        "Variety",
-        "The Hollywood Reporter",
+        "Specialty Box Office"
+      ]
+    },
+    {
+      "title": "Deadline's Top 10 Broadway Breakout Performances Of 2026",
+      "url": "https://deadline.com/2026/12/broadway-breakout-performances-2026-1237253659/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "'Terrifier's David Howard Thornton Reacts To Robert Eggers' Criticism With Scathing 'Werwulf' Dig",
+      "url": "https://deadline.com/2026/12/terrifier-david-howard-thornton-reacts-robert-eggers-criticism-1237258994/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Hilary Swank Welcomes Third Baby at 52",
+      "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/hilary-swank-gives-birth-baby-52-1236786104/",
+      "source_count": 1,
+      "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Jamie Dornan Had Dinner With Robert Pattinson Before 'Fifty Shades of Grey' Was Released and Asked Him: 'Why Didn't You Just Do It?'",
-      "url": "https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634/",
+      "title": "'Jumanji' Devours Second-Best Franchise Opening With $56M as 'Doomsday' Hits $1.5B Globally",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/",
       "source_count": 1,
       "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Elizabeth Debicki on Slapping Brad Pitt in 'The Further Mis-Adventures of Cliff Booth,' the NSFW Moment She Improvised and Bonding With David Fincher Over '70s Cinema Heroines",
-      "url": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Doja Cat Drops Surprise 'Girljunk Mixtape' Featuring Leaks and Unreleased Tracks",
-      "url": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Robert Eggers Says His & Willem Dafoe's 'A Christmas Carol' Was Shelved Because Ti West & Johnny Depp \"Beat Us To It\"",
-      "url": "https://deadline.com/2026/12/robert-eggers-willem-dafoe-christmas-carol-shelved-ti-west-johnny-depp-1237258945/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "'Harry Potter' Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
-      "url": "https://deadline.com/2026/12/harry-potter-voldemort-hand-actor-makeup-process-1237258940/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "'Yellowjackets' Stars Jasmin Savoy Brown & Liv Hewson On Tai & Van's Relationship \"Collapse,\" Coming Out To Molly Ringwald & Covering Up [SPOILER]'s Death",
-      "url": "https://deadline.com/2026/12/yellowjackets-jasmin-savoy-brown-liv-hewson-relationship-collapse-1237258934/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "James Garner's Daughter Praises David Boreanaz's \"Brilliant Job\" With 'Rockford Files' Reboot After \"Helping Him\" Get Into Character",
-      "url": "https://deadline.com/2026/12/james-garner-daughter-praises-david-boreanaz-rockford-files-1237258929/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "J.K. Rowling Sparks Backlash Over Response To Anti-Trans Parody Account",
-      "url": "https://deadline.com/2026/12/jk-rowling-backlash-response-trans-parody-account-1237258919/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "'Yellowjackets' Director Aisha Tyler On The \"Pure Unadulterated Horror\" In Wilderness Origin Scene: \"I Got To Pay Off So Much Of The Lore\"",
-      "url": "https://deadline.com/2026/12/yellowjackets-director-wilderness-origin-pay-off-so-much-lore-1237258913/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
+        "The Hollywood Reporter"
       ]
     },
     {
@@ -117,16 +117,16 @@
       ]
     },
     {
-      "title": "Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: \"The Best Dad in the World\"",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-children-francesca-eastwood-tributes-death-1236784013/",
+      "title": "'Harry Potter' HBO Series Reviews: What Critics Are Saying About the New Adaptation",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-hbo-series-reviews-roundup-critics-1236784074/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "'Jumanji: Open World' Roars to $25M Christmas Opening Day Record as 'Doomsday' Stays on Top",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/",
+      "title": "J.K. Rowling's Family Gives HBO's 'Harry Potter' Series a 10/10: \"This Time, We Did It Right,\" Calls Snape Actor Paapa Essiedu \"Phenomenal\"",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/j-k-rowling-rates-hbo-harry-potter-series-praises-snape-1236784044/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
@@ -167,48 +167,48 @@
       ]
     },
     {
-      "title": "Before Playing Gibbs On NCIS, Mark Harmon Headlined This Forgotten '90s Police Series On NBC",
-      "url": "https://www.tvline.com/2353784/ncis-gibbs-actor-mark-harmon-90s-nbc-police-series-reasonable-doubts/",
+      "title": "The Body's Father Franklin Actor Had A Previous Career In The Spotlight",
+      "url": "https://www.tvline.com/2354247/the-body-father-franklin-actor-nnamdi-asomugha-previous-career-nfl/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "5 Unresolved ER Storylines That Fans Still Obsess Over",
-      "url": "https://www.tvline.com/2346054/er-unresolved-storylines/",
+      "title": "15 Best Friends Guest Stars, Ranked",
+      "url": "https://www.tvline.com/2356762/best-friends-guest-stars-ranked/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "After Star Trek, William Shatner Briefly Starred In A '70s Western Spy Series",
-      "url": "https://www.tvline.com/2343675/william-shatner-70s-western-spy-series-after-star-trek-barbary-coast/",
+      "title": "Yep, You Did Hear Hedwig's Theme In Harry Potter's Premiere Episodes",
+      "url": "https://www.tvline.com/2356989/harry-potter-hbo-tv-series-hedwig-theme-explained-director/",
+      "source_count": 1,
+      "sources": [
+        "Here's Why"
+      ]
+    },
+    {
+      "title": "Beloved '60s Sitcom Mister Ed Was Part Of A Bigger Television Universe",
+      "url": "https://www.tvline.com/2354189/beloved-60s-sitcom-mister-ed-part-television-universe-the-beverly-hillbillies/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Quote Of The Day By Tom Selleck On Dancing With Princess Diana: 'I Just Remember Apologizing That I Never...'",
-      "url": "https://www.tvline.com/2354527/quote-of-the-day-tom-selleck-dancing-princess-diana/",
+      "title": "Marshals Villain Brett Cullen Starred In A Forgotten Civil War Era Drama Series",
+      "url": "https://www.tvline.com/2354076/marshals-brett-cullen-star-forgotten-civil-war-era-drama-series-legacy/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "What To Watch Sunday: Animal Control And Fox 'Toons Finales, Kennedy Center Honors, And More",
-      "url": "https://www.tvline.com/2355187/what-to-watch-december-27-2026-tv-shows-movies-streaming/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "The '90s Iron Man Series That Perfectly Captured Tony Stark Before The MCU",
-      "url": "https://www.tvline.com/2345771/iron-man-90s-tv-series-tony-stark-before-mcu/",
+      "title": "Why Petunia Dursley From HBO's Harry Potter Looks So Familiar",
+      "url": "https://www.tvline.com/2339140/petunia-dursley-harry-potter-hbo-series-actor-bel-powley/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -407,48 +407,48 @@
       ]
     },
     {
-      "title": "PC Gamer Hardware Awards: The best gaming keyboard of 2026 is... the Wooting 60HE v2",
-      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2/",
+      "title": "Doja Cat has spoken: 'Square Enix your website is so garbage'",
+      "url": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
-      "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
+      "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
+      "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
-      "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+      "title": "I have a crush on Nivalis Nights and all the saucy, sarcastic, fascinating folks who live there",
+      "url": "https://www.pcgamer.com/games/life-sim/i-have-a-crush-on-nivalis-nights-and-all-the-saucy-sarcastic-fascinating-folks-who-live-there/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
-      "url": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
+      "title": "PC Gamer crafting menace Andrea Shearon's top 10 games of 2026",
+      "url": "https://www.pcgamer.com/games/pc-gamer-crafting-menace-andrea-shearons-top-10-games-of-2026/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
-      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
+      "title": "Games are better when they don't worry whether you'll see everything",
+      "url": "https://www.pcgamer.com/games/games-are-better-when-they-dont-worry-whether-youll-see-everything/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
       ]
     },
     {
-      "title": "PC Gamer FPS expert Morgan Park's top 10 games of the year",
-      "url": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
+      "title": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
+      "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
       "source_count": 1,
       "sources": [
         "PC Gamer"
@@ -464,16 +464,24 @@
       ]
     },
     {
-      "title": "Russia says it struck cargo vessel near Ukraine's Odesa, World News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQVk2bGFWRC1kR3NvYkRwWnVCRjVlay1KYkxXRE9sd0J0TmpNZGxRMkxkWHhCSXBLMUhBZGxFUXdvMXotWnhuU2NqQ2xwZWZKQnh6TjdvemhKMEVPNFZhZnpQQ1NfdzU1NHpxbjhTSWQ5Y0gwWWRXb0pWekhVSHJJM2RMUURHUl9MbER3Mw",
+      "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers' access",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTWx1WjB2RV9RV3E2LVRvS2VmLVpOVEVKc3lxTy1TUE5FT1QtX21oVzF5elNxWFoyZ0d4UEdiYVFnOVc1QkphRlJCZVdhMGN4d29GZ0JIMkxhdk9Ib2N6VGtyTzFSNTVSOE0yczFWMUJ4TW1jdGZmLTh6aWUxcDVnVzF4RjNZbVJ5ZGZsVjVoMA",
+      "source_count": 1,
+      "sources": [
+        "CNA"
+      ]
+    },
+    {
+      "title": "Maldives reassures tourists over Christmas, New Year celebrations after ban drew criticism, Asia News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUU1jbEJsMzJOcVNPZFp2ZWVkdzlJc0xMODdQSE1Tb2ZxTDhuTUxPdlJtTVpUc2xLX21sR1lZMHRVdlpCRlMxNnBqYmh0b2M2WXR4N3A3NWFLR2tJQXltWGQ3Zk1WeXJPaGlvR3FjWU9ENi1PMUE0QjQzYy05OWlsTUJuYWNzLTM2MmZVNWY2SWpNRGgzRDZUVzFoNVI2Y0ljUHNteHVyWTNlTHBnaEE",
       "source_count": 1,
       "sources": [
         "AsiaOne.com"
       ]
     },
     {
-      "title": "U.S. says China trade truce extended to July. Don't call it chip peace.",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5TZm8tVHh1QkhsbTkxZ1I4c3VtMkNWUld4V0xMMWpzeVVLbGlTczA1YjdWU19aMldyYkZpekQwdnRDMDhy",
+      "title": "Nasscom wants Trump's offshoring review to count the gains, too",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YZE9ObFpyaXgzZFNPSDFoeVhrXzZOeGZ2cUdHU2YyQzFmNFBrMzV3UFhMUE5QTW1wWnkzaHRNT2hBWkFmRDVNUnhPWG1xamxWRkE",
       "source_count": 1,
       "sources": [
         "Digg"
@@ -488,11 +496,19 @@
       ]
     },
     {
-      "title": "Maldives reassures tourists over Christmas, New Year celebrations after ban drew criticism, Asia News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUU1jbEJsMzJOcVNPZFp2ZWVkdzlJc0xMODdQSE1Tb2ZxTDhuTUxPdlJtTVpUc2xLX21sR1lZMHRVdlpCRlMxNnBqYmh0b2M2WXR4N3A3NWFLR2tJQXltWGQ3Zk1WeXJPaGlvR3FjWU9ENi1PMUE0QjQzYy05OWlsTUJuYWNzLTM2MmZVNWY2SWpNRGgzRDZUVzFoNVI2Y0ljUHNteHVyWTNlTHBnaEE",
+      "title": "Box Office: 'Artificial' Generates the Third-Highest Per-Screen Average of 2026 in Limited Release",
+      "url": "https://www.indiewire.com/news/box-office/box-office-artificial-scores-per-screen-average-2026-1235239489/",
       "source_count": 1,
       "sources": [
-        "AsiaOne.com"
+        "IndieWire"
+      ]
+    },
+    {
+      "title": "Box Office: 'Werwulf' Earns Impressive $20 Million Opening, Solidifying Robert Eggers as King of Christmas Counter-Programming",
+      "url": "https://www.indiewire.com/news/box-office/werwulf-box-office-werwulf-robert-eggers-earns-20-million-1235239486/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
       ]
     },
     {
@@ -528,19 +544,11 @@
       ]
     },
     {
-      "title": "How Far Will 'Avengers: Doomsday' Drop at the Christmas Box Office?",
-      "url": "https://www.indiewire.com/features/podcast/how-far-will-avengers-doomsday-drop-christmas-box-office-1235239451/",
+      "title": "Nancy Guthrie's Daughter Criticizes 'Relentless' Conspiracy Theorists in First Interview",
+      "url": "https://www.rollingstone.com/culture/culture-news/nancy-guthrie-daughter-conspiracy-theorists-first-interview-1235683640/",
       "source_count": 1,
       "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "'Harry Potter' Review: HBO's Sluggish Adaptation Is the Content Makeover This Worn-Out Franchise Deserves",
-      "url": "https://www.indiewire.com/criticism/shows/harry-potter-review-hbo-series-d-rating-1235238722/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
+        "Rolling Stone Culture"
       ]
     },
     {
@@ -584,11 +592,19 @@
       ]
     },
     {
-      "title": "Clavicular Pleads Not Guilty to Raping 17-Year-Old Girl",
-      "url": "https://www.rollingstone.com/culture/culture-news/clavicular-pleads-not-guilty-two-counts-rape-1235680707/",
+      "title": "Deadly Stampede Ahead of Tiakola Concert in Cameroon Kills at Least 21",
+      "url": "https://www.billboard.com/music/music-news/tiakola-concert-cameroon-stampede-deaths-1236413599/",
       "source_count": 1,
       "sources": [
-        "Rolling Stone Culture"
+        "Billboard"
+      ]
+    },
+    {
+      "title": "Frank Ocean Returns With New Christmas Song, Introduced by Taylor Russell",
+      "url": "https://www.billboard.com/music/rb-hip-hop/frank-ocean-christmas-song-taylor-russell-1236413590/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
       ]
     },
     {
@@ -618,22 +634,6 @@
     {
       "title": "Doja Cat Drops Surprise 'GIRLJUNK MIXTAPE' With Unreleased Songs: Stream it Here",
       "url": "https://www.billboard.com/music/rb-hip-hop/doja-cat-girljunk-mixtape-stream-1236413557/",
-      "source_count": 1,
-      "sources": [
-        "Billboard"
-      ]
-    },
-    {
-      "title": "North Carolina vs. Illinois Livestream: How to Watch the Duke's Mayo Bowl Streaming Online Free",
-      "url": "https://www.billboard.com/culture/product-recommendations/north-carolina-illinois-stream-dukes-mayo-bowl-online-free-1236413542/",
-      "source_count": 1,
-      "sources": [
-        "Billboard"
-      ]
-    },
-    {
-      "title": "Mariah Carey Says 'All I Want for Christmas Is You' Is Her Favorite Holiday Song: 'Changed My Life'",
-      "url": "https://www.billboard.com/music/pop/mariah-carey-all-i-want-for-christmas-is-you-favorite-song-1236413544/",
       "source_count": 1,
       "sources": [
         "Billboard"
@@ -688,48 +688,48 @@
       ]
     },
     {
-      "title": "The Best Video Game Music of 2026, Ranked",
-      "url": "https://www.polygon.com/best-video-game-music-2026/",
+      "title": "5 Essential 'X-Files' Episodes to Watch Before the Sci-Fi Classic Leaves Pluto TV",
+      "url": "https://www.polygon.com/best-x-files-episodes-leaving-pluto-tv/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "26 Years Ago, One Brutal Action Thriller Changed Movies and Video Games Forever",
-      "url": "https://www.polygon.com/battle-royale-action-movie-fortnite-free-on-tubi/",
+      "title": "2026's Big Hidden Gem RPG Stole From a Legendary Unreleased Game",
+      "url": "https://www.polygon.com/earthbound-mother-like-rpg-hermit-pig/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "10 Stephen King Books That Are Page-Turners From Start to Finish",
-      "url": "https://www.polygon.com/stephen-king-books-page-turners/",
+      "title": "Jumanji And Angry Birds Can't Dethrone Avengers: Doomsday At The Christmas Weekend Box Office",
+      "url": "https://www.polygon.com/avengers-doomsday-jumanji-angry-birds-christmas-box-office/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "The 10 Best Sci-Fi Movies Not Set in Space, Ranked",
-      "url": "https://www.polygon.com/best-sci-fi-movies-not-set-in-space-ranked/",
+      "title": "Batgirl's Canceled Movie Villain Is Getting a Second Chance - And It's Not Where You'd Expect",
+      "url": "https://www.polygon.com/batgirl-firefly-comic-return/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "'Calvin and Hobbes' Best Bully Quote Is Still Among the Wisest in Comic Strip History",
-      "url": "https://www.polygon.com/calvin-and-hobbes-moe-best-quote-most-clever/",
+      "title": "5 Animated Sci-Fi Thrillers That Are 10/10 Masterpieces",
+      "url": "https://www.polygon.com/best-animated-sci-fi-thrillers-anime-masterpieces/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "James McAvoy's 117-Minute Supervillain Origin Story Is Officially Leaving Netflix",
-      "url": "https://www.polygon.com/split-james-mcavoy-leaving-netflix-january-2027/",
+      "title": "8 Most Entertaining Sci-Fi Books of the 21st Century That Are Impossible to Put Down",
+      "url": "https://www.polygon.com/most-fun-best-sci-fi-books-21st-century-so-far/",
       "source_count": 1,
       "sources": [
         "Polygon"
