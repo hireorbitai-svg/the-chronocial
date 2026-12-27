@@ -1,7 +1,23 @@
 {
-  "timestamp": "2026-12-27T04:30:56.936504+00:00",
-  "headline_count": 93,
+  "timestamp": "2026-12-27T12:43:08.326252+00:00",
+  "headline_count": 91,
   "headlines": [
+    {
+      "title": "Shah Rukh Khan Speaks Out as 'King' Loses Sequence Amid Protests, Legal Notices and Indian Politicians' Attacks",
+      "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "'Mobile Suit Gundam RG Xarx-Zero' Unveils New Cast in Second Trailer as Franchise Convention Plans English-Interpreted Livestreams",
+      "url": "https://variety.com/2026/tv/news/gundam-rg-xarx-zero-trailer-adds-cast-con-stages-stream-live-1236984719/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
     {
       "title": "'Harry Potter' Divides Critics: HBO's Series Is Both a Reboot 'Worth Embracing' and an 'Emotionally, Artistically Empty Void' That 'Never Once Justifies Its Existence'",
       "url": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/",
@@ -37,19 +53,11 @@
       ]
     },
     {
-      "title": "J.K. Rowling Praises Paapa Essiedu for 'Perfectly' Embodying Severus Snape and Defends His 'Harry Potter' Casting: I Only 'Created the Character… but What Do I Know?'",
-      "url": "https://variety.com/2026/tv/news/j-k-rowling-praises-pappa-essiedu-snape-harry-potter-1236984567/",
+      "title": "Robert Eggers Says His & Willem Dafoe's 'A Christmas Carol' Was Shelved Because Ti West & Johnny Depp \"Beat Us To It\"",
+      "url": "https://deadline.com/2026/12/robert-eggers-willem-dafoe-christmas-carol-shelved-ti-west-johnny-depp-1237258945/",
       "source_count": 1,
       "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "'Werwulf' Composer on Using Medieval Instruments to Create an 'Otherworldly' Sound and Re-Teaming With Robert Eggers on 'Romeo & Juliet': 'It's Night and Day'",
-      "url": "https://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
+        "Deadline Hollywood"
       ]
     },
     {
@@ -77,7 +85,7 @@
       ]
     },
     {
-      "title": "J.K. Rowling Sparks Backlash Over Response To Trans Parody Account",
+      "title": "J.K. Rowling Sparks Backlash Over Response To Anti-Trans Parody Account",
       "url": "https://deadline.com/2026/12/jk-rowling-backlash-response-trans-parody-account-1237258919/",
       "source_count": 1,
       "sources": [
@@ -87,14 +95,6 @@
     {
       "title": "'Yellowjackets' Director Aisha Tyler On The \"Pure Unadulterated Horror\" In Wilderness Origin Scene: \"I Got To Pay Off So Much Of The Lore\"",
       "url": "https://deadline.com/2026/12/yellowjackets-director-wilderness-origin-pay-off-so-much-lore-1237258913/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Olivia Rodrigo Ruled The U.S. Album Chart Like No One Else In 2026",
-      "url": "https://deadline.com/2026/12/olivia-rodrigo-album-most-weeks-no-1-2026-1237258897/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
@@ -133,6 +133,16 @@
       ]
     },
     {
+      "title": "Salman Khan unveils powerful Monster Title Glimpse on his birthday; confirms May 27, 2027 release date",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/salman-khan-unveils-powerful-monster-title-glimpse-on-his-birthday-confirms-may-27-2027-release-date/",
+      "source_count": 3,
+      "sources": [
+        "Bollywood Hungama",
+        "Bollywood Hungama",
+        "Bollywood Hungama"
+      ]
+    },
+    {
       "title": "All India Box Office - 26 December: Saturday collections drop 12% to Rs. 80.84 crores despite Christmas weekend; King falls 22%, Avengers declines 14%, Eetha grows",
       "url": "https://www.bollywoodhungama.com/news/bollywood/all-india-box-office-26-december-saturday-collections-drop-12-to-rs-80-84-crores-despite-christmas-weekend-king-falls-22-avengers-declines-14-eetha-grows/",
       "source_count": 1,
@@ -143,9 +153,8 @@
     {
       "title": "Shah Rukh Khan BREAKS SILENCE on controversial Durga Puja scene in King: \"If any part of it has hurt anyone, that matters to us more than anything else\"",
       "url": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-breaks-silence-on-controversial-durga-puja-scene-in-king-if-any-part-of-it-has-hurt-anyone-that-matters-to-us-more-than-anything-else/",
-      "source_count": 2,
+      "source_count": 1,
       "sources": [
-        "Bollywood Hungama",
         "Bollywood Hungama"
       ]
     },
@@ -158,64 +167,48 @@
       ]
     },
     {
-      "title": "Birthday Special: Salman Khan's SVC63 to unveil its title glimpse on December 27, makers also set to announce release date",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/birthday-special-salman-khans-svc63-to-unveil-its-title-glimpse-on-december-27-makers-also-set-to-announce-release-date/",
+      "title": "Before Playing Gibbs On NCIS, Mark Harmon Headlined This Forgotten '90s Police Series On NBC",
+      "url": "https://www.tvline.com/2353784/ncis-gibbs-actor-mark-harmon-90s-nbc-police-series-reasonable-doubts/",
       "source_count": 1,
       "sources": [
-        "Bollywood Hungama"
+        "TVLine"
       ]
     },
     {
-      "title": "Salman Khan's Monster is 85% complete; actor has just 10 days of shoot left, film to wrap by January-end 2027",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/salman-khans-monster-is-85-complete-actor-has-just-10-days-of-shoot-left-film-to-wrap-by-january-end-2027/",
+      "title": "5 Unresolved ER Storylines That Fans Still Obsess Over",
+      "url": "https://www.tvline.com/2346054/er-unresolved-storylines/",
       "source_count": 1,
       "sources": [
-        "Bollywood Hungama"
+        "TVLine"
+      ]
+    },
+    {
+      "title": "After Star Trek, William Shatner Briefly Starred In A '70s Western Spy Series",
+      "url": "https://www.tvline.com/2343675/william-shatner-70s-western-spy-series-after-star-trek-barbary-coast/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
+      ]
+    },
+    {
+      "title": "Quote Of The Day By Tom Selleck On Dancing With Princess Diana: 'I Just Remember Apologizing That I Never...'",
+      "url": "https://www.tvline.com/2354527/quote-of-the-day-tom-selleck-dancing-princess-diana/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
+      ]
+    },
+    {
+      "title": "What To Watch Sunday: Animal Control And Fox 'Toons Finales, Kennedy Center Honors, And More",
+      "url": "https://www.tvline.com/2355187/what-to-watch-december-27-2026-tv-shows-movies-streaming/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
       ]
     },
     {
       "title": "The '90s Iron Man Series That Perfectly Captured Tony Stark Before The MCU",
       "url": "https://www.tvline.com/2345771/iron-man-90s-tv-series-tony-stark-before-mcu/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "15 Most Underrated '90s Sitcoms, Ranked",
-      "url": "https://www.tvline.com/2356757/most-underrated-90s-sitcoms-ranked/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "Fifty Shades Star Jamie Dornan's First TV Role Was An Iconic Disney Character",
-      "url": "https://www.tvline.com/2353776/fifty-shades-jamie-dornan-tv-role-iconic-disney-character-one-upon-a-time/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "The 5 Biggest Changes ABC's Will Trent Makes To Karin Slaughter's Novels",
-      "url": "https://www.tvline.com/2353775/biggest-changes-abc-will-trent-karin-slaughter-novels/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "Roseanne Barr Threatened To Quit Her Own Sitcom After One Episode",
-      "url": "https://www.tvline.com/2352905/roseanne-barr-threaten-quit-sitcom-one-episode/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "Ice Cube's Classic '90s Comedy Movie Got An Animated Spin-Off Series That Lasted Just Eight Episodes",
-      "url": "https://www.tvline.com/2353773/ice-cube-90s-movie-animated-spin-off-series-friday/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -414,6 +407,14 @@
       ]
     },
     {
+      "title": "PC Gamer Hardware Awards: The best gaming keyboard of 2026 is... the Wooting 60HE v2",
+      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
       "title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
       "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
       "source_count": 1,
@@ -454,24 +455,17 @@
       ]
     },
     {
-      "title": "The Razer Wolverine V4 Pro is the best thing I've tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot",
-      "url": "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot/",
-      "source_count": 1,
+      "title": "Vessel was struck at Yemen's port, military sources say",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdkVmLUVYSC1tXzE2N0lNdGVBbXlKbW9JQlJEcUxnRm0wUVYzTGYxSXltMlNaUEg1Mnh3UUtFVTA2X2w1NlBzX0xiN19jdUJ3Ym5NaXRPY2JyUjZfS3B5NTBtQXp6SktURFpPWkNOVjNUejNPTTZmRkhRZllEbnczcTBrUWkzMUJBNTM4SUo0T29jZ1JwQW9XS2pwV3VTQkRjclA3UUhn",
+      "source_count": 2,
       "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
-      "title": "Kyiv hit by missiles after Christmas ceasefire, one person killed",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcmQ1UkhrS0JjcmZPT1BYNlJlS2k5QmhucVppMTgweDc3MTVxclFWWDRaV1JpdWZTZ21ycjFhZFBRZnBxUUtJVWlYUFRCOVF3X3IzelozYk9TR1FaY2t2TDhGLW9aZ0liTW1pczhnNDZiMmNlcE4yaGpCbFVxUnJkUnYwR1RmMHl5V2ZxYTJGeVRfWFVhN0YwSGlCX2NlWXBw0gGmAUFVX3lxTE5UOGRZckJZd3hfRWZQaEZTTmFrZmprOFZmeTFCdzFZbldMNER1ZVNWTkFYbThqYVZhZ3AtcFJzNFJtZDNnS0F3WjFCNjNJdXc5d1JYNEZ1cS1CU09ieG1mSGNLd2duakRFM2dUVVNCSFU1emgycWRZX1dfTkRjeTVxZXNTaHRYeGVCYVJWZmhtcFRuTFRmUW5BUGYxUWZNX1UySmNRNXc",
-      "source_count": 1,
-      "sources": [
+        "Denver Gazette",
         "ThePrint"
       ]
     },
     {
-      "title": "Maldives reassures tourists over Christmas celebrations after ban drew criticism, Asia News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUU1jbEJsMzJOcVNPZFp2ZWVkdzlJc0xMODdQSE1Tb2ZxTDhuTUxPdlJtTVpUc2xLX21sR1lZMHRVdlpCRlMxNnBqYmh0b2M2WXR4N3A3NWFLR2tJQXltWGQ3Zk1WeXJPaGlvR3FjWU9ENi1PMUE0QjQzYy05OWlsTUJuYWNzLTM2MmZVNWY2SWpNRGgzRDZUVzFoNVI2Y0ljUHNteHVyWTNlTHBnaEE",
+      "title": "Russia says it struck cargo vessel near Ukraine's Odesa, World News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQVk2bGFWRC1kR3NvYkRwWnVCRjVlay1KYkxXRE9sd0J0TmpNZGxRMkxkWHhCSXBLMUhBZGxFUXdvMXotWnhuU2NqQ2xwZWZKQnh6TjdvemhKMEVPNFZhZnpQQ1NfdzU1NHpxbjhTSWQ5Y0gwWWRXb0pWekhVSHJJM2RMUURHUl9MbER3Mw",
       "source_count": 1,
       "sources": [
         "AsiaOne.com"
@@ -486,24 +480,16 @@
       ]
     },
     {
-      "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1BiYlRFbkdLZXN0RU4wa2MtczFfUzhYTkVFdzlpUlpkZ0M2T2ZSMThQSTAzM0VMQWFmRGVzQlRMeE95SWJwc1pCY0lPTGdCTW1CdTBoT3BLWDh0dmdKdUV0Vkx3RmxRa2tDMmNfOXVKbHZlUmIyS1lKNUZXdFdzSTBheHk0RUJ1V2dzMUU2d1dCMUtxYl8wb1NVRTBzZjVFelFsTNIBqgFBVV95cUxNQk9PQXBQR0RodC1Lc1F3MDFfZmZUZE1NVFZQVjd2WExQR0lOemNvQXVqSWFvc2lLRm9GdzR6YjBTcFBDQ3FLYk1uWlBxc0dWbUdsVGhFenFTWVlzSUlSOVVESl9BVUMtTVRZOHh1bjNzdGFYVkFSSHlYTnE0TmFEQ3d2TU40cVQ0clN1T0JNS215MGhzM2lvQk1XX0VJaWFOUWlWNFBERUQ0dw",
+      "title": "Kyiv hit by missiles after Christmas ceasefire, one person killed",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcmQ1UkhrS0JjcmZPT1BYNlJlS2k5QmhucVppMTgweDc3MTVxclFWWDRaV1JpdWZTZ21ycjFhZFBRZnBxUUtJVWlYUFRCOVF3X3IzelozYk9TR1FaY2t2TDhGLW9aZ0liTW1pczhnNDZiMmNlcE4yaGpCbFVxUnJkUnYwR1RmMHl5V2ZxYTJGeVRfWFVhN0YwSGlCX2NlWXBw0gGmAUFVX3lxTE5UOGRZckJZd3hfRWZQaEZTTmFrZmprOFZmeTFCdzFZbldMNER1ZVNWTkFYbThqYVZhZ3AtcFJzNFJtZDNnS0F3WjFCNjNJdXc5d1JYNEZ1cS1CU09ieG1mSGNLd2duakRFM2dUVVNCSFU1emgycWRZX1dfTkRjeTVxZXNTaHRYeGVCYVJWZmhtcFRuTFRmUW5BUGYxUWZNX1UySmNRNXc",
       "source_count": 1,
       "sources": [
         "ThePrint"
       ]
     },
     {
-      "title": "Reuters: IMF approves about $1.6 billion for Ukraine but warns further debt restructuring is needed",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLcGVxZWM1Sm8xc3FpaTB6X2JJTnZVeWVWRVFWYVhsRmpBREkwYkRGVWpsTkNNQk1FYkZyVXQzaFc5WWJhdm5pQ0RpN3JKdmYyOGc",
-      "source_count": 1,
-      "sources": [
-        "Digg"
-      ]
-    },
-    {
-      "title": "Indonesia denies planning to buy S-400 air defence from Turkey, Asia News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2pEckdvdUxfalU4SFhYdVktQXVlM0l0anYyYUVZdHpyTHg1Z3pmdFpEU29hZzFHYk5yVnozbEU0RkdnQU1EZEpMNlF6MjVLdzUyMVpmSG5TOHZvYnBfeU1yVVppR0FpNTBVY3MtQzk0eWd6WktyRm52ME9JLWhXZ1Q2bjd1dVhEY3A0",
+      "title": "Maldives reassures tourists over Christmas, New Year celebrations after ban drew criticism, Asia News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUU1jbEJsMzJOcVNPZFp2ZWVkdzlJc0xMODdQSE1Tb2ZxTDhuTUxPdlJtTVpUc2xLX21sR1lZMHRVdlpCRlMxNnBqYmh0b2M2WXR4N3A3NWFLR2tJQXltWGQ3Zk1WeXJPaGlvR3FjWU9ENi1PMUE0QjQzYy05OWlsTUJuYWNzLTM2MmZVNWY2SWpNRGgzRDZUVzFoNVI2Y0ljUHNteHVyWTNlTHBnaEE",
       "source_count": 1,
       "sources": [
         "AsiaOne.com"
@@ -606,6 +592,14 @@
       ]
     },
     {
+      "title": "Meek Mill Releases DJ Akademiks Diss Track 'AK47'",
+      "url": "https://www.billboard.com/music/rb-hip-hop/meek-mill-dj-akademiks-ak47-diss-track-1236413583/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
       "title": "Lana Del Rey Teases New Ballad, Says There's More to Come on New Year's Eve",
       "url": "https://www.billboard.com/music/music-news/lana-del-rey-new-song-teaser-christmas-new-years-eve-2026-1236413568/",
       "source_count": 1,
@@ -640,14 +634,6 @@
     {
       "title": "Mariah Carey Says 'All I Want for Christmas Is You' Is Her Favorite Holiday Song: 'Changed My Life'",
       "url": "https://www.billboard.com/music/pop/mariah-carey-all-i-want-for-christmas-is-you-favorite-song-1236413544/",
-      "source_count": 1,
-      "sources": [
-        "Billboard"
-      ]
-    },
-    {
-      "title": "Wham!'s 'Last Christmas' is U.K.'s Christmas No. 1 Single for Record Third Time",
-      "url": "https://www.billboard.com/music/chart-beat/wham-uk-christmas-number-one-last-christmas-chart-1236413537/",
       "source_count": 1,
       "sources": [
         "Billboard"
@@ -702,53 +688,53 @@
       ]
     },
     {
-      "title": "3 Elite Movies To Watch on Netflix This Weekend",
-      "url": "https://www.polygon.com/elite-movies-watch-netflix-weekend/",
+      "title": "The Best Video Game Music of 2026, Ranked",
+      "url": "https://www.polygon.com/best-video-game-music-2026/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Netflix Officially Confirms New Twilight Series for Two Seasons",
-      "url": "https://www.polygon.com/twilight-netflix-new-series-midnight-sun/",
+      "title": "26 Years Ago, One Brutal Action Thriller Changed Movies and Video Games Forever",
+      "url": "https://www.polygon.com/battle-royale-action-movie-fortnite-free-on-tubi/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "11 Ways Star Wars Proved It's Far From Dead in 2026",
-      "url": "https://www.polygon.com/star-wars-2026-best-movies-shows-books-series/",
+      "title": "10 Stephen King Books That Are Page-Turners From Start to Finish",
+      "url": "https://www.polygon.com/stephen-king-books-page-turners/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Forget New Releases, Nicolas Cage's Crime Thriller Is Winning Netflix Right Now",
-      "url": "https://www.polygon.com/nicolas-cage-the-retirement-plan-netflix-success/",
+      "title": "The 10 Best Sci-Fi Movies Not Set in Space, Ranked",
+      "url": "https://www.polygon.com/best-sci-fi-movies-not-set-in-space-ranked/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "'Avengers: Doomsday' Directors Reveal Why Female X-Men Took a Backseat Against Doom",
-      "url": "https://www.polygon.com/avengers-doomsday-director-on-female-x-men/",
+      "title": "'Calvin and Hobbes' Best Bully Quote Is Still Among the Wisest in Comic Strip History",
+      "url": "https://www.polygon.com/calvin-and-hobbes-moe-best-quote-most-clever/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Batman's New Movie Makes a (Very) R-Rated Change from the Comics",
-      "url": "https://www.polygon.com/batman-knightquest-jim-krieg-interview-bane/",
+      "title": "James McAvoy's 117-Minute Supervillain Origin Story Is Officially Leaving Netflix",
+      "url": "https://www.polygon.com/split-james-mcavoy-leaving-netflix-january-2027/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     }
   ],
-  "summary": "Verified intelligence gathered across 93 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 91 deduplicated editorial clusters."
 }
