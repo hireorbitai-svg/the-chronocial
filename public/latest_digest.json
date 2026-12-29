@@ -1,50 +1,26 @@
 {
-  "timestamp": "2026-12-29T17:44:05.173672+00:00",
-  "headline_count": 91,
+  "timestamp": "2026-12-29T23:08:33.110828+00:00",
+  "headline_count": 90,
   "headlines": [
     {
-      "title": "The Necessary Foundation Opens Applications for Inaugural LGBTQ+ Filmmaker Grants (EXCLUSIVE)",
-      "url": "https://variety.com/2026/film/news/necessary-foundation-applications-lgbtq-filmmaker-grants-1236985316/",
+      "title": "Journey's Neal Schon and Jonathan Cain Say They've Reconciled, With the Help of Their Wives, the Lord and ChatGPT",
+      "url": "https://variety.com/2026/music/news/journey-neal-schon-jonathan-cain-reconcile-1236985664/",
       "source_count": 1,
       "sources": [
         "Variety"
       ]
     },
     {
-      "title": "'Yellowstone' Actor Marlin 'Boots' Southerland's Cause of Death Revealed",
-      "url": "https://variety.com/2026/tv/news/marlin-boots-southerland-cause-of-death-yellowstone-1236985533/",
+      "title": "Seth Rogen's Mom Slams Author Joyce Carol Oates for Calling Him 'Thoroughly Unattractive' in 'The Invite': 'You Are Not a Nice Person!'",
+      "url": "https://variety.com/2026/film/news/seth-rogen-mom-slams-joyce-carol-oates-unattractive-1236985654/",
       "source_count": 1,
       "sources": [
         "Variety"
       ]
     },
     {
-      "title": "A Record-Breaking Cast and a Whole Lot of Chutzpah: Inside the Making of 'Being Heumann'",
-      "url": "https://variety.com/2026/biz/news/inside-making-of-being-heumann-casting-directors-bernard-telsey-adam-caldwell-ruth-madeley-1236976110/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Top-Rated Television Networks: Ranking 2026's Winners and Losers",
-      "url": "https://variety.com/2026/tv/news/top-rated-channels-2026-tv-network-ratings-most-watched-1236982966/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Cannes Wish List: 17 Films We Hope to See, From Martin Scorsese and Ang Lee to Justine Triet, Damien Chazelle, Frank Ocean, Todd Haynes, Bradley Cooper and Bong Joon Ho",
-      "url": "https://variety.com/lists/cannes-2027-wish-list/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Clint Eastwood's Daughter Shares Emotional Home Videos and Photos of the Icon After His Death: 'Couldn't Have Asked for a Better Childhood'",
-      "url": "https://variety.com/2026/film/news/clint-eastwood-morgan-home-videos-photos-death-1236985498/",
+      "title": "Judge Rules Trump Media's Service Offering 'Preferential' Access to President's Truth Social Posts Is Likely Unconstitutional",
+      "url": "https://variety.com/2026/digital/news/judge-rules-trump-media-preferential-truth-social-posts-unconstitutional-1236985660/",
       "source_count": 2,
       "sources": [
         "Variety",
@@ -52,88 +28,105 @@
       ]
     },
     {
-      "title": "TV Casting Conundrums: From 'Star Trek' To 'Warcraft', 'Clueless' To 'Glee', The Biggest Roles To Be Filled In 2027",
-      "url": "https://deadline.com/2026/12/tv-casting-2027-star-trek-warcraft-glee-clueless-1237256420/",
+      "title": "'Emily in Paris' Ratings: Final Season Dominates Netflix Top 10 in Christmas Week Debut",
+      "url": "https://variety.com/2026/tv/news/emily-in-paris-ratings-final-season-netflix-top-10-1236985597/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "SiriusXM's Annual 'Toast to the Hosts' Brunch, in Partnership With Variety, to Celebrate Podcasting's Biggest Names During Golden Globes Weekend",
+      "url": "https://variety.com/2026/biz/news/siriusxm-annual-toast-to-the-hosts-podcasting-brunch-1236985396/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Mazzy Star Founding Member Suki Ewers Dies at 66",
+      "url": "https://variety.com/2026/music/obituaries-people-news/suki-ewers-dead-mazzy-star-1236985554/",
+      "source_count": 2,
+      "sources": [
+        "Variety",
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "Elizabeth Holmes' Claim Feds Hid Evidence In Theranos Fraud Trial Mocked As \"Déjà Vu\" By Prosecutors",
+      "url": "https://deadline.com/2026/12/elizabeth-holmes-fraud-trial-latest-1237259752/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "'XO Kitty' Star Anna Cathcart On Series Cancellation: \"A Corner Of My Heart Will Always Have An XO Engraved On It\"",
-      "url": "https://deadline.com/2026/12/xo-kitty-anna-cathcart-series-cancellation-reaction-1237259583/",
+      "title": "In The Hyper-Competitive World Of Streaming, Merging Two Services Into One Is Higher Math",
+      "url": "https://deadline.com/2026/12/streaming-mergers-plans-1237252679/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "'Doomsday' Has Robust Second Monday Of $21M+, Ahead Of 'Spider-Man: Brand New Day'",
-      "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-second-monday-1237259575/",
-      "source_count": 1,
-      "sources": [
-        "Box Office"
-      ]
-    },
-    {
-      "title": "House Democrats Schedule AI Safety Hearing With Tech Titans: \"We Are Ready To Deliver Strong, Enforceable Guardrails\"",
-      "url": "https://deadline.com/2026/12/ai-hearing-house-democrats-1237259573/",
+      "title": "Broadway Box Office Has Bountiful Christmas Week; 'Hamilton' Tops $4 Million Take",
+      "url": "https://deadline.com/2026/12/broadway-box-office-december-27-2026-1237259724/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "78 Movies That Could Light Up Festivals In 2027, From Pedro Pascal's Gay Romance To Billie Eilish's Movie Debut & Long-Awaited 'The Entertainment System Is Down'",
-      "url": "https://deadline.com/2026/12/2027-film-festival-movie-predictions-1237249363/",
+      "title": "Book-To-Movie Adaptations Coming Out In 2027",
+      "url": "https://deadline.com/feature/book-to-movie-adaptations-1236035322/",
       "source_count": 1,
       "sources": [
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "Barry Cutler, the Parrot Man on 'Days of Our Lives,' Dies at 79",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/",
+      "title": "'Raising The Cannons' Becomes Netflix's Biggest New Reality Show Of 2026",
+      "url": "https://deadline.com/2026/12/raising-the-cannons-netflix-biggest-new-reality-show-2026-1237259729/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "The Ivy Reveals How Many $54 Lobster Salads It's Really Selling After Nicky Hilton Uproar",
+      "url": "https://www.hollywoodreporter.com/news/local-news/nicky-hilton-lobster-salad-ivy-sales-1236786975/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Lox Pratt Puts His Own Spin on Draco Malfoy: \"He's Not Who He Wants to Be\"",
-      "url": "https://www.hollywoodreporter.com/tv/tv-features/lox-pratt-draco-malfoy-harry-potter-neville-longbottom-show-1236786624/",
+      "title": "The Moguls Who Saw Their Wealth Soar or Collapse in 2026",
+      "url": "https://www.hollywoodreporter.com/business/business-news/media-moguls-billionaire-list-2026-lost-money-gained-1236786953/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Six Flags Magic Mountain to Demolish X2 Coaster After Brain Injury Claims Forced Its Closure",
-      "url": "https://www.hollywoodreporter.com/business/business-news/six-flags-magic-mountain-demolish-x2-coaster-brain-injury-1236786670/",
+      "title": "Conan O'Brien Issues Apology to Willem Dafoe Over Fake Celebrity Feud: \"It Was Such a Weird Left Turn\"",
+      "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/conan-obrien-apology-willem-dafoe-fake-celebrity-feud-1236786958/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Stephen Karpf, Co-Creator of the Soap Opera 'Capitol,' Dies at 86",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/stephen-karpf-dead-capitol-jayne-mansfield-story-1236786577/",
+      "title": "2026 by the Ratings Numbers: A Deep 'Pitt,' 'Dancing' Days and World Cup Fever",
+      "url": "https://www.hollywoodreporter.com/tv/tv-features/2026-tv-ratings-year-in-review-world-cup-the-pitt-dwts-1236786971/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Oscars' YouTube Future Recalls Wild West Past",
-      "url": "https://www.hollywoodreporter.com/business/digital/oscars-youtube-future-recalls-wild-west-1236786360/",
-      "source_count": 1,
-      "sources": [
-        "The Hollywood Reporter"
-      ]
-    },
-    {
-      "title": "Acclaimed Cuba Documentarian: \"It's a Dystopia Down There Right Now\"",
-      "url": "https://www.hollywoodreporter.com/news/politics-news/whats-happening-in-cuba-how-bad-is-it-invade-trump-1236786628/",
+      "title": "Lily Collins Shuts Down Rumors of a Mannequin in 'Emily in Paris' Car Scene",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/lily-collins-shuts-down-ai-mannequin-emily-in-paris-scene-1236786926/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
@@ -174,48 +167,48 @@
       ]
     },
     {
+      "title": "Fox Kids Banned Batman: The Animated Series From Using One Classic DC Villain",
+      "url": "https://www.tvline.com/2351208/fox-kids-banned-batman-the-animated-series-dc-villain-firefly/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
+      ]
+    },
+    {
+      "title": "Why The Flintstones Was Nearly Sued By A Legendary '50s Sitcom Star",
+      "url": "https://www.tvline.com/2356460/flintstones-nearly-sued-50s-sitcom-star-jackie-gleason/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
+      ]
+    },
+    {
+      "title": "The Rockford Files: David Boreanaz Explains Why He Wanted The Blessing Of James Garner's Daughter For NBC's Reboot",
+      "url": "https://www.tvline.com/2359377/the-rockford-files-reboot-david-boreanaz-interview-james-garner-daughter-blessing/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
+      ]
+    },
+    {
+      "title": "Harry Potter TV Series Premiere Had A Huge Effect On HBO Max's Top 10 Movies",
+      "url": "https://www.tvline.com/2359371/harry-potter-series-premiere-effect-hbo-max-top-10-movie-list/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
+      ]
+    },
+    {
+      "title": "Only Murders Boss Unpacks Mabel Fertility Storyline, Explains How Selena Gomez Helped Shape It",
+      "url": "https://www.tvline.com/2359186/only-murders-in-the-building-season-6-episode-6-mabel-fertility-selena-gomez/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
+      ]
+    },
+    {
       "title": "5 TV Shows To Watch If You Like Billy The Kid",
       "url": "https://www.tvline.com/2356229/tv-shows-like-billy-the-kid/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "Why Garrick Ollivander From HBO's Harry Potter Looks So Familiar",
-      "url": "https://www.tvline.com/2339460/garrick-ollivander-harry-potter-hbo-series-actor-anton-lesser/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "Marshals Season 2: Jimmy's Episode Count Confirmed Ahead Of His Yellowstone Return",
-      "url": "https://www.tvline.com/2358801/marshals-season-2-jimmy-episode-count-yellowstone-return/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "Why Kate Becker From The Rockford Files Looks So Familiar",
-      "url": "https://www.tvline.com/2358637/kate-becker-the-rockford-files-actress-michaela-mcmanus/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "Quote Of The Day By Leonard Nimoy On His Drinking: 'Before I Knew It I Was Drinking...'",
-      "url": "https://www.tvline.com/2342373/quote-of-the-day-leonard-nimoy-drinking/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "What To Watch Tuesday: RHONY Finale, New Only Murders In The Building, And More",
-      "url": "https://www.tvline.com/2353612/what-to-watch-december-29-2026-tv-shows-movies-streaming/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -318,6 +311,22 @@
       ]
     },
     {
+      "title": "Zelda Ocarina of Time Remake Map and Guide Update: Have You Really Reached 100%?",
+      "url": "https://www.ign.com/articles/zelda-ocarina-of-time-remake-map-and-guide-update-have-you-really-reached-100",
+      "source_count": 1,
+      "sources": [
+        "IGN Games"
+      ]
+    },
+    {
+      "title": "Huge Game of Thrones Mod for Mount and Blade 2 Taken Down Amid Allegations of Bigotry and Copyright Infringement",
+      "url": "https://www.ign.com/articles/mount-and-blade-bannerlord-game-of-thrones-conversion-mod-taken-down",
+      "source_count": 1,
+      "sources": [
+        "IGN Games"
+      ]
+    },
+    {
       "title": "Marbles on Stream Dev Defiant in the Face of AI Backlash",
       "url": "https://www.ign.com/articles/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash",
       "source_count": 1,
@@ -344,22 +353,6 @@
     {
       "title": "GTA 6 Is an Entirely Different World When You Explore It on Foot",
       "url": "https://www.ign.com/articles/gta-6-is-an-entirely-different-world-when-you-explore-it-on-foot",
-      "source_count": 1,
-      "sources": [
-        "IGN Games"
-      ]
-    },
-    {
-      "title": "GTA 6 Andy Actor Says Rockstar Put Up Posters Warning the Cast Not to Take Pictures, but Someone Did Anyway",
-      "url": "https://www.ign.com/articles/gta-6-andy-actor-details-rockstars-strict-nda",
-      "source_count": 1,
-      "sources": [
-        "IGN Games"
-      ]
-    },
-    {
-      "title": "Fresh Pokémon Winds and Waves Leak Sparks Debate About Combat System Despite Appearing to Come From a Years Old Build",
-      "url": "https://www.ign.com/articles/pokemon-winds-and-waves-gameplay-leak-controversy",
       "source_count": 1,
       "sources": [
         "IGN Games"
@@ -414,6 +407,30 @@
       ]
     },
     {
+      "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
+      "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
+      "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
+      "title": "GTA 6 just made me love Crimson Desert even more",
+      "url": "https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
       "title": "I've loved a few painfully expensive laptops this year, but the utterly endearing Framework 13 Pro still has hold of my heart",
       "url": "https://www.pcgamer.com/hardware/gaming-laptops/ive-loved-a-few-painfully-expensive-laptops-this-year-but-the-utterly-endearing-framework-13-pro-still-has-hold-of-my-heart/",
       "source_count": 1,
@@ -430,28 +447,19 @@
       ]
     },
     {
-      "title": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027",
-      "url": "https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/",
-      "source_count": 1,
-      "sources": [
-        "PC Gamer"
-      ]
-    },
-    {
       "title": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
       "url": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
-      "source_count": 2,
+      "source_count": 1,
       "sources": [
-        "PC Gamer",
         "PC Gamer"
       ]
     },
     {
-      "title": "PC Gamer survival sicko Christopher Livingston's top 10 games of the year",
-      "url": "https://www.pcgamer.com/games/pc-gamer-survival-dweeb-christopher-livingstons-top-10-games-of-the-year/",
+      "title": "Diddy set to be released from four-year prison sentence 'early' after taking 'self-help courses'",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWHlIbUlDajRWNUtyZTdfY2xldDdLZEZETlhjOEFXUW9QZkFRRlBJRy01VzhNXzgya0p3cllPZzE4S1dOallfbF9CMmlNOU85LXhncEJkMm5nbEpKS2hLQ2VvcnFfeTg5LUtISVA2dk1TZlUySjc3SUdWUlVvZThxTHNDLW93UQ",
       "source_count": 1,
       "sources": [
-        "PC Gamer"
+        "www.the-sun.com"
       ]
     },
     {
@@ -471,19 +479,12 @@
       ]
     },
     {
-      "title": "China reports record 99 space launches in 2026, China News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1JZU9oNmhqU21DWmZMcTdHdTRFWG1neDJJajVMMjVGSmpkYnpqX1NReHd1WHpibDJMNTJwS1RvcGF0SnZJMnJ3R1VRUGw1Q0FmajRJWlJuLXJ2QXRVTUJKN09iaG43cU1rckNodi1Mb0tsT3hTNXp3UFNBY1pGQQ",
-      "source_count": 1,
+      "title": "Trump faces mounting questions over Cuba strikes as US weighs next steps",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNDAtRDJUQ0VPR3J6WElxMV82c1loQnpWNjlkM2ZJY2lCdmdrREdXTTNmNDVGeHdvVkZ5TlRLTUpsRFF4bTBuS0hmMHlZR2Z0SkRIRjRmakliNWtBdEJ3V3hkenA4blNGNTdWWHotRW1RSkZOWXhBa1ItcUppUGZjXzZSRVgwTGxzMjRwUGszaXZ0NWNvUEdZOEJGY3k1ck8zc1pwc0UzZFBxUXfSAbABQVVfeXFMT2hDWkZXSXBqV2U2X3VnYnZSU052b19TWmJ3QXNhRDBvaGxscEdKRnZVY1Q2R0poME10V1dMUXQ5SkNlUUxvSVBTRm9ndjlsNHJJekQ3XzRDeUE1a2lJTThROGFPLWVVM1BMbzRpQmxTSko2N2YwNjdHY0RDV1ctYl9qdE1sNXNLcjZTTWoxUHFXWmQ5QkhtdUNxWFhNOWdjNnZXclBpT0UwT3ZjZGtURlI",
+      "source_count": 2,
       "sources": [
+        "ThePrint",
         "AsiaOne.com"
-      ]
-    },
-    {
-      "title": "US hit Cuban military plant that officials said in April made fuel-saving stoves, docks",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNURWNGRqVXNza3NJeG1fUHFKVWNKLTFlR1Frdk9uTkpKOEJHWEwteWsyQU9DUmloN1VscUNqOTlIVWlIN3ZTR1JjTVN4U29OVENxQ2ZUNi1HWHhXTjJHTlIxTEpfZUtmY0ZCSHNXY1l0TDZvRW5kN0NJSExrTUo2MzM0UDlsblNIWUN1a3lTNVZ4NUI2ZTBGNl9ubUZ4cUZISVU0eTJzZ2hGUndVQjQwRkFBM2JCbkJJME5za0N30gHDAUFVX3lxTE1abkVpdXFXakY5UmV0NlNPbnVCakJaekZRUE9xUm4yNzNQODVzM2NiMk9GTGQta2FEVHlXTlRQTWpzcVJkUTFCd3ZuXzBsT0FodmlEeVNudVB2VWdld1JjVlpyYk9PTXdoaTBTYndacnNPRVBISFV5dk5JamxlcWo2elVvaURmZ28tbDVWa3RxZ3czaFdHelp3Um84bzA5NW9xYU4zYy1Lcm50ZDl1X1hmbGI2clliZVVrdDJiN3VqbzFqaw",
-      "source_count": 1,
-      "sources": [
-        "ThePrint"
       ]
     },
     {
@@ -495,11 +496,43 @@
       ]
     },
     {
-      "title": "US jobless claims fall to 181,000, lowest in over 57 years, Reuters reports",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56bGtmYzN2aF9KaTlObmc4ME42WHdkN21FbkVtOW1PMW9rajFKM0xTaHBDVWRpOVR4alE0bWV3TE56NTNzRXdEMDh0MlRhQ0t1MHc",
+      "title": "Congress Is Summoning AI Leaders to Talk Safety - When Will It Have an Impact on Hollywood?",
+      "url": "https://www.indiewire.com/news/general-news/congress-summons-ai-leaders-safety-impact-on-hollywood-1235239931/",
       "source_count": 1,
       "sources": [
-        "Digg"
+        "IndieWire"
+      ]
+    },
+    {
+      "title": "'Harry Potter' Series Shatters Ratings Records for HBO Max - but Will Those Numbers Keep Their Magic?",
+      "url": "https://www.indiewire.com/news/breaking-news/harry-potter-series-shatters-ratings-records-hbo-max-1235239958/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
+      ]
+    },
+    {
+      "title": "'Tangles' Blends Old School Animation with New Tricks to Make You Laugh-Cry About Alzheimer's",
+      "url": "https://www.indiewire.com/features/animation/tangles-2026-director-interview-leah-nelson-1235239876/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
+      ]
+    },
+    {
+      "title": "How Accurate Is 'Artificial'? Inside the Deep Research and Legal Vetting That Went Into Capturing OpenAI's Rise",
+      "url": "https://www.indiewire.com/features/interviews/artificial-accurate-legal-vetting-research-openai-1235239660/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
+      ]
+    },
+    {
+      "title": "'La Bola Negra' Will Be the 15th Netflix Title to Join the Criterion Collection",
+      "url": "https://www.indiewire.com/news/general-news/la-bola-negra-netflix-criterion-collection-1235239878/",
+      "source_count": 1,
+      "sources": [
+        "IndieWire"
       ]
     },
     {
@@ -511,43 +544,11 @@
       ]
     },
     {
-      "title": "Marvel, 'Avengers: Doomsday,' and the Big Business of Fan Disappointment",
-      "url": "https://www.indiewire.com/features/commentary/marvel-avengers-doomsday-fan-disappointment-1235239855/",
+      "title": "Elizabeth Holmes Gets New Hearing as Legal Team Tries to Overturn Fraud Conviction",
+      "url": "https://www.rollingstone.com/culture/culture-news/elizabeth-holmes-new-hearing-overturning-conviction-1235684938/",
       "source_count": 1,
       "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "Neon's Jeff Deutchman Stepping Down as President of Acquisition, Production, and Development",
-      "url": "https://www.indiewire.com/news/breaking-news/neon-jeff-deutchman-departing-president-acquisition-production-1235239067/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "AI-Generated 'Demon Slayer' Fan Film Pulled from X in Copyright Claim",
-      "url": "https://www.indiewire.com/news/general-news/ai-demon-slayer-fan-film-taken-down-sony-1235239726/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "'Avengers: Doomsday' Overtakes 'The Odyssey' to Become Second-Biggest Domestic Release of 2026",
-      "url": "https://www.indiewire.com/news/box-office/avengers-doomsday-passes-the-odyssey-box-office-1235239631/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "'Artificial' and 'The Debut' Highlight a Different Way Box Office Success Impacts the Awards Race",
-      "url": "https://www.indiewire.com/awards/industry/artificial-the-debut-box-office-success-impacts-oscar-race-1235239633/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
+        "Rolling Stone Culture"
       ]
     },
     {
@@ -591,59 +592,59 @@
       ]
     },
     {
-      "title": "Chef Tini Younger Wants to Create a New Generation of Home Cooks",
-      "url": "https://www.rollingstone.com/culture/culture-features/chef-tini-tiktok-mac-and-cheese-cooking-1235680735/",
-      "source_count": 1,
-      "sources": [
-        "Rolling Stone Culture"
-      ]
-    },
-    {
-      "title": "Suki Ewers, Founding Member of 'Fade Into You' Band Mazzy Star, Dies at 66",
-      "url": "https://www.billboard.com/music/pop/suki-ewers-death-founding-member-mazzy-star-dies-obituary-1236414396/",
+      "title": "2026 Kennedy Center Honors Viewership Jumps 28% Over 2025 Edition",
+      "url": "https://www.billboard.com/music/awards/kennedy-center-honors-2026-viewership-1236414742/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "Ye Hit With $439,000 Final Judgment After 'Hurricane' Copyright Infringement Trial",
-      "url": "https://www.billboard.com/pro/ye-final-judgment-hurricane-copyright-infringement-trial/",
+      "title": "After Court Victories, K-Pop Star Ju Haknyeon Wants to Restore, Rebuild and 'Return to the Stage'",
+      "url": "https://www.billboard.com/pro/the-boyz-ju-haknyeon-reacts-court-wins-label-fight/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "Bing Crosby, Mariah Carey, Lady Gaga & More: Highlights of This Week's Billboard Charts",
-      "url": "https://www.billboard.com/lists/bing-crosby-mariah-carey-lady-gaga-chart-highlights-jan-2/",
+      "title": "SZA & Travis Scott Race Aboard the 'USS Solana' in 'SOS' Era 'Low' Music Video: 'End of the Year, End of an Era'",
+      "url": "https://www.billboard.com/music/rb-hip-hop/sza-travis-scott-low-video-1236414568/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "All the Latin Up-and-Comers of 2026: Aria Vega, LATIN MAFIA, RaiNao, Jombriel, Chuyín & More",
-      "url": "https://www.billboard.com/lists/aria-vega-latin-mafia-rainao-chuyin-latin-up-and-comers/",
+      "title": "Lil Wayne Set to Receive First Hollywood Walk of Fame Star of 2027",
+      "url": "https://www.billboard.com/music/rb-hip-hop/lil-wayne-hollywood-star-walk-of-fame-2027-reaction-1236302294/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "Here's the Top-Grossing Film for Each Year From 1977 to 2026",
-      "url": "https://www.billboard.com/lists/top-grossing-films-each-year/",
+      "title": "Soulja Boy Arrested on Felony Drug Charges in Georgia",
+      "url": "https://www.billboard.com/music/rb-hip-hop/soulja-boy-arrested-charges-1236413784/",
       "source_count": 1,
       "sources": [
         "Billboard"
       ]
     },
     {
-      "title": "Frankie Valli's Brother Bobby Recalls Final Moments With Four Seasons Singer: 'He Was Really Suffering'",
-      "url": "https://www.billboard.com/music/pop/frankie-valli-brother-bobby-final-moments-4-seasons-singer-1236414338/",
+      "title": "Hilary Duff on Why Returning to Music In 2026 Was 'So Sweet, Full Circle'",
+      "url": "https://www.billboard.com/video/hilary-duff-returning-to-music-in-2026/",
       "source_count": 1,
       "sources": [
         "Billboard"
+      ]
+    },
+    {
+      "title": "Netflix Top 10s: Cliff Booth Follow-Up Opens To 20.9M Views As 'Emily in Paris' Bows Out at No. 1",
+      "url": "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10-report-christmas-week-2026/",
+      "source_count": 1,
+      "sources": [
+        "What's on Netflix"
       ]
     },
     {
@@ -680,11 +681,43 @@
       ]
     },
     {
-      "title": "'We Live in Nanjing': Netflix Picks Up Weekly Episodes of Post-Apocalyptic Sci-Fi C-Drama",
-      "url": "https://www.whats-on-netflix.com/news/we-live-in-nanjing-netflix-release-date/",
+      "title": "Every kid had this experience",
+      "url": "https://www.polygon.com/video/every-kid-had-this-experience/",
       "source_count": 1,
       "sources": [
-        "What's on Netflix"
+        "Polygon"
+      ]
+    },
+    {
+      "title": "Tom Holland's Blockbuster Video Game Adaptation Is About to Be Pulled From Streaming",
+      "url": "https://www.polygon.com/uncharted-movie-leaving-hulu-january-2027/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
+      "title": "Pokémon Go 'New Year's 2027' event and Timed Research guide",
+      "url": "https://www.polygon.com/pokemon-go-new-years-2027-timed-research-aipom-abra-popplio/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
+      "title": "Visionquest Showrunner Says He's Far From Done With Marvel",
+      "url": "https://www.polygon.com/visionquest-showrunner-teases-more-marvel-projects-terry-matalas/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
+      "title": "Robert Eggers Reveals the Secret Behind 'Werwulf's Brutal Opening Scene",
+      "url": "https://www.polygon.com/werwulf-robert-eggers-aaron-taylor-johnson-transformation/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
       ]
     },
     {
@@ -694,47 +727,7 @@
       "sources": [
         "Polygon"
       ]
-    },
-    {
-      "title": "Avengers: Doomsday Directors Officially Reveal Secret Wars' Surprising Genre Twist",
-      "url": "https://www.polygon.com/avengers-doomsday-post-credits-secret-wars-genre-reveal-fantasy-marvel/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "An Unexpected 'GTA 6' Character Can't Seem To Stay Out Of The Headlines",
-      "url": "https://www.polygon.com/gta-6-boobie-mike-forbs-actor-threats-george-anthony-richardson-lawsuit/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "Review: Fox's 'Baywatch' Reboot Is a Glorious Throwback to a Lost Era of Television",
-      "url": "https://www.polygon.com/baywatch-2027-fox-review-stephen-amell/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "Epic Games Store Gives Away Gripping Crafting Survival Game for 24 Hours",
-      "url": "https://www.polygon.com/the-survivalists-epic-games-store-free-holiday-offer/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "Star Wars Boss Responds to Fan Backlash Ahead of Ashoka Season 2",
-      "url": "https://www.polygon.com/star-wars-ahsoka-season-2-dave-filoni-rebels-season-5-backlash/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
     }
   ],
-  "summary": "Verified intelligence gathered across 91 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 90 deduplicated editorial clusters."
 }
