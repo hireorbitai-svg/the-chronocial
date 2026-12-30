@@ -1,7 +1,40 @@
 {
-  "timestamp": "2026-12-29T23:08:33.110828+00:00",
-  "headline_count": 90,
+  "timestamp": "2026-12-30T05:05:28.198592+00:00",
+  "headline_count": 88,
   "headlines": [
+    {
+      "title": "Marvel Studios Is Developing a 'Canon Map' Database So That MCU Screenwriters Can 'Pull Up, Access and Reference Anything' in the Franchise",
+      "url": "https://variety.com/2026/film/news/marvel-developing-story-database-screenwriters-franchise-1236985873/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Original Doctor Doom Actor Who Appears in 'Avengers: Doomsday' Urges Fans to Sign Petition Calling for the Release of 1994's Shelved 'Fantastic Four' Movie",
+      "url": "https://variety.com/2026/film/news/doctor-doom-avengers-doomsday-release-fantastic-four-movie-1236985846/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Meta Chief AI Officer Apologizes For Using Slur During Private Retreat: 'It Was Totally Dumb and Wrong'",
+      "url": "https://variety.com/2026/biz/news/meta-chief-ai-officer-alexander-wang-apology-slur-1236985838/",
+      "source_count": 2,
+      "sources": [
+        "Variety",
+        "The Hollywood Reporter"
+      ]
+    },
+    {
+      "title": "Chevy Chase Drops Out of National Lampoon Live Event Due to Health Issues",
+      "url": "https://variety.com/2026/film/news/chevy-chase-drops-out-national-lampoon-event-health-1236985828/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
     {
       "title": "Journey's Neal Schon and Jonathan Cain Say They've Reconciled, With the Help of Their Wives, the Lord and ChatGPT",
       "url": "https://variety.com/2026/music/news/journey-neal-schon-jonathan-cain-reconcile-1236985664/",
@@ -19,77 +52,67 @@
       ]
     },
     {
-      "title": "Judge Rules Trump Media's Service Offering 'Preferential' Access to President's Truth Social Posts Is Likely Unconstitutional",
-      "url": "https://variety.com/2026/digital/news/judge-rules-trump-media-preferential-truth-social-posts-unconstitutional-1236985660/",
-      "source_count": 2,
+      "title": "Bomb Cyclone Forecast To Dump More Than Half A Year's Worth Of Rain On L.A. In Just A Few Days",
+      "url": "https://deadline.com/2026/12/los-angeles-bomb-cyclone-rain-1237259916/",
+      "source_count": 1,
       "sources": [
-        "Variety",
         "Deadline Hollywood"
       ]
     },
     {
-      "title": "'Emily in Paris' Ratings: Final Season Dominates Netflix Top 10 in Christmas Week Debut",
-      "url": "https://variety.com/2026/tv/news/emily-in-paris-ratings-final-season-netflix-top-10-1236985597/",
+      "title": "With NFL Playoff Field Nearly Set, Final Weekend Of Regular Season May Not Be Must-See TV",
+      "url": "https://deadline.com/2026/12/nfl-week-18-tv-schedule-playoffs-1237259822/",
       "source_count": 1,
       "sources": [
-        "Variety"
+        "Deadline Hollywood"
       ]
     },
     {
-      "title": "SiriusXM's Annual 'Toast to the Hosts' Brunch, in Partnership With Variety, to Celebrate Podcasting's Biggest Names During Golden Globes Weekend",
-      "url": "https://variety.com/2026/biz/news/siriusxm-annual-toast-to-the-hosts-podcasting-brunch-1236985396/",
+      "title": "Broadcast And Cable News Ratings Takeaways For 2026: Fox And ABC Come Out On Top, With Some Rivals Posting Notable Gains",
+      "url": "https://deadline.com/2026/12/news-ratings-2026-broadcast-cable-1237256587/",
       "source_count": 1,
       "sources": [
-        "Variety"
+        "Deadline Hollywood"
       ]
     },
     {
-      "title": "Mazzy Star Founding Member Suki Ewers Dies at 66",
-      "url": "https://variety.com/2026/music/obituaries-people-news/suki-ewers-dead-mazzy-star-1236985554/",
-      "source_count": 2,
+      "title": "The Next Level: Video Game Adaptations Heading To Film & TV In 2027 And Beyond",
+      "url": "https://deadline.com/2026/12/video-game-movies-tv-shows-2027-beyond-1237253275/",
+      "source_count": 1,
       "sources": [
-        "Variety",
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "'Coyote Vs. Acme': Read The Screenplay For Samy Burch's Take On Looney Tunes Meets 'The Insider'",
+      "url": "https://deadline.com/2026/12/coyote-vs-acme-script-read-the-screenplay-samy-burch-1237259754/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Marlin \"Boots\" Southerland's Cause Of Death Revealed; 'Yellowstone' Actor Was 80",
+      "url": "https://deadline.com/2026/12/marlin-southerland-cause-of-death-yellowstone-actor-1237259871/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "'Friday the 13th' Franchise Owners Take a Machete to Paramount's Math in Latest Lawsuit",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/friday-the-13th-franchise-owners-sue-paramount-lawsuit-1236787144/",
+      "source_count": 1,
+      "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Elizabeth Holmes' Claim Feds Hid Evidence In Theranos Fraud Trial Mocked As \"Déjà Vu\" By Prosecutors",
-      "url": "https://deadline.com/2026/12/elizabeth-holmes-fraud-trial-latest-1237259752/",
+      "title": "Suki Ewers, Mazzy Star Co-Founder, Dies at 66",
+      "url": "https://www.hollywoodreporter.com/music/music-news/suki-ewers-dead-mazzy-star-co-founder-66-1236786996/",
       "source_count": 1,
       "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "In The Hyper-Competitive World Of Streaming, Merging Two Services Into One Is Higher Math",
-      "url": "https://deadline.com/2026/12/streaming-mergers-plans-1237252679/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Broadway Box Office Has Bountiful Christmas Week; 'Hamilton' Tops $4 Million Take",
-      "url": "https://deadline.com/2026/12/broadway-box-office-december-27-2026-1237259724/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Book-To-Movie Adaptations Coming Out In 2027",
-      "url": "https://deadline.com/feature/book-to-movie-adaptations-1236035322/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "'Raising The Cannons' Becomes Netflix's Biggest New Reality Show Of 2026",
-      "url": "https://deadline.com/2026/12/raising-the-cannons-netflix-biggest-new-reality-show-2026-1237259729/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
+        "The Hollywood Reporter"
       ]
     },
     {
@@ -117,19 +140,27 @@
       ]
     },
     {
-      "title": "2026 by the Ratings Numbers: A Deep 'Pitt,' 'Dancing' Days and World Cup Fever",
-      "url": "https://www.hollywoodreporter.com/tv/tv-features/2026-tv-ratings-year-in-review-world-cup-the-pitt-dwts-1236786971/",
+      "title": "Rani Mukerji's Mardaani 4 script locked, film to go on floors in May: Report",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/rani-mukerjis-mardaani-4-script-locked-film-to-go-on-floors-in-may-report/",
       "source_count": 1,
       "sources": [
-        "The Hollywood Reporter"
+        "Bollywood Hungama"
       ]
     },
     {
-      "title": "Lily Collins Shuts Down Rumors of a Mannequin in 'Emily in Paris' Car Scene",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/lily-collins-shuts-down-ai-mannequin-emily-in-paris-scene-1236786926/",
+      "title": "BREAKING: Golmaal 5 to be Ajay Devgn's SIXTH IMAX release; gets the opportunity that even Avengers: Doomsday missed",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/breaking-golmaal-5-to-be-ajay-devgns-sixth-imax-release-gets-the-opportunity-that-even-avengers-doomsday-missed/",
       "source_count": 1,
       "sources": [
-        "The Hollywood Reporter"
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "Kriti Sanon to headline Maddock Films' dark psychological horror, to go on floors in 2027: Report",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/kriti-sanon-to-headline-maddock-films-dark-psychological-horror-to-go-on-floors-in-2027-report/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
       ]
     },
     {
@@ -143,27 +174,34 @@
     {
       "title": "King: New trailer showcases Shah Rukh Khan and Suhana Khan's playful equation; watch",
       "url": "https://www.bollywoodhungama.com/news/bollywood/king-new-trailer-showcases-shah-rukh-khan-and-suhana-khans-playful-equation-watch/",
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
-        "Bollywood Hungama",
         "Bollywood Hungama",
         "Bollywood Hungama"
       ]
     },
     {
-      "title": "EXCLUSIVE: The Koffee With Karan 9 episode you'll NEVER get to see: Why Alia Bhatt requested Karan Johar to SHELVE her episode with Mahesh Bhatt and Shaheen Bhatt",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-the-koffee-with-karan-9-episode-youll-never-get-to-see-why-alia-bhatt-requested-karan-johar-to-shelve-her-episode-with-mahesh-bhatt-and-shaheen-bhatt/",
+      "title": "Elijah Wood's Detective Series Based On A Book Was Canceled Way Too Soon",
+      "url": "https://www.tvline.com/2356311/elijah-wood-detective-series-book-canceled-too-soon-dirk-gentlys-holistic-detective-agency/",
       "source_count": 1,
       "sources": [
-        "Bollywood Hungama"
+        "TVLine"
       ]
     },
     {
-      "title": "SCOOP: Amitabh Bachchan offers Rs. 200 crores to Ramola Bachchan to settle Jalsa property dispute; former sister-in-law reportedly turns down the offer",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-amitabh-bachchan-offers-rs-200-crores-to-ramola-bachchan-to-settle-jalsa-property-dispute-sister-in-law-reportedly-turns-down-the-offer/",
+      "title": "Emily In Paris Star Lily Collins Reacts To The Show's Viral 'Mannequin' Scene",
+      "url": "https://www.tvline.com/2359606/emily-in-paris-star-lily-collins-mannequin-scene-reaction/",
       "source_count": 1,
       "sources": [
-        "Bollywood Hungama"
+        "TVLine"
+      ]
+    },
+    {
+      "title": "Harry Potter Season 1 Episode 2: What Type Of Wand Is Ollivander Making?",
+      "url": "https://www.tvline.com/2359603/what-wand-ollivander-making-harry-potter-season-1-episode-2/",
+      "source_count": 1,
+      "sources": [
+        "TVLine"
       ]
     },
     {
@@ -185,30 +223,6 @@
     {
       "title": "The Rockford Files: David Boreanaz Explains Why He Wanted The Blessing Of James Garner's Daughter For NBC's Reboot",
       "url": "https://www.tvline.com/2359377/the-rockford-files-reboot-david-boreanaz-interview-james-garner-daughter-blessing/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "Harry Potter TV Series Premiere Had A Huge Effect On HBO Max's Top 10 Movies",
-      "url": "https://www.tvline.com/2359371/harry-potter-series-premiere-effect-hbo-max-top-10-movie-list/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "Only Murders Boss Unpacks Mabel Fertility Storyline, Explains How Selena Gomez Helped Shape It",
-      "url": "https://www.tvline.com/2359186/only-murders-in-the-building-season-6-episode-6-mabel-fertility-selena-gomez/",
-      "source_count": 1,
-      "sources": [
-        "TVLine"
-      ]
-    },
-    {
-      "title": "5 TV Shows To Watch If You Like Billy The Kid",
-      "url": "https://www.tvline.com/2356229/tv-shows-like-billy-the-kid/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -311,6 +325,14 @@
       ]
     },
     {
+      "title": "GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness",
+      "url": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness",
+      "source_count": 1,
+      "sources": [
+        "IGN Games"
+      ]
+    },
+    {
       "title": "Zelda Ocarina of Time Remake Map and Guide Update: Have You Really Reached 100%?",
       "url": "https://www.ign.com/articles/zelda-ocarina-of-time-remake-map-and-guide-update-have-you-really-reached-100",
       "source_count": 1,
@@ -345,14 +367,6 @@
     {
       "title": "'Make the Fighting Like GTA 6 and Def Jam Vendetta' - Soulja Boy Is Vibe Coding His Own Official AI Video Game",
       "url": "https://www.ign.com/articles/soulja-boy-vibecode-livestream-rockstar",
-      "source_count": 1,
-      "sources": [
-        "IGN Games"
-      ]
-    },
-    {
-      "title": "GTA 6 Is an Entirely Different World When You Explore It on Foot",
-      "url": "https://www.ign.com/articles/gta-6-is-an-entirely-different-world-when-you-explore-it-on-foot",
       "source_count": 1,
       "sources": [
         "IGN Games"
@@ -407,6 +421,14 @@
       ]
     },
     {
+      "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
+      "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
       "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
       "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
       "source_count": 1,
@@ -447,11 +469,11 @@
       ]
     },
     {
-      "title": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
-      "url": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
+      "title": "Exclusive-Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkJDQlBFWEZQRlVrXzdKSnRTc0U3dGJPSHdKZVcwZElsWDdiMkZuMG9MaU5wdS1EUVFaajNmMzh5MUlZb0pGOFh4bXl6NkwwOFRvSHZWQ0l0ZmF6b3lZaHhGX09kNzBmXzRiWlNrdEZiU21vSldHczhQZVNHQ19EZEhoQVJOeS10bXZRTDJ1bVEwVkZLZ3RUbTZlRFZXWTRiZ0pGQkhUMA",
       "source_count": 1,
       "sources": [
-        "PC Gamer"
+        "Yahoo"
       ]
     },
     {
@@ -471,28 +493,35 @@
       ]
     },
     {
-      "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centres",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNalB1UWdRQzRaQU1JVEppRkFPa0RQZGZ3Q2JWWGpkT0tLcUI0alRiUlZCazdkREQ4Y0w5a1hxa3dwaXQ3bHZneTZsMG1sT0toR1ctSmhzbjFMaER6bnQ2QmEySDRFamI1ZWtoaDcwb190a1hfT3huR2ZVLUdQdkE3WWtkZlhKRTkxNnIzQWdVeVpzelZjTkxBbGNMeFowOERZTE90V1FvRS1naV9wc1ZKZWxtZkx4Z2hhblV2aw",
+      "title": "Air China cancels Cuba flight citing airspace risks, website shows, China News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV1p1LVpKamczUXdOWDBSbDlzWlJlbV9jVVJzNWFZcDJyZUJ1NnAyTU9tbDNSMllsSzFTdE1ZYlRDdGNQVmVISDBGdjF5WGhLZ1FaWUFjcjBSVnJjdmdkcjJGXzZ0MWdWREVjNlZyR0dFU3BYYUZvb0F6eHhNYjdEd0M2YUpTV2N2S2piV21NNjdhdUlmZF82WFJLdw",
+      "source_count": 1,
+      "sources": [
+        "AsiaOne.com"
+      ]
+    },
+    {
+      "title": "Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say: Reuters exclusive",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTkhIazRYMl8wQ2xmZWdJd1p3ZWlxTm5jRFRZcFJzUExzR241dllsa25fT3ZfZUViQ2N1NHQ3STZWMVFtTEhlN2Q1V2dQa21kdE1OSnNCVVk2LWdENS0tc2JkamlJR3QxRUJYa3lfM1Y0SFFRLURJQTZkYlVicVFZYjlDY29UU2FrXzJNVVJTZ0FYYmliZ2syOV9UZHFCU1U4SlAwU0Z5MXlWMHVOR0J2V3labjhJV1QyWWVveGtlNlEzTVY5TnoxTWJxei1fdWp6Ykd3dUVBOW50LTVuazdGbUp0R0Y",
       "source_count": 1,
       "sources": [
         "CTV News"
       ]
     },
     {
-      "title": "Trump faces mounting questions over Cuba strikes as US weighs next steps",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNDAtRDJUQ0VPR3J6WElxMV82c1loQnpWNjlkM2ZJY2lCdmdrREdXTTNmNDVGeHdvVkZ5TlRLTUpsRFF4bTBuS0hmMHlZR2Z0SkRIRjRmakliNWtBdEJ3V3hkenA4blNGNTdWWHotRW1RSkZOWXhBa1ItcUppUGZjXzZSRVgwTGxzMjRwUGszaXZ0NWNvUEdZOEJGY3k1ck8zc1pwc0UzZFBxUXfSAbABQVVfeXFMT2hDWkZXSXBqV2U2X3VnYnZSU052b19TWmJ3QXNhRDBvaGxscEdKRnZVY1Q2R0poME10V1dMUXQ5SkNlUUxvSVBTRm9ndjlsNHJJekQ3XzRDeUE1a2lJTThROGFPLWVVM1BMbzRpQmxTSko2N2YwNjdHY0RDV1ctYl9qdE1sNXNLcjZTTWoxUHFXWmQ5QkhtdUNxWFhNOWdjNnZXclBpT0UwT3ZjZGtURlI",
-      "source_count": 2,
+      "title": "Slovakia says EU statement on Cuba not strong enough",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWHd4aWNCT2E5bnNUbV9WUU1LcXA0eXdGaFlveFlIaVR4c3djU0pDeFdQV2VKcjN5QWhZd2VwT0l4OVBSQVd0QkNfT0otUFVZRFdLV09TcnA0TF9vbzBHSnZCVTVTSE1vblVoNU5TVkQ3MnB2Z3p5Zm5MV0k4am1hc2JYeEZSS2VfdGNmYkVNcDDSAZYBQVVfeXFMTlpwZjN3NzhFak1TdGNCbGs4QWlXVUNUaWtOMm9oODFVaEd3WC1ZS0VTNUNVRnlQTEh5RXdPVlEyMTh2RF9FTDc3SHVFbmt1dHVxNWZic1UxbkVXMVctTGlxSWFaTHV1VWlZQkotVDJoUnVMSWlzZmFNd3RNY0ViNmNNcEMtMjdHOWF0X3ZMRmdJTGF0SlV3",
+      "source_count": 1,
       "sources": [
-        "ThePrint",
-        "AsiaOne.com"
+        "ThePrint"
       ]
     },
     {
-      "title": "Emma Watson receives Master's degree from Oxford",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeEdmRF9abTNub3J0RERwc1l5Q2dJVHJmUnE2NTNNY3NYSnN5bHZzS25GNVNVOFd5Ri1sQ2tLczJYc0Y3VDhITXh2SkNxR0hrTEVoN3I1REVTbTg2ZW9kUjFMUm1uaml5c3VISHRLekNCaGZtS1U3RXowY2FLb21IRl90azd0TEs3c2xJTnRIaG9JS3BadkxJWjR4dUpqUGRuQ2NJODVNcHdyYVowcUFSMklwd0NBcVg1cTFOWXZR",
+      "title": "IndieWire Announces Future of Filmmaking Video Contest Results",
+      "url": "https://www.indiewire.com/news/events/indiewire-future-of-filmmaking-video-contest-winners-1235239777/",
       "source_count": 1,
       "sources": [
-        "ANI News"
+        "Watch the Winners"
       ]
     },
     {
@@ -530,14 +559,6 @@
     {
       "title": "'La Bola Negra' Will Be the 15th Netflix Title to Join the Criterion Collection",
       "url": "https://www.indiewire.com/news/general-news/la-bola-negra-netflix-criterion-collection-1235239878/",
-      "source_count": 1,
-      "sources": [
-        "IndieWire"
-      ]
-    },
-    {
-      "title": "This Year's Sloan Student Prize-Winning Scripts Ask If We Can Trust the Government, Save the Planet, and More",
-      "url": "https://www.indiewire.com/news/general-news/2027-sloan-student-prize-winners-scripts-1235239851/",
       "source_count": 1,
       "sources": [
         "IndieWire"
@@ -592,6 +613,22 @@
       ]
     },
     {
+      "title": "J.Lo's NSFW Christmas Gift Is Not for the Easily Offended: Here's Where to Buy the Naughty Socks Online",
+      "url": "https://www.billboard.com/culture/product-recommendations/jennifer-lopez-gifted-nsfw-socks-christmas-shop-them-online-1236414477/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
+      "title": "The Hottest Sneakers Designed by Musicians of 2026: Staff Picks",
+      "url": "https://www.billboard.com/lists/jennie-travis-scott-best-artist-sneaker-collaborations-2026/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
       "title": "2026 Kennedy Center Honors Viewership Jumps 28% Over 2025 Edition",
       "url": "https://www.billboard.com/music/awards/kennedy-center-honors-2026-viewership-1236414742/",
       "source_count": 1,
@@ -624,60 +661,19 @@
       ]
     },
     {
-      "title": "Soulja Boy Arrested on Felony Drug Charges in Georgia",
-      "url": "https://www.billboard.com/music/rb-hip-hop/soulja-boy-arrested-charges-1236413784/",
+      "title": "6 Modern Fantasy Books That Rival The Lord of the Rings",
+      "url": "https://www.polygon.com/6-modern-fantasy-books-like-lord-of-the-rings/",
       "source_count": 1,
       "sources": [
-        "Billboard"
+        "Polygon"
       ]
     },
     {
-      "title": "Hilary Duff on Why Returning to Music In 2026 Was 'So Sweet, Full Circle'",
-      "url": "https://www.billboard.com/video/hilary-duff-returning-to-music-in-2026/",
+      "title": "5 Hilarious 'Peanuts' Comics Starring Snoopy as an Ice Skater",
+      "url": "https://www.polygon.com/5-best-peanuts-snoopy-ice-skating/",
       "source_count": 1,
       "sources": [
-        "Billboard"
-      ]
-    },
-    {
-      "title": "Netflix Top 10s: Cliff Booth Follow-Up Opens To 20.9M Views As 'Emily in Paris' Bows Out at No. 1",
-      "url": "https://www.whats-on-netflix.com/news/top-10-reports/netflix-top-10-report-christmas-week-2026/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "The 7 Best Netflix Movies of 2026",
-      "url": "https://www.whats-on-netflix.com/what-to-watch/best-netflix-movies-2026-ranked/",
-      "source_count": 2,
-      "sources": [
-        "What's on Netflix",
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "CBS Medical Drama 'Watson' Sets January 2027 Netflix US Release Date",
-      "url": "https://www.whats-on-netflix.com/news/watson-cbs-netflix-release-date-january-2027/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "'The Trust' Netflix Review: Idris Elba and King Charles Make an Unlikely Double Act",
-      "url": "https://www.whats-on-netflix.com/what-to-watch/the-trust-netflix-review/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
-      ]
-    },
-    {
-      "title": "9 Great Movies Leaving Netflix in January 2027",
-      "url": "https://www.whats-on-netflix.com/leaving-soon/movies-tv-shows-leaving-netflix-january-2027/",
-      "source_count": 1,
-      "sources": [
-        "What's on Netflix"
+        "Polygon"
       ]
     },
     {
@@ -711,23 +707,7 @@
       "sources": [
         "Polygon"
       ]
-    },
-    {
-      "title": "Robert Eggers Reveals the Secret Behind 'Werwulf's Brutal Opening Scene",
-      "url": "https://www.polygon.com/werwulf-robert-eggers-aaron-taylor-johnson-transformation/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "Spider-Man: Brand New Day's Extended Netflix Cut Gets Mixed Fan Reaction",
-      "url": "https://www.polygon.com/spider-man-brand-new-day-extended-cut-clunky-netflix/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
     }
   ],
-  "summary": "Verified intelligence gathered across 90 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 88 deduplicated editorial clusters."
 }
