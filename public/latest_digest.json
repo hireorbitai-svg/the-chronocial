@@ -1,47 +1,60 @@
 {
-  "timestamp": "2027-01-01T01:12:48.813959+00:00",
-  "headline_count": 90,
+  "timestamp": "2027-01-01T09:21:22.747638+00:00",
+  "headline_count": 87,
   "headlines": [
     {
-      "title": "Los Lobos Cofounder Louis Pérez Dies at 73",
-      "url": "https://variety.com/2026/music/news/los-lobos-louis-perez-dead-1236987295/",
-      "source_count": 1,
+      "title": "Dave Chappelle Makes Homophobic Joke About Andy Cohen's Engagement During 'New Year's Eve Live': 'I Thought You Was a Wife!'",
+      "url": "https://variety.com/2026/tv/news/dave-chappelle-homophobic-joke-andy-cohen-engagement-1236987354/",
+      "source_count": 4,
       "sources": [
-        "Variety"
+        "Variety",
+        "Deadline Hollywood",
+        "Deadline Hollywood",
+        "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Chappell Roan Says She Got Past 'Hell' of Writer's Block and Her Second Album Is '80% Written': 'I'm Happy Again, Therefore It's So Much Easier to Make Fun Songs'",
-      "url": "https://variety.com/2026/music/news/chappell-roan-newsletter-end-year-second-album-1236987275/",
-      "source_count": 1,
+      "title": "Alicia Keys Set to Return as Grammys Host for First Time Since 2020",
+      "url": "https://variety.com/2026/music/news/alicia-keys-grammys-host-2027-return-1236987254/",
+      "source_count": 3,
       "sources": [
-        "Variety"
+        "Variety",
+        "Deadline Hollywood",
+        "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Critic Removes Negative 'Harry Potter' Review From Rotten Tomatoes After Being Slammed for Not Watching the Show",
-      "url": "https://variety.com/2026/tv/news/critic-removes-negative-harry-potter-review-rotten-tomatoes-1236987272/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Suspect Arrested After Argument About Talking in Movie Theater Escalates Into Stabbing",
-      "url": "https://variety.com/2026/film/news/suspect-arrested-stabbing-argument-talking-alamo-drafthouse-1236987214/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "How to Watch New Year's Eve Times Square Ball Drop Live Online for Free",
-      "url": "https://variety.com/2026/tv/news/watch-new-years-eve-ball-drop-live-online-1236985519/",
+      "title": "Ryan Seacrest Rings in 2027 on 'Dick Clark's New Year's Rockin' Eve'",
+      "url": "https://variety.com/2026/tv/news/ryan-seacrest-2027-dick-clarks-new-years-rockin-eve-1236987187/",
       "source_count": 3,
       "sources": [
         "Variety",
         "Variety",
-        "Yahoo"
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Sri Ramakrishna Two-Part Biopic in the Works From 'Avijatrik' Director Subhrajit Mitra (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/news/sri-ramakrishna-biopic-subhrajit-mitra-1236985996/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "Kiefer Sutherland Charged With Battery and Assault by L.A. City Attorney",
+      "url": "https://variety.com/2026/tv/news/kiefer-sutherland-charged-battery-assault-misdemeanors-1236987268/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
+    {
+      "title": "9 Video Games That Impressed Us In 2026",
+      "url": "https://deadline.com/2026/12/video-games-that-impressed-in-2026-mixtape-onimusha-way-of-the-sword-marvels-wolverine-final-fantasy-resonance-end-of-year-list-1237260129/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
       ]
     },
     {
@@ -53,91 +66,59 @@
       ]
     },
     {
-      "title": "Media Stocks Winners & Losers In 2026: Shares Catch Year-End Break As AI Darlings Stumble",
-      "url": "https://deadline.com/2026/12/media-stocks-2026-winners-losers-1237254329/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Kiefer Sutherland Hit With Battery Charge & More Over Alleged Uber Driver Assault; '24' Star Looking At Jail Time If Found Guilty",
-      "url": "https://deadline.com/2026/12/keifer-sutherland-charged-uber-assault-1237260939/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Disney's Iger Era Truly Ends: Ex-CEO Quotes Paul McCartney Amid \"Gratitude\"-Filled Board Exit",
-      "url": "https://deadline.com/2026/12/disney-bob-iger-era-ends-1237260913/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Caroline Thompson Dies: 'Edward Scissorhands' & 'The Nightmare Before Christmas' Writer Was 70",
-      "url": "https://deadline.com/2026/12/caroline-thompson-dead-1237260827/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "A Look Ahead: What's Next For Politics & Media In 2027",
-      "url": "https://deadline.com/2026/12/politics-media-2027-whats-ahead-1237260098/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "'Real Housewives' Star Wendy Osefo's Husband Says Netflix Should Make a Movie About Their \"Story\" After Legal Battle",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/real-housewives-wendy-osefo-husband-netflix-movie-legal-battle-1236788022/",
+      "title": "Elon Musk Misses His Own Deadline to Release a Full-Length AI 'Odyssey' Movie",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/elon-musk-grok-ai-odyssey-movie-missed-deadline-1236786742/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Kiefer Sutherland Charged in L.A. Ride-Share Driver Altercation",
-      "url": "https://www.hollywoodreporter.com/news/general-news/kiefer-sutherland-charged-l-a-ride-share-driver-altercation-1236788327/",
+      "title": "'Pendulum' Review: Joseph Gordon-Levitt and Phoebe Dynevor in a Sincere if Schlocky New Age Horror Flick",
+      "url": "https://www.hollywoodreporter.com/movies/movie-reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynevor-1236787724/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "The Best Horror Movies of 2026",
-      "url": "https://www.hollywoodreporter.com/lists/the-best-horror-movies-2026/",
+      "title": "With the Winter Classic, Hockey's Ready for Its Fashion Moment",
+      "url": "https://www.hollywoodreporter.com/lifestyle/style/winter-classic-style-utah-mammoth-arrival-outfits-1236787841/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Parke Rings in 2027 by Relaunching Classics: Shop OG Varsity Mockneck, Vintage Denim and More",
-      "url": "https://www.hollywoodreporter.com/lifestyle/shopping/parke-january-2027-fotm-core-mockneck-restock-discount-code-1236787880/",
+      "title": "Critic Pulls 'Harry Potter' Rotten Tomatoes Review Following Backlash for Not Watching Show",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/critic-pulls-harry-potter-rotten-tomatoes-review-jk-rowling-1236788378/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "Netflix Stock Fell 33 Percent This Year as It Looks to Regain Momentum",
-      "url": "https://www.hollywoodreporter.com/business/business-news/netflixs-spending-blitz-boost-stagnant-share-1236788004/",
+      "title": "Ranveer Singh to reunite with Aditya Dhar for an ambitious ensemble film; project to go on floors in July 2027: Report",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/ranveer-singh-to-reunite-with-aditya-dhar-for-an-ambitious-ensemble-film-project-to-go-on-floors-in-july-2027-report/",
       "source_count": 1,
       "sources": [
-        "The Hollywood Reporter"
+        "Bollywood Hungama"
       ]
     },
     {
-      "title": "Lana Del Rey Announces Double Album Release in April",
-      "url": "https://www.hollywoodreporter.com/music/music-news/lana-del-rey-double-album-release-april-stove-youve-got-friend-1236788041/",
+      "title": "Kusha Kapila apologises for \"Paani pairon pe\" remark at Women in Comedy Roundtable: \"It was a bad joke; it was in terrible taste, and I am really sorry\"",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/kusha-kapila-apologises-for-paani-pairon-pe-remark-at-women-in-comedy-roundtable-it-was-a-bad-joke-it-was-in-terrible-taste-and-i-am-really-sorry/",
       "source_count": 1,
       "sources": [
-        "The Hollywood Reporter"
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "Spirit Pre-Teaser: Prabhas and Triptii Dimri's romance takes centre stage in Sandeep Reddy Vanga's cop flick glimpse",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/spirit-pre-teaser-prabhas-and-triptii-dimris-romance-takes-centre-stage-in-sandeep-reddy-vangas-cop-flick-glimpse/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
       ]
     },
     {
@@ -165,27 +146,19 @@
       ]
     },
     {
-      "title": "SCOOP: Mohit Suri's next with Ahaan Panday and Aneet Padda tentatively titled Tu Aa Bhi Ja",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-mohit-suris-next-with-ahaan-panday-and-aneet-padda-tentatively-titled-tu-aa-bhi-ja/",
+      "title": "What To Watch Friday: Dexter: Resurrection Finale, New Yellowjackets, And More",
+      "url": "https://www.tvline.com/2359995/what-to-watch-january-1-2027-tv-shows-movies-streaming/",
       "source_count": 1,
       "sources": [
-        "Bollywood Hungama"
+        "TVLine"
       ]
     },
     {
-      "title": "Aditya Dhar's B62 studios leases three commercial properties in Mumbai's Bandra for Rs 15.79 crores",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/aditya-dhars-b62-studios-leases-three-commercial-properties-in-mumbais-bandra-for-rs-15-79-crores/",
+      "title": "Harry Potter Star Dominic McLaughlin's Only Other TV Show Is Impossible To Stream",
+      "url": "https://www.tvline.com/2357312/harry-potter-star-dominic-mclaughlin-other-tv-show-impossible-stream/",
       "source_count": 1,
       "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "EXCLUSIVE: Golmaal 5 cleared by CBFC WITHOUT cuts; is 2 hours and 40 minutes long",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/exclusive-golmaal-5-cleared-by-cbfc-without-cuts-is-2-hours-and-40-minutes-long/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
+        "TVLine"
       ]
     },
     {
@@ -207,23 +180,14 @@
     {
       "title": "How To Watch New Year's Eve Live: Nashville's Big Bash",
       "url": "https://www.tvline.com/2352634/how-watch-new-years-eve-live-nashvilles-big-bash/",
-      "source_count": 2,
-      "sources": [
-        "TVLine",
-        "TVLine"
-      ]
-    },
-    {
-      "title": "How To Watch The 2026-27 Cotton Bowl",
-      "url": "https://www.tvline.com/2353049/how-watch-2026-2027-cotton-bowl/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Quote Of The Day By Tom Hanks: 'I Start Thinking About Mistakes I Made With My Own Kids And...'",
-      "url": "https://www.tvline.com/2343745/quote-of-the-day-tom-hanks-parenting-mistakes/",
+      "title": "How To Watch The 2026-27 Cotton Bowl",
+      "url": "https://www.tvline.com/2353049/how-watch-2026-2027-cotton-bowl/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -463,43 +427,51 @@
       ]
     },
     {
-      "title": "Trump aides meet on Iran next steps, possibly Cuba, sources say",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTmhveVRuZ3ZkbHk5MWloQnpCczlmMFo5MUluTkFBWjdDd1A2UGZkZlczUXFwRkFkN3RlSHpDMnZWSTc0NmZ5czdmb0xPRjhfMkJ0WnJDMUhqZHE2WjVVNkFlQWlMcThhZ0lRMUI2cE5GTHJyUlNRdnhvTFlCUzUxa3JobmYwOFFOOFFSclN5UDhTbGZpajJSWDdHSWTSAaIBQVVfeXFMTWVXeVZ6MXBjVmRVSUNnNXByYTh4YjdQRlJ1V0gyYzFMN3ljZk9HY1c2ZGVzUXBkS2s0TzdwWW9nY3VXYXNHUFIwT2ZHTEJhcl8yMDdlY01oM1VNdWtDNUxrOFlJendSdVo4OFVWLTRtb2tjbW81eVZBU1QzaDNFSloxQ1lQbnlRdXE4d3dYUXVSYzdTQll6eWdQbDJycm9HQWFB",
+      "title": "No evidence Cuba is developing missiles cited by Trump, Reuters sources say - National",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wSEwtdW52WGFIN2dORWFNYlJhMElnbXdKTldCZmVrYmtDM1V1NnVQdFRNVW5Da25EWHpmdFloN29lNGxKMjVYbXFxNUJqN1E1SVlZSFJNUTR4VjVrNG9oR2RBWUNKU1pYdVFpQWI5RTgyQQ",
+      "source_count": 1,
+      "sources": [
+        "Global News"
+      ]
+    },
+    {
+      "title": "Exclusive-Trump was briefed on Israeli intelligence suggesting Cuba threat, sources say",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkJDQlBFWEZQRlVrXzdKSnRTc0U3dGJPSHdKZVcwZElsWDdiMkZuMG9MaU5wdS1EUVFaajNmMzh5MUlZb0pGOFh4bXl6NkwwOFRvSHZWQ0l0ZmF6b3lZaHhGX09kNzBmXzRiWlNrdEZiU21vSldHczhQZVNHQ19EZEhoQVJOeS10bXZRTDJ1bVEwVkZLZ3RUbTZlRFZXWTRiZ0pGQkhUMA",
+      "source_count": 1,
+      "sources": [
+        "Yahoo"
+      ]
+    },
+    {
+      "title": "Armed military vehicles, soldiers, posted in Cuba's capital, Reuters witnesses say",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM29DTWlsS2p4aWFuQlEwODAwN3MzbWNSOUlVSXJBTS1SbDVMa2xiUFFVNU5fS3N4Y0wwN3dheVRsRmFnZXZmSXN5bGNCZE8wUDYzZnhIZ2N2THM4NXN4VFRQTmxsMkR6VHBVcDlrV1JIbkwzalBKWUIybk1jYnIwanNzQ0lFU3JnV3FfNjRKWkRKUkJHVFRuSjNUNy1PNDFDVUN0X0tubEQtMkFSRDAtRlJVb9IBuAFBVV95cUxOQ0hadjBNc05CZlFMZlF1T1E3em9ObmpKRnhsSEdDem4zYWdGMV9QZWpnQWpBZy1YQ0hiMnZpVkEtbkg2TTgxcWNfX09SNXdmUTFtS2pnNEhJRktOWE1MdDNyRVYzM244SHNFY1NrU3VsSXA2clY1c1R0QmVCTjAxSEFiVTl0YkdYajN2MkxMRmRJMGl6X29uV3hSZTE0TnlKUS0zenRZclNrY004RDY1Q05RVXhsSC1Z",
       "source_count": 1,
       "sources": [
         "ThePrint"
       ]
     },
     {
-      "title": "Dune: Part Three opens in China with contentious robe inspired by Dalai Lama intact, China News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNak1jeFY0ZzR5SmZhQ1E4d0tNWEwteHFubkNkX011WXhlT3pZNkRkSVZkX0UyenhsR3lyb1RmZ0pSLUdfUWJHVXFxbzAzdWtWMHd4cGVDb0NXTjRDNWRVeVFUVGRud0VuNEluSEhZNHFFbk5ySURINnJ1Y0ZkTndRNFdnT0phRTdmSGNQNGhqZnNCcWZ3Vmo4WkYtQjZjZUpobjRJ",
+      "title": "China passes financial sector law to tighten oversight, protect investors, China News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSXZBUWk5VV93cVd6bmtYQjhXRm5EaDRETE50THNGc0NFaDMxVXZCY2psR2p5RjlnOHpwamlUckxDR0RraFZKM2szTXdDb3ZRdGhrNmVuV3FyNHZiYXB6aHZyWkcyYjktdlFicElERmlkNlBkTnF2a25KYWhvT19kUEYyR0pDRU5IUm43bVpCdUlyLVJLeWw4Sm1sLWZla1ZD",
       "source_count": 1,
       "sources": [
         "AsiaOne.com"
       ]
     },
     {
-      "title": "Israeli intelligence warned Trump in 2025 of Iranian drones in Cuba, US intelligence uncorroborated: Report",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTHRaX3h5OGFvNVBTSTJ3U1o4SUttdld3ZmJzZVdjQ01ibUkxRUN6OFdmclhzMW41cGY4Q0E2TkhrTVZGSVV0X0JkX3dFZFhGamNMeGUyQm5henNQX0Uya05NanFHQ19haXRsc1NTcnhXOEpKbk9ySHNieUg1MU5KOWFiZDNSLVhkamtOWU9xRmxDblFMQkwyTTQ0bnJCMzhKMjJsU3FjSW5RUThBdGMyN2o1Z0VUb3MwbDFwbFZ0YTQ5WHFHR0FNMWlCWHIyaElIMHdyNlhIQXJCYWdhMWNfM3VjN3pVTFBkM1pYNGhR",
-      "source_count": 1,
-      "sources": [
-        "ANI News"
-      ]
-    },
-    {
-      "title": "Xi gives China's economy a passing grade, with growth expected at about 4.6%",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wXzU1T0RLZTlxSHlxb3F1bTdsVnJ6bXRIZFpOc1d1dmxNazNuQ1Njc0dNS1M5Si1xdUdraVBXR1FxZURORkphUGpxVjhMak12aUE",
+      "title": "Reuters: AI boom powers South Korea's best export year in 53 years",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Nc2gxS0FabUhWUG5aa2wxMWg3Ykd3ZlNzc0NDWDlCRkVTaU1ZZkk0SlBycVdNdjJsaU5kaExPa2lSN1JYOUo5dVpBTlVlc0Naanc",
       "source_count": 1,
       "sources": [
         "Digg"
       ]
     },
     {
-      "title": "France facing wave of cyberattacks of \"unprecedented\" intensity, PM Lecornu says",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMEJsMEt2MTRyTUtOUU9waHc4SFBFajdmeTZqU2V1dVNGY2FrVWttM0NJRUZQVy1OdzR5Mmd3eGJUT3BoTnhnX3YtVUZYcndJbmNmYVJXTmx1T3M5eTJtM24wV3RsMXIwRFVNYlJuNExMem9wamFqLWg3VTJDWXhPcTdtWHppSDdUeGlSNkhQQVBGYUVNaFFUanYyV3ptQTkxX2VNaVBBY1l6Z3pic1BQalZCeVU5cXZMLV9Ecg",
+      "title": "Anthropic thwarts cyber intrusions as Google's Gemini code breach puts AI security under scrutiny",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmNfdVlsR3BPSy1rNV96RkNLYVRlQzI0bjltelhpOGRoQUI2cnN2dTdfUVFKTVNEZGoza011UVpqREVVdGVWZnZrVVBlWkNzQTJ0ekJZVDNkWEx2ejV3VzR4S1FyY3NNc0VuQnNqY1FidDg3UE9rWU8tSzFmczFjNmRPT1JnWEV3SjgtYVlSRzNPNkJYSHVQYnRzYnBRXzdJaThabUxKSy02SjlEUE8yb24tN0lBRjh1YjNfa25PRHE5UdIBxwFBVV95cUxQdGFJVjhOVVFNVm03YUxIZG1WbmszeklmcWYwdmFyS1EzcXNHbGR0dDJXd2ZiOUl0TnNpTVMxT1lhZW9rb2lOY3NkcGZqMVY5WXRuSGdiWHAySk5ibmVXVUFkNDdRbW1TVktMQ0UzblhRREsyZnhIWnlJaDV4cEpUaTI5X0xFQzFreThDcmptX0lrbl9ZS1dZQTQ4Uml4XzNuU3A2YUtleTVtV3ZyZXVUTlAyOGdqWXZxcUQ2blp3M2tFNHhKeE1Z",
       "source_count": 1,
       "sources": [
-        "CNA"
+        "Storyboard18"
       ]
     },
     {
@@ -599,34 +571,41 @@
       ]
     },
     {
+      "title": "Alicia Keys Set to Host 2027 Grammys",
+      "url": "https://www.billboard.com/music/awards/alicia-keys-2027-grammys-host-1236415685/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
+      "title": "Louie Pérez, Los Lobos Co-Founder & Lyricist, Dies at 73",
+      "url": "https://www.billboard.com/music/music-news/louie-perez-death-los-lobos-1236415855/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
+      "title": "Lainey Wilson Announces New Album 'Golden West' & Single 'Ride All Night' Ahead of New Year's Eve Performance",
+      "url": "https://www.billboard.com/music/country/lainey-wilson-ride-all-night-golden-west-album-release-date-1236415841/",
+      "source_count": 2,
+      "sources": [
+        "Billboard",
+        "Billboard"
+      ]
+    },
+    {
+      "title": "Here's Where to Watch 'A Toast to 2026!' Live Online for Free",
+      "url": "https://www.billboard.com/culture/product-recommendations/a-toast-to-2026-new-years-eve-watch-nbc-live-online-free-1236411858/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
       "title": "Chappell Roan Reflects On 'Worst Year of My Life,' Gives Promising Update on New Album",
       "url": "https://www.billboard.com/music/music-news/chappell-roan-new-album-update-new-years-letter-1236415810/",
-      "source_count": 1,
-      "sources": [
-        "Billboard"
-      ]
-    },
-    {
-      "title": "How to Watch 'Dick Clark's New Year's Rockin' Eve' for Free Online to See Lainey Wilson, RAYE, Ne-Yo & More",
-      "url": "https://www.billboard.com/culture/product-recommendations/dick-clarks-new-years-rockin-eve-how-to-watch-online-free-2-1236414217/",
-      "source_count": 3,
-      "sources": [
-        "Billboard",
-        "Billboard",
-        "Billboard"
-      ]
-    },
-    {
-      "title": "Rosetta Stone Is 20% Off: Grab the Deal and Learn a New Language to Sing Along to Your Favorite Latin and K-Pop Hits",
-      "url": "https://www.billboard.com/culture/product-recommendations/learn-new-language-international-music-shop-lessons-here-1236415731/",
-      "source_count": 1,
-      "sources": [
-        "Billboard"
-      ]
-    },
-    {
-      "title": "Shakira, Thalia, Chayanne and More Latin Artists Share Their Wishes for 2027",
-      "url": "https://www.billboard.com/music/latin/shakira-thalia-chayanne-latin-artists-new-years-wishes-1236415757/",
       "source_count": 1,
       "sources": [
         "Billboard"
@@ -681,6 +660,22 @@
       ]
     },
     {
+      "title": "37 Years Later, 'Calvin and Hobbes' Still Has the Perfect Response to New Year's Resolutions",
+      "url": "https://www.polygon.com/calvin-and-hobbes-new-years-resolutions/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
+      "title": "10 Perfect 'Peanuts' Comics to Help You Ring in the New Year",
+      "url": "https://www.polygon.com/best-peanuts-new-years-day-comics/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
       "title": "Eye of Sauron and The One Ring location in Fortnite Infinite Season 1",
       "url": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/",
       "source_count": 1,
@@ -711,23 +706,7 @@
       "sources": [
         "Polygon"
       ]
-    },
-    {
-      "title": "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
-      "url": "https://www.polygon.com/steam-best-selling-top-played-2026-analysis/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "They KEEP asking him to say this...",
-      "url": "https://www.polygon.com/video/they-keep-asking-him-to-say-this/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
     }
   ],
-  "summary": "Verified intelligence gathered across 90 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 87 deduplicated editorial clusters."
 }
