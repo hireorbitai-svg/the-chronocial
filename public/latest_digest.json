@@ -1,7 +1,15 @@
 {
-  "timestamp": "2027-01-02T04:58:08.823254+00:00",
-  "headline_count": 90,
+  "timestamp": "2027-01-02T13:04:46.135415+00:00",
+  "headline_count": 91,
   "headlines": [
+    {
+      "title": "'Spider-Man,' 'The Odyssey' and 'Avengers: Doomsday' Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
+      "url": "https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599/",
+      "source_count": 1,
+      "sources": [
+        "Variety"
+      ]
+    },
     {
       "title": "20 Best Movies New to Streaming in January: 'Primetime,' 'Fjord,' 'Hope,' 'Buddy,' 'Frankenstein: The Reborn Cut' and More",
       "url": "https://variety.com/lists/best-movies-streaming-january-2027/",
@@ -40,14 +48,6 @@
     {
       "title": "K-Pop Star Rain Plays Yangon on New Year's Eve, Agency Insists Myanmar Concert Had No Political Aim",
       "url": "https://variety.com/2027/music/news/kpop-star-rain-plays-myanmar-show-un-expert-plea-1236987520/",
-      "source_count": 1,
-      "sources": [
-        "Variety"
-      ]
-    },
-    {
-      "title": "Hilary Duff, Ryan Seacrest, Anderson Cooper, Andy Cohen and More Celebrate New Year's Eve: Celeb Red Carpet Photos (December 2026)",
-      "url": "https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/",
       "source_count": 1,
       "sources": [
         "Variety"
@@ -119,6 +119,38 @@
       ]
     },
     {
+      "title": "SCOOP: Akshay Kumar's BIG January 8 surprise revealed; 2-minute Mauja Hi Mauja teaser to debut with Rohit Shetty and Ajay Devgn's Golmaal 5",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-akshay-kumars-big-january-8-surprise-revealed-2-minute-mauja-hi-mauja-teaser-to-debut-with-rohit-shetty-and-ajay-devgns-golmaal-5/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "Salman Khan sustains eye and forehead injuries while rehearsing action sequences for Monster: Report",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/salman-khan-sustains-eye-and-forehead-injuries-while-rehearsing-action-sequences-for-monster-report/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "CONFIRMED! Huma Qureshi-starrer Bayaan to directly release on Zee 5 on January 8, trailer out",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/confirmed-huma-qureshi-starrer-bayaan-to-directly-release-on-zee-5-on-january-8-trailer-out/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
+      ]
+    },
+    {
+      "title": "Khosla Ka Ghosla 2 to arrive sooner in cinemas on February 12, 2027",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/khosla-ka-ghosla-2-to-arrive-sooner-in-cinemas-on-february-12-2027/",
+      "source_count": 1,
+      "sources": [
+        "Bollywood Hungama"
+      ]
+    },
+    {
       "title": "SCOOP: Kartik Aaryan-starrer Naagzilla postponed; won't release on February 12",
       "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-kartik-aaryan-starrer-naagzilla-postponed-wont-release-on-february-12/",
       "source_count": 1,
@@ -135,80 +167,48 @@
       ]
     },
     {
-      "title": "Ranveer Singh to reunite with Aditya Dhar for an ambitious ensemble film; project to go on floors in July 2027: Report",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/ranveer-singh-to-reunite-with-aditya-dhar-for-an-ambitious-ensemble-film-project-to-go-on-floors-in-july-2027-report/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Kusha Kapila apologises for \"Paani pairon pe\" remark at Women in Comedy Roundtable: \"It was a bad joke; it was in terrible taste, and I am really sorry\"",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/kusha-kapila-apologises-for-paani-pairon-pe-remark-at-women-in-comedy-roundtable-it-was-a-bad-joke-it-was-in-terrible-taste-and-i-am-really-sorry/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Spirit Pre-Teaser: Prabhas and Triptii Dimri's romance takes centre stage in Sandeep Reddy Vanga's cop flick glimpse",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/spirit-pre-teaser-prabhas-and-triptii-dimris-romance-takes-centre-stage-in-sandeep-reddy-vangas-cop-flick-glimpse/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Sudhir Mishra brings Adarsh Gourav, Genelia Deshmukh and Rajat Kapoor together for Prime Video series: Report",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/sudhir-mishra-brings-adarsh-gourav-genelia-deshmukh-and-rajat-kapoor-together-for-prime-video-series-report/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Why Nitty From The Rockford Files Looks So Familiar",
-      "url": "https://www.tvline.com/2360062/nitty-the-rockford-files-actor-felix-solis/",
+      "title": "Jeff Goldblum Once Guest-Starred On This Hit Happy Days Spinoff",
+      "url": "https://www.tvline.com/2360831/jeff-goldblum-guest-star-happy-days-spinoff-laverne-and-shirley/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Why David Boreanaz's The Rockford Files Reboot Cut A Character From The Original Series",
-      "url": "https://www.tvline.com/2361303/why-david-boreanaz-the-rockford-files-reboot-cut-original-character/",
+      "title": "Adam Driver Guest-Starred On The Simpsons As His Fan-Favorite HBO Series' Character",
+      "url": "https://www.tvline.com/2360682/adam-driver-guest-starred-simpsons-hbo-character-girls-adam-sackler/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Julia Roberts Agreed To Guest Star On Friends On Two Conditions",
-      "url": "https://www.tvline.com/2359911/julia-roberts-friends-guest-star-conditions/",
+      "title": "Harry Potter's New Hagrid Actor's Big Break Came On A Cult Classic British Sitcom",
+      "url": "https://www.tvline.com/2360602/harry-potter-hagrid-actor-nick-frost-break-cult-classic-british-sitcom-spaced/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "5 TV Shows To Watch If You Like Beast Games",
-      "url": "https://www.tvline.com/2357939/tv-shows-like-beast-games/",
+      "title": "5 Best Norm Macdonald SNL Sketches, Ranked",
+      "url": "https://www.tvline.com/2360213/norm-macdonald-best-snl-sketches-ranked/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Harry Potter's Argus Filch Actor Had A Different Role In One Of The Warner Bros. Movies",
-      "url": "https://www.tvline.com/2360902/harry-potter-argus-filch-paul-whitehouse-role-warner-bros-movie/",
+      "title": "Quote Of The Day By Gary Sinise: 'I Thought I Knew Everything, But...'",
+      "url": "https://www.tvline.com/2358341/quote-of-the-day-gary-sinise-learning-about-son/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Clint Eastwood Had A Supporting Role On A Forgotten Reality TV Show",
-      "url": "https://www.tvline.com/2359844/clint-eastwood-supporting-role-reality-tv-show-mrs-eastwood-and-company/",
+      "title": "What To Watch Saturday: The Rockford Files Premiere, Lacey Chabert Hallmark Movie, And More",
+      "url": "https://www.tvline.com/2359118/what-to-watch-january-2-2027-tv-shows-movies-streaming/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -448,19 +448,19 @@
       ]
     },
     {
+      "title": "Iran Tried to Weaponise Fentanyl, US Intelligence Says: Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS3diaTBDcW1nYjBUclZMLVZBS2JiY0U0WWNyVWlLYlNUSVFBbUdqaXI1TVFzWGp1clRvUDA1REh1Um1vUmlOTnBycjZSNzVJLWJkMWtTT2hXaDJfUHJUejhnZENsaV9XNlhzS0FCLVc2TEhTSGx1Q0FFbE9wTTNXd3dKcFMzZWpBOUgzTktkNUtJT1h1dTV5VWVvX3JvQ0hrMV9WWdIBpgFBVV95cUxQajhnT0Y0MG5aa2FxcDkyb084UWRwWXBXUFF1c1lSM1k3T2ZyblpxcFg3Y3pZU3NPcWVLOHd2blNzOUNrU2pYSWVWNC1hR0ZLekw0UHpReWFFcTNVdWFfU1djVGExSnpncW9wZXp3NktMbm1ZUURPLTNyVG4yUm5Mbzh6d3RMbllyN2ozbUZZX3l5Nl80UDl6Y3hYSjYyREtySjRvaGtB",
+      "source_count": 1,
+      "sources": [
+        "MY.UA"
+      ]
+    },
+    {
       "title": "Blasts hit across Iran in apparent resumption of US strikes",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT25YeG1MUU8wOTJreXpHb2N6Y2JzNzFpVXZVRUo2TFRodUh0MV9hb0hWcURYUEZGUl80bFJ2V2RTUkhmR1NWSlctWVNza0tTSlY4MVhBUzdDajRpVlh4bmFldi1iU0t6MnhFUS1GSW5ZVk5rMUNDdHR6cDhUMENiZmZsSk9Rb2lsZDNVRjBmclY3SlRZZ0ttVVFB0gGfAUFVX3lxTE9TVVdzNnpnbVkzd1BvRDFqTi1JV0dNTDFXQWpmZG5BenY0RzMyLVJiVHNpa3VjYWU2a1lCSWg5bmE3WE5USUFwRmtlOGNURVdYVXBQaE9XbWoxTk5VdTJpc3ZFQ1dqcF9Hb25jSDdSVjBfVTV4SnF4R0RxR3otOGtmMEdfTFBYTkUyRGxjZ0ZhaHFDWFBnbzNWMEJPTHdPcw",
       "source_count": 1,
       "sources": [
         "ThePrint"
-      ]
-    },
-    {
-      "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMk15TU9DMTFFNjFFcC11cFc0VjdzMzN3M3dCYTg0RGFDUXdTREVtYUFzdlJPNU9pS2psV0ZTcVZLWU1ydHp5Q1FZSkJfOWZ2N3NDbm9nUnBGWlIxOHQ0cmg2cG42M3VzV2JoN0VncDRnNVI5NWJ1TVFkUlhzWjdvWWZpenZDZw",
-      "source_count": 1,
-      "sources": [
-        "Yahoo"
       ]
     },
     {
@@ -472,19 +472,19 @@
       ]
     },
     {
-      "title": "Binance Wallet suspends crypto relay services after security incident",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVGFHWXhkdEEzVF96LTA0WG9QX0YtTGtTRU1peEs4VzFHZDhBcW8tZmJFR0FmR1lzU0xVTm53NUltS3dwWW9GejVfTDExdVlLUUIxTzFIT3Bia0RjVnVEVlZDcm0wN0wwQ1FmTU9LTkR1dHBCaGtMYkZsR0JDc1ZhV1kxdjNNdjljbUpObmVONHNGcnpVSEFRbTd2MkVPUzVKdTRVUF9ZSmUySEJ0akwxVU12VkZrWFJ5cUE",
+      "title": "North Korean economy supported by Russia and China ties, but gains are uneven, World News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMDdqTHRyM1p4RC1nbFBzeTk2N0RYRjBLdUpROWF5czRTRHNxdERWUjdKSFN3VGk2VkR2YXFpdS13LVQwc3IzVTdEMm9FM2d2cFNlVnhKRjRVMHZBbVJSZmFfZzc2d1dpMXkxb1BTdUtuRnJLNE14REpWamt3eDBfLVF6TlVhWmZaVTdCQ1M5Q2lwbUV5cUtpR1NEZEktOWM0",
       "source_count": 1,
       "sources": [
-        "CNA"
+        "AsiaOne.com"
       ]
     },
     {
-      "title": "Anthropic thwarts cyber intrusions as Google's Gemini code breach puts AI security under scrutiny",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmNfdVlsR3BPSy1rNV96RkNLYVRlQzI0bjltelhpOGRoQUI2cnN2dTdfUVFKTVNEZGoza011UVpqREVVdGVWZnZrVVBlWkNzQTJ0ekJZVDNkWEx2ejV3VzR4S1FyY3NNc0VuQnNqY1FidDg3UE9rWU8tSzFmczFjNmRPT1JnWEV3SjgtYVlSRzNPNkJYSHVQYnRzYnBRXzdJaThabUxKSy02SjlEUE8yb24tN0lBRjh1YjNfa25PRHE5UdIBxwFBVV95cUxQdGFJVjhOVVFNVm03YUxIZG1WbmszeklmcWYwdmFyS1EzcXNHbGR0dDJXd2ZiOUl0TnNpTVMxT1lhZW9rb2lOY3NkcGZqMVY5WXRuSGdiWHAySk5ibmVXVUFkNDdRbW1TVktMQ0UzblhRREsyZnhIWnlJaDV4cEpUaTI5X0xFQzFreThDcmptX0lrbl9ZS1dZQTQ4Uml4XzNuU3A2YUtleTVtV3ZyZXVUTlAyOGdqWXZxcUQ2blp3M2tFNHhKeE1Z",
+      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdFZBVk91SzZXLWZOWFg4U2QyTFhOY1BIdzdEaUpJd0w2RUhhLXhhZHNPN1ZMcF81clVLNDNnbFB0WUJoNnEwVXJnMUhOLUplT2ROZFBHNVM2M0hxWU9lYWpzSjZFU0x5Y2dpNEJBTE01QWFTRnJRNWNuRlg3Uy1ZcF9rRUpEa0tvMDA0Z20tUzJ0UHhZekx6QkpoR0dwRXpHMnV4VWhEQzJWOHV1ZktMaFBsMS3SAboBQVVfeXFMTm9oRV8zc0lYcEsxSUtuTC1FdUE2WkZQcUlZTDQwRzJRWVNXZWZhbkR6Mko2dWs0bWdrVTZ2ZTRvM1RVNm9SUWo3eDFQeG01OW84bk93bDU3WVdGdGpGTkJBVjlNSXc4VlVRNGJjNFYwWHpmR2V0YWVjSFBHUlRodHA3Y3R6RzhhaGRFUS1zZ1VyVnlDRi1DOWdILUlvT1FpV05iQjdRYzBsQzFCeFFRX1lGWnA4S3ZEa0ln",
       "source_count": 1,
       "sources": [
-        "Storyboard18"
+        "ThePrint"
       ]
     },
     {
@@ -688,46 +688,53 @@
       ]
     },
     {
-      "title": "James Cameron's R-Rated 137-Minute Sci-Fi Action Masterpiece Officially Lands on Peacock",
-      "url": "https://www.polygon.com/aliens-james-cameron-peacock-streaming/",
-      "source_count": 2,
-      "sources": [
-        "Polygon",
-        "Polygon"
-      ]
-    },
-    {
-      "title": "5 Classic Nintendo Games That Are So Good They Never Need a Remake",
-      "url": "https://www.polygon.com/classic-nintendo-games-no-remakes/",
+      "title": "Hailee Steinfeld's Most Anticipated Superhero Project of 2027 Isn't Live-Action - and It's Way Bigger Than You Think",
+      "url": "https://www.polygon.com/spider-man-beyond-the-spider-verse-most-anticipated-2027/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "10 Years Later, J.J. Abrams' Near-Perfect Space Sci-Fi is Officially Free to Stream",
-      "url": "https://www.polygon.com/star-trek-beyond-streaming-tubi-january-2027/",
+      "title": "40 Years Later, the Most Ridiculous 'Karate Kid' Ripoff Is Free to Stream",
+      "url": "https://www.polygon.com/jean-claude-van-damme-no-retreat-no-surrender-free-streaming-tubi/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics",
-      "url": "https://www.polygon.com/mewgenics-radical-rat-rain-bug-combat/",
+      "title": "These are Rich Keeble's favorite Monoco voice lines",
+      "url": "https://www.polygon.com/video/monoco-expedition-33-rich-keeble-favorite-lines/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "Zelda: Breath of the Wild Officially Saved Nintendo's Franchise",
-      "url": "https://www.polygon.com/legend-of-zelda-breath-of-the-wild-saved-the-series/",
+      "title": "Karl Urban's R-Rated 116-Minute Action Fantasy Officially Lands on Prime Video",
+      "url": "https://www.polygon.com/mortal-kombat-2-streaming-hbo-max-prime-video/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
+      "title": "5 Best Gothic Horror Movies To Binge This Winter",
+      "url": "https://www.polygon.com/gothic-horror-movies-binge-winter/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
+      "title": "68 Years Ago, 'Peanuts' Delivered Its Most Ruthless Take on New Year's Resolutions",
+      "url": "https://www.polygon.com/peanuts-comics-lucy-new-years/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     }
   ],
-  "summary": "Verified intelligence gathered across 90 deduplicated editorial clusters."
+  "summary": "Verified intelligence gathered across 91 deduplicated editorial clusters."
 }
