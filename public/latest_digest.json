@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T23:23:14.199768+00:00",
+  "timestamp": "2027-01-02T04:58:08.823254+00:00",
   "headline_count": 90,
   "headlines": [
     {
@@ -31,9 +31,10 @@
     {
       "title": "'Small Town Trouble: Texas' Mysteriously Pulled From Bravo and Removed From Peacock",
       "url": "https://variety.com/2027/tv/news/small-town-trouble-texas-pulled-from-bravo-removed-from-peacock-1236987515/",
-      "source_count": 1,
+      "source_count": 2,
       "sources": [
-        "Variety"
+        "Variety",
+        "Deadline Hollywood"
       ]
     },
     {
@@ -53,6 +54,22 @@
       ]
     },
     {
+      "title": "Fox 11's Ross Palombo Interviews Hancock Park Man About Storm, Fails To Recognize He's Talking To Thomas Lennon",
+      "url": "https://deadline.com/2027/01/fox-11-ross-palombo-interviews-thomas-lennon-hancock-park-1237261334/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
+      ]
+    },
+    {
+      "title": "Brendan Dassey's Life Sentence Commuted; Wisconsin Man Was Featured In 'Making a Murderer'",
+      "url": "https://deadline.com/2027/01/making-a-murderer-brendan-dassey-sentence-commutation-1237261263/",
+      "source_count": 1,
+      "sources": [
+        "Deadline Hollywood"
+      ]
+    },
+    {
       "title": "'Twister's Sean Whalen Playfully Reprises Role From 1996 Movie Amid Reports Of Tornados In So Cal",
       "url": "https://deadline.com/2027/01/twisters-sean-whalen-spoofs-role-tornados-1237261255/",
       "source_count": 1,
@@ -69,35 +86,19 @@
       ]
     },
     {
-      "title": "Marvel Cinematic Universe Racks Up $4.4B In 2026, More Than Some Studios; Reps 12% Of $35B+ Global B.O.",
-      "url": "https://deadline.com/2027/01/box-office-2026-mcu-doomsday-spider-man-1237261227/",
-      "source_count": 1,
+      "title": "When and Where to Watch the 2027 Rose Parade and Rose Bowl Game After Historic Weather Delay",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-rose-parade-rose-bowl-game-2027-free-saturday-jan-2-1236788285/",
+      "source_count": 2,
       "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "Andrew Lloyd Webber Reveals Mona Lisa Musical Title, Teases \"Surprise\" Star",
-      "url": "https://deadline.com/2027/01/andrew-lloyd-webber-find-the-mona-lisa-musical-1237261224/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
-      ]
-    },
-    {
-      "title": "2027 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable",
-      "url": "https://deadline.com/feature/2027-premiere-dates-broadcast-streaming-cable-1237260974/",
-      "source_count": 1,
-      "sources": [
-        "Deadline Hollywood"
+        "The Hollywood Reporter",
+        "The Hollywood Reporter"
       ]
     },
     {
       "title": "The Most Anticipated Horror Movies of 2027",
       "url": "https://www.hollywoodreporter.com/lists/2027-new-horror-movie-releases/",
-      "source_count": 2,
+      "source_count": 1,
       "sources": [
-        "The Hollywood Reporter",
         "The Hollywood Reporter"
       ]
     },
@@ -110,19 +111,19 @@
       ]
     },
     {
-      "title": "Peach Bowl Livestream: Where To Watch Georgia Bulldogs vs. BYU Cougars Game Online",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-georgia-byu-peach-bowl-2027-free-football-livestream-1236787419/",
+      "title": "TV Premiere Dates 2027: The Complete Guide",
+      "url": "https://www.hollywoodreporter.com/lists/2027-tv-premiere-dates-calendar/",
       "source_count": 1,
       "sources": [
         "The Hollywood Reporter"
       ]
     },
     {
-      "title": "TV Premiere Dates 2027: The Complete Guide",
-      "url": "https://www.hollywoodreporter.com/lists/2027-tv-premiere-dates-calendar/",
+      "title": "SCOOP: Kartik Aaryan-starrer Naagzilla postponed; won't release on February 12",
+      "url": "https://www.bollywoodhungama.com/news/bollywood/scoop-kartik-aaryan-starrer-naagzilla-postponed-wont-release-on-february-12/",
       "source_count": 1,
       "sources": [
-        "The Hollywood Reporter"
+        "Bollywood Hungama"
       ]
     },
     {
@@ -166,56 +167,48 @@
       ]
     },
     {
-      "title": "Bombay High Court grants interim relief to Excel Entertainment in Half distribution dispute with Fragrant Nature Film Creations",
-      "url": "https://www.bollywoodhungama.com/news/bollywood/bombay-high-court-grants-interim-relief-to-excel-entertainment-in-half-distribution-dispute-with-fragrant-nature-film-creations/",
-      "source_count": 1,
-      "sources": [
-        "Bollywood Hungama"
-      ]
-    },
-    {
-      "title": "Why Emily Cooper From Emily In Paris Looks So Familiar",
-      "url": "https://www.tvline.com/2360517/emily-cooper-emily-in-paris-actress-lily-collins/",
+      "title": "Why Nitty From The Rockford Files Looks So Familiar",
+      "url": "https://www.tvline.com/2360062/nitty-the-rockford-files-actor-felix-solis/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Why Angel From The Rockford Files Looks So Familiar",
-      "url": "https://www.tvline.com/2359544/angel-the-rockford-files-actor-brandon-t-jackson/",
+      "title": "Why David Boreanaz's The Rockford Files Reboot Cut A Character From The Original Series",
+      "url": "https://www.tvline.com/2361303/why-david-boreanaz-the-rockford-files-reboot-cut-original-character/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "This Beloved '60s Sitcom Received A Japanese Remake 40 Years Later",
-      "url": "https://www.tvline.com/2360254/beloved-60s-sitcom-japanese-remake-bewitched-in-tokyo/",
+      "title": "Julia Roberts Agreed To Guest Star On Friends On Two Conditions",
+      "url": "https://www.tvline.com/2359911/julia-roberts-friends-guest-star-conditions/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Clint Eastwood Made An Appearance In One Of TV's First World War II Dramas",
-      "url": "https://www.tvline.com/2359484/clint-eastwood-world-war-ii-drama-series-navy-log/",
+      "title": "5 TV Shows To Watch If You Like Beast Games",
+      "url": "https://www.tvline.com/2357939/tv-shows-like-beast-games/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "One Of Hanna-Barbera's Coolest '60s Sci-Fi Cartoon Shows Had A Brief '80s Revival",
-      "url": "https://www.tvline.com/2359463/hanna-barbera-60s-sci-fi-cartoon-show-80s-revival-the-herculoids/",
+      "title": "Harry Potter's Argus Filch Actor Had A Different Role In One Of The Warner Bros. Movies",
+      "url": "https://www.tvline.com/2360902/harry-potter-argus-filch-paul-whitehouse-role-warner-bros-movie/",
       "source_count": 1,
       "sources": [
         "TVLine"
       ]
     },
     {
-      "title": "Lost In Space's June Lockhart Starred In This Forgotten Waltons-Esque Cartoon Show",
-      "url": "https://www.tvline.com/2359453/june-lockhart-star-waltons-cartoon-show-these-are-the-days/",
+      "title": "Clint Eastwood Had A Supporting Role On A Forgotten Reality TV Show",
+      "url": "https://www.tvline.com/2359844/clint-eastwood-supporting-role-reality-tv-show-mrs-eastwood-and-company/",
       "source_count": 1,
       "sources": [
         "TVLine"
@@ -439,6 +432,14 @@
       ]
     },
     {
+      "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
+      "source_count": 1,
+      "sources": [
+        "PC Gamer"
+      ]
+    },
+    {
       "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
       "url": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
       "source_count": 1,
@@ -447,11 +448,11 @@
       ]
     },
     {
-      "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
+      "title": "Blasts hit across Iran in apparent resumption of US strikes",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT25YeG1MUU8wOTJreXpHb2N6Y2JzNzFpVXZVRUo2TFRodUh0MV9hb0hWcURYUEZGUl80bFJ2V2RTUkhmR1NWSlctWVNza0tTSlY4MVhBUzdDajRpVlh4bmFldi1iU0t6MnhFUS1GSW5ZVk5rMUNDdHR6cDhUMENiZmZsSk9Rb2lsZDNVRjBmclY3SlRZZ0ttVVFB0gGfAUFVX3lxTE9TVVdzNnpnbVkzd1BvRDFqTi1JV0dNTDFXQWpmZG5BenY0RzMyLVJiVHNpa3VjYWU2a1lCSWg5bmE3WE5USUFwRmtlOGNURVdYVXBQaE9XbWoxTk5VdTJpc3ZFQ1dqcF9Hb25jSDdSVjBfVTV4SnF4R0RxR3otOGtmMEdfTFBYTkUyRGxjZ0ZhaHFDWFBnbzNWMEJPTHdPcw",
       "source_count": 1,
       "sources": [
-        "PC Gamer"
+        "ThePrint"
       ]
     },
     {
@@ -463,6 +464,14 @@
       ]
     },
     {
+      "title": "No evidence Cuba is developing missiles cited by Trump, Reuters sources say - National",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wSEwtdW52WGFIN2dORWFNYlJhMElnbXdKTldCZmVrYmtDM1V1NnVQdFRNVW5Da25EWHpmdFloN29lNGxKMjVYbXFxNUJqN1E1SVlZSFJNUTR4VjVrNG9oR2RBWUNKU1pYdVFpQWI5RTgyQQ",
+      "source_count": 1,
+      "sources": [
+        "Global News"
+      ]
+    },
+    {
       "title": "Binance Wallet suspends crypto relay services after security incident",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVGFHWXhkdEEzVF96LTA0WG9QX0YtTGtTRU1peEs4VzFHZDhBcW8tZmJFR0FmR1lzU0xVTm53NUltS3dwWW9GejVfTDExdVlLUUIxTzFIT3Bia0RjVnVEVlZDcm0wN0wwQ1FmTU9LTkR1dHBCaGtMYkZsR0JDc1ZhV1kxdjNNdjljbUpObmVONHNGcnpVSEFRbTd2MkVPUzVKdTRVUF9ZSmUySEJ0akwxVU12VkZrWFJ5cUE",
       "source_count": 1,
@@ -471,20 +480,11 @@
       ]
     },
     {
-      "title": "No evidence Cuba is developing missiles cited by Trump, Reuters sources say - National",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wSEwtdW52WGFIN2dORWFNYlJhMElnbXdKTldCZmVrYmtDM1V1NnVQdFRNVW5Da25EWHpmdFloN29lNGxKMjVYbXFxNUJqN1E1SVlZSFJNUTR4VjVrNG9oR2RBWUNKU1pYdVFpQWI5RTgyQQ",
-      "source_count": 2,
-      "sources": [
-        "Global News",
-        "ThePrint"
-      ]
-    },
-    {
-      "title": "China vows countermeasures over US law banning Chinese cars, Money News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeXZZVXZLcWkydnZmNUZXa0M5M1kyT0p0ekdER0NtblRuRG9EbkJENmlCZ1I4QXhTbXVVclR5OTNWb3M5NWR4bGQ2cWV6SDhBYnNSWXYzUkVDVVF0aDRlbkRoekVwbFp4UU1vY2NsQzN5V1pOWmkxUzZ0dGZDbjRCWUtoTXhpUkpaQi1mZ3VtRl9jZXM",
+      "title": "Anthropic thwarts cyber intrusions as Google's Gemini code breach puts AI security under scrutiny",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmNfdVlsR3BPSy1rNV96RkNLYVRlQzI0bjltelhpOGRoQUI2cnN2dTdfUVFKTVNEZGoza011UVpqREVVdGVWZnZrVVBlWkNzQTJ0ekJZVDNkWEx2ejV3VzR4S1FyY3NNc0VuQnNqY1FidDg3UE9rWU8tSzFmczFjNmRPT1JnWEV3SjgtYVlSRzNPNkJYSHVQYnRzYnBRXzdJaThabUxKSy02SjlEUE8yb24tN0lBRjh1YjNfa25PRHE5UdIBxwFBVV95cUxQdGFJVjhOVVFNVm03YUxIZG1WbmszeklmcWYwdmFyS1EzcXNHbGR0dDJXd2ZiOUl0TnNpTVMxT1lhZW9rb2lOY3NkcGZqMVY5WXRuSGdiWHAySk5ibmVXVUFkNDdRbW1TVktMQ0UzblhRREsyZnhIWnlJaDV4cEpUaTI5X0xFQzFreThDcmptX0lrbl9ZS1dZQTQ4Uml4XzNuU3A2YUtleTVtV3ZyZXVUTlAyOGdqWXZxcUQ2blp3M2tFNHhKeE1Z",
       "source_count": 1,
       "sources": [
-        "AsiaOne.com"
+        "Storyboard18"
       ]
     },
     {
@@ -592,6 +592,22 @@
       ]
     },
     {
+      "title": "Looking Ahead: A Release Calendar of Upcoming Albums in 2027",
+      "url": "https://www.billboard.com/lists/new-albums-2027-calendar-new-music-releases-this-year/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
+      "title": "First Look at Def Leppard Documentary 'Long Live Def Leppard' Arrives",
+      "url": "https://www.billboard.com/music/rock/def-leppard-documentary-trailer-release-date-long-live-1236415938/",
+      "source_count": 1,
+      "sources": [
+        "Billboard"
+      ]
+    },
+    {
       "title": "Here's What Anne Hathaway Said About a Potential Taylor Swift Collaboration",
       "url": "https://www.billboard.com/music/music-news/anne-hathaway-taylor-swift-potential-collaboration-1236415929/",
       "source_count": 1,
@@ -618,22 +634,6 @@
     {
       "title": "Taylor Swift Rings in 2027 With Surprise 'New Year's Rockin' Eve' Appearance: 'Happy New Year!'",
       "url": "https://www.billboard.com/music/music-news/taylor-swift-surprise-appearance-new-years-rockin-eve-2027-1236415901/",
-      "source_count": 1,
-      "sources": [
-        "Billboard"
-      ]
-    },
-    {
-      "title": "Rosalía Donates Her LUX Tour Ballet Shoes for Charity & More Uplifting Moments in Latin Music",
-      "url": "https://www.billboard.com/music/latin/rosalia-ballet-shoes-charity-new-years-eve-2027-latin-music-1236415230/",
-      "source_count": 1,
-      "sources": [
-        "Billboard"
-      ]
-    },
-    {
-      "title": "27 No. 27 Hot 100 Hits for '27: Dolly Parton, Britney Spears, Beyoncé & More",
-      "url": "https://www.billboard.com/lists/27-number-27-billboard-hot-100-chart-hits-2027/",
       "source_count": 1,
       "sources": [
         "Billboard"
@@ -688,41 +688,41 @@
       ]
     },
     {
-      "title": "Every Free Game on Steam Right Now (Jan. 1-7)",
-      "url": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-jan-1-7/",
-      "source_count": 1,
-      "sources": [
-        "Polygon"
-      ]
-    },
-    {
-      "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (January 1",
-      "url": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-january-1-3/",
+      "title": "James Cameron's R-Rated 137-Minute Sci-Fi Action Masterpiece Officially Lands on Peacock",
+      "url": "https://www.polygon.com/aliens-james-cameron-peacock-streaming/",
       "source_count": 2,
       "sources": [
-        "3)",
-        "3)"
+        "Polygon",
+        "Polygon"
       ]
     },
     {
-      "title": "3 Underrated Sci-Fi Movies on Netflix That Are 10/10 Masterpieces",
-      "url": "https://www.polygon.com/3-sci-fi-masterpieces-netflix-watch-january-2027/",
+      "title": "5 Classic Nintendo Games That Are So Good They Never Need a Remake",
+      "url": "https://www.polygon.com/classic-nintendo-games-no-remakes/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "'Dracula,' 'Frankenstein,' and More Classics Officially Enter the Public Domain in 2027",
-      "url": "https://www.polygon.com/public-domain-list-2027/",
+      "title": "10 Years Later, J.J. Abrams' Near-Perfect Space Sci-Fi is Officially Free to Stream",
+      "url": "https://www.polygon.com/star-trek-beyond-streaming-tubi-january-2027/",
       "source_count": 1,
       "sources": [
         "Polygon"
       ]
     },
     {
-      "title": "10 Best Sci-Fi and Fantasy TV Shows of 2026, Ranked",
-      "url": "https://www.polygon.com/best-science-fiction-fantasy-tv-shows-2026/",
+      "title": "A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics",
+      "url": "https://www.polygon.com/mewgenics-radical-rat-rain-bug-combat/",
+      "source_count": 1,
+      "sources": [
+        "Polygon"
+      ]
+    },
+    {
+      "title": "Zelda: Breath of the Wild Officially Saved Nintendo's Franchise",
+      "url": "https://www.polygon.com/legend-of-zelda-breath-of-the-wild-saved-the-series/",
       "source_count": 1,
       "sources": [
         "Polygon"
